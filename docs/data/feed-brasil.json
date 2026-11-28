@@ -4,7 +4,31 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-brasil.json",
   "items": [
     {
-      "id": "urn:defensorias:-4040394414353348984",
+      "id": "urn:defensorias:6943803761042544888",
+      "url": "",
+      "title": "Defensoria de SP inaugura Sala de Retratos e lança livro sobre seus 20 anos",
+      "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:4938785541945408542",
+      "url": "",
+      "title": "Em livro sobre os 20 anos da Lei Maria da Penha, integrantes da Defensoria de SP discutem o uso de acusações de alienação parental",
+      "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-3731441036324137805",
       "url": "",
       "title": "Defensoria Pública de SP abre inscrições para o mutirão #DáPraResolver em Guarulhos",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -16,7 +40,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-3995214925685861365",
+      "id": "urn:defensorias:-4108930937672273735",
       "url": "",
       "title": "Defensoria de SP obtém liminar para religar energia de mulher que teve a luz cortada por dívida em nome do ex-companheiro",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -52,9 +76,33 @@
       ]
     },
     {
-      "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4401/",
-      "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4401/",
+      "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4404/",
+      "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4404/",
+      "title": "Defensoria Pública de Pernambuco promove formação para qualificar atuação nos tribunais e fortalecer integração institucional",
+      "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4403/",
+      "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4403/",
       "title": "DPPE busca fortalecer parceria com Procon-PE em defesa dos direitos do consumidor",
+      "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4402/",
+      "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4402/",
+      "title": "Defensoria Pública de Pernambuco destaca a importância da acessibilidade e da inclusão social",
       "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
       "date_published": "2026-11-27T00:00:00",
       "tags": [
@@ -88,6 +136,30 @@
       ]
     },
     {
+      "id": "https://www.defensoria.rs.def.br/acordo-entre-dpe-rs-e-prefeitura-de-caxias-garante-avancos-na-rede-de-acolhimento-de-criancas-e-adolescentes",
+      "url": "https://www.defensoria.rs.def.br/acordo-entre-dpe-rs-e-prefeitura-de-caxias-garante-avancos-na-rede-de-acolhimento-de-criancas-e-adolescentes",
+      "title": "Acordo entre DPE/RS e prefeitura de Caxias garante avanços na rede de acolhimento de crianças e adolescentes",
+      "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.rs.def.br/defensoria-publica-e-universidade-la-salle-firmam-parceria-na-area-de-mediacao-familiar",
+      "url": "https://www.defensoria.rs.def.br/defensoria-publica-e-universidade-la-salle-firmam-parceria-na-area-de-mediacao-familiar",
+      "title": "Defensoria Pública e Universidade La Salle firmam parceria na área de mediação familiar",
+      "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://defensoria.rj.def.br/noticia/detalhes/33190-Quilombo-Sacopa-conquista-CNPJ-com-apoio-juridico-da-Coordenadoria-de-Promocao-da-Equidade-Racial",
       "url": "https://defensoria.rj.def.br/noticia/detalhes/33190-Quilombo-Sacopa-conquista-CNPJ-com-apoio-juridico-da-Coordenadoria-de-Promocao-da-Equidade-Racial",
       "title": "Quilombo Sacopã conquista CNPJ com apoio jurídico da Coordenadoria de Promoção da Equidade Racial",
@@ -104,18 +176,6 @@
       "url": "https://defensoria.rj.def.br/noticia/detalhes/33189-DPRJ-garante-pleno-restabelecimento-de-energia-eletrica-e-agua-em-Paqueta",
       "title": "DPRJ garante pleno restabelecimento de energia elétrica e água em Paquetá",
       "summary": "Defensoria Pública do Estado do Rio de Janeiro (Brasil)",
-      "date_published": "2026-11-26T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4400/",
-      "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4400/",
-      "title": "Defensoria Pública de Pernambuco destaca a importância da acessibilidade e da inclusão social",
-      "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
       "date_published": "2026-11-26T00:00:00",
       "tags": [
         "Brasil",
@@ -184,31 +244,7 @@
       ]
     },
     {
-      "id": "https://www.defensoria.rs.def.br/com-foco-na-populacao-idosa-dpe-rs-realiza-formacao-de-liderancas-em-situacoes-de-emergencias-climaticas-em-canoas",
-      "url": "https://www.defensoria.rs.def.br/com-foco-na-populacao-idosa-dpe-rs-realiza-formacao-de-liderancas-em-situacoes-de-emergencias-climaticas-em-canoas",
-      "title": "Com foco na população idosa, DPE/RS realiza formação de lideranças em situações de emergências climáticas em Canoas",
-      "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
-      "date_published": "2026-11-26T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.defensoria.rs.def.br/defensoria-publica-promove-capacitacao-para-fortalecer-reciclagem-de-eletroeletronicos-em-cooperativas",
-      "url": "https://www.defensoria.rs.def.br/defensoria-publica-promove-capacitacao-para-fortalecer-reciclagem-de-eletroeletronicos-em-cooperativas",
-      "title": "Defensoria Pública promove capacitação para fortalecer reciclagem de eletroeletrônicos em cooperativas",
-      "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
-      "date_published": "2026-11-26T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "urn:defensorias:5770239026093325585",
+      "id": "urn:defensorias:4124453075529677408",
       "url": "",
       "title": "Defensoria de SP obtém anulação de multa ambiental de mais de R$ 1 milhão aplicada a pescador em Ubatuba",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -220,7 +256,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:2938465616081412238",
+      "id": "urn:defensorias:-2714964977882963838",
       "url": "",
       "title": "Comunidade quilombola de Mongaguá obtém decisão contra exigências indevidas para registro de associação",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -316,7 +352,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-5446061495917640291",
+      "id": "urn:defensorias:-8085997564891247529",
       "url": "",
       "title": "Black Friday: Defensoria de SP orienta consumidores na Estação Palmeiras-Barra Funda nesta quarta (25)",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -556,7 +592,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:1739860723031794160",
+      "id": "urn:defensorias:-4732312227620682729",
       "url": "",
       "title": "Corregedor-Geral da Defensoria Pública de SP é eleito como presidente do Conselho Nacional de Corregedoras e Corregedores-Gerais das Defensorias Públicas dos Estados do Distrito Federal e da União (CNCG)",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -580,18 +616,6 @@
       ]
     },
     {
-      "id": "urn:defensorias:2624154017176639738",
-      "url": "",
-      "title": "Com atuação da Defensoria, Justiça suspende leilão de terreno público que integra área a ser regularizada em Carapicuíba",
-      "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
-      "date_published": "2026-11-18T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
       "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4390/",
       "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4390/",
       "title": "Núcleo de Sucessões da Defensoria Pública de Pernambuco oferece assistência jurídica para garantir direitos de herdeiros",
@@ -604,35 +628,11 @@
       ]
     },
     {
-      "id": "urn:defensorias:3384169411384521209",
-      "url": "",
-      "title": "Defensoria de SP obtém reconhecimento de dupla maternidade de bebê concebida por inseminação caseira em Santos",
-      "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
-      "date_published": "2026-11-17T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
       "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4388/",
       "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4388/",
       "title": "NUTHAM fortalece a defesa do direito à moradia e a proteção de comunidades em situação de vulnerabilidade",
       "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
       "date_published": "2026-11-17T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4385/",
-      "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4385/",
-      "title": "Defensoria Pública de Pernambuco participa da celebração dos 10 anos do projeto Defensoras e Defensores Mirins",
-      "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
-      "date_published": "2026-11-16T00:00:00",
       "tags": [
         "Brasil",
         "Sudamérica",
