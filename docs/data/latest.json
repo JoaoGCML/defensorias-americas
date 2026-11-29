@@ -1,6 +1,6 @@
 {
   "dias": 30,
-  "timestamp": "20261128_1559",
+  "timestamp": "20261129_1602",
   "instituciones": [
     {
       "pais": "Argentina",
@@ -33,7 +33,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.022245"
+      "timestamp": "2026-11-29T16:01:27.333188"
     },
     {
       "pais": "Argentina",
@@ -61,7 +61,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.025735"
+      "timestamp": "2026-11-29T16:01:27.336157"
     },
     {
       "pais": "Argentina",
@@ -82,7 +82,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.026162"
+      "timestamp": "2026-11-29T16:01:27.336521"
     },
     {
       "pais": "Bolivia",
@@ -258,7 +258,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.026659"
+      "timestamp": "2026-11-29T16:01:27.336788"
     },
     {
       "pais": "Brasil",
@@ -483,7 +483,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.026920"
+      "timestamp": "2026-11-29T16:01:27.337044"
     },
     {
       "pais": "Brasil",
@@ -504,7 +504,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.027884"
+      "timestamp": "2026-11-29T16:01:27.337675"
     },
     {
       "pais": "Brasil",
@@ -525,7 +525,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.028348"
+      "timestamp": "2026-11-29T16:01:27.338010"
     },
     {
       "pais": "Brasil",
@@ -666,7 +666,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.028679"
+      "timestamp": "2026-11-29T16:01:27.338404"
     },
     {
       "pais": "Brasil",
@@ -829,7 +829,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.028930"
+      "timestamp": "2026-11-29T16:01:27.338669"
     },
     {
       "pais": "Brasil",
@@ -1020,7 +1020,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.028952"
+      "timestamp": "2026-11-29T16:01:27.338685"
     },
     {
       "pais": "Brasil",
@@ -1039,7 +1039,14 @@
       ],
       "todos_items": [
         {
-          "titulo": "Defensoria realiza primeira ação de atendimento para regularização fundiária voltada aos profissionais da educação da zona rural",
+          "titulo": "Defensoria do Amazonas e da União pedem à PGR ação urgente contra queimadas no Amazonas e no Pará",
+          "url": "https://defensoria.am.def.br/2026/11/29/defensoria-do-amazonas-e-da-uniao-pedem-a-pgr-acao-urgente-contra-queimadas-no-amazonas-e-no-para/",
+          "fecha": "2026-11-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública promove regularização fundiária para profissionais da educação rural",
           "url": "https://defensoria.am.def.br/2026/11/27/defensoria-realiza-primeira-acao-de-atendimento-para-regularizacao-fundiaria-voltada-aos-profissionais-da-educacao-da-zona-rural/",
           "fecha": "2026-11-27T00:00:00",
           "tipo_seccion": "noticias",
@@ -1168,20 +1175,20 @@
           "titulo": "Com recorde de inscrições, Defensoria realiza prova de seleção para estágio de Direito em Manaus",
           "url": "https://defensoria.am.def.br/2026/11/22/com-recorde-de-inscricoes-defensoria-publica-realiza-prova-de-selecao-para-estagio-de-direito-em-manaus/",
           "fecha": "2026-11-22T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "‘Defensoria Tá na Área’ oferece atendimento para dívidas e cobranças indevidas no Centro",
-          "url": "https://defensoria.am.def.br/2026/11/21/defensoria-ta-na-area-oferece-atendimento-gratuito-para-dividas-e-cobrancas-indevidas-no-centro-de-manaus/",
-          "fecha": "2026-11-21T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         }
       ],
       "items_en_periodo": [
         {
-          "titulo": "Defensoria realiza primeira ação de atendimento para regularização fundiária voltada aos profissionais da educação da zona rural",
+          "titulo": "Defensoria do Amazonas e da União pedem à PGR ação urgente contra queimadas no Amazonas e no Pará",
+          "url": "https://defensoria.am.def.br/2026/11/29/defensoria-do-amazonas-e-da-uniao-pedem-a-pgr-acao-urgente-contra-queimadas-no-amazonas-e-no-para/",
+          "fecha": "2026-11-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública promove regularização fundiária para profissionais da educação rural",
           "url": "https://defensoria.am.def.br/2026/11/27/defensoria-realiza-primeira-acao-de-atendimento-para-regularizacao-fundiaria-voltada-aos-profissionais-da-educacao-da-zona-rural/",
           "fecha": "2026-11-27T00:00:00",
           "tipo_seccion": "noticias",
@@ -1312,18 +1319,11 @@
           "fecha": "2026-11-22T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "‘Defensoria Tá na Área’ oferece atendimento para dívidas e cobranças indevidas no Centro",
-          "url": "https://defensoria.am.def.br/2026/11/21/defensoria-ta-na-area-oferece-atendimento-gratuito-para-dividas-e-cobrancas-indevidas-no-centro-de-manaus/",
-          "fecha": "2026-11-21T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.028966"
+      "timestamp": "2026-11-29T16:01:27.338695"
     },
     {
       "pais": "Brasil",
@@ -1341,6 +1341,13 @@
         }
       ],
       "todos_items": [
+        {
+          "titulo": "Lista dos defensores públicos plantonistas de 28 a 30.11.2026",
+          "url": "https://defensoria.al.def.br/index.php/noticias/lista-dos-defensores-publicos-plantonistas-de-28-a-30-11-2026",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
         {
           "titulo": "Dia do Evangélico: Defensoria Pública funciona em regime de plantão na próxima segunda-feira (30)",
           "url": "https://defensoria.al.def.br/index.php/noticias/dia-do-evangelico-defensoria-publica-funciona-em-regime-de-plantao-na-proxima-segunda-feira-30",
@@ -1363,7 +1370,15 @@
           "es_pdf": false
         }
       ],
-      "items_en_periodo": [],
+      "items_en_periodo": [
+        {
+          "titulo": "Lista dos defensores públicos plantonistas de 28 a 30.11.2026",
+          "url": "https://defensoria.al.def.br/index.php/noticias/lista-dos-defensores-publicos-plantonistas-de-28-a-30-11-2026",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        }
+      ],
       "items_sin_fecha": [
         {
           "titulo": "Dia do Evangélico: Defensoria Pública funciona em regime de plantão na próxima segunda-feira (30)",
@@ -1388,7 +1403,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.028979"
+      "timestamp": "2026-11-29T16:01:27.338701"
     },
     {
       "pais": "Brasil",
@@ -1409,7 +1424,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.028994"
+      "timestamp": "2026-11-29T16:01:27.338705"
     },
     {
       "pais": "Brasil",
@@ -1474,7 +1489,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029005"
+      "timestamp": "2026-11-29T16:01:27.338709"
     },
     {
       "pais": "Chile",
@@ -1501,7 +1516,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029014"
+      "timestamp": "2026-11-29T16:01:27.338715"
     },
     {
       "pais": "Chile",
@@ -1757,13 +1772,6 @@
           "fecha": "2026-11-02T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría de la Niñez presenta recurso de amparo para dejar ...",
-          "url": "",
-          "fecha": "2026-10-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -1797,7 +1805,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029022"
+      "timestamp": "2026-11-29T16:01:27.338722"
     },
     {
       "pais": "Chile",
@@ -1973,7 +1981,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029030"
+      "timestamp": "2026-11-29T16:01:27.338727"
     },
     {
       "pais": "Colombia",
@@ -2007,7 +2015,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029036"
+      "timestamp": "2026-11-29T16:01:27.338735"
     },
     {
       "pais": "Colombia",
@@ -2034,7 +2042,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029042"
+      "timestamp": "2026-11-29T16:01:27.338741"
     },
     {
       "pais": "Ecuador",
@@ -2062,7 +2070,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029047"
+      "timestamp": "2026-11-29T16:01:27.338749"
     },
     {
       "pais": "Paraguay",
@@ -2254,7 +2262,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029055"
+      "timestamp": "2026-11-29T16:01:27.338753"
     },
     {
       "pais": "Paraguay",
@@ -2389,7 +2397,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029063"
+      "timestamp": "2026-11-29T16:01:27.338757"
     },
     {
       "pais": "Perú",
@@ -2424,6 +2432,41 @@
           "titulo": "Defensoría del Pueblo llama la atención a las autoridades y servidores públicos por falta de coordinación que impidió operación oportuna de motobombas provocando inundaciones y aniegos que afectan a miles de personas en Piura",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-llama-la-atencion-a-las-autoridades-y-servidores-publicos-por-falta-de-coordinacion-que-impidio-operacion-oportuna-de-motobombas-provocando-inundaciones-y-aniegos-que-afectan-a-m/",
           "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo demanda fortalecer la protección de las mujeres defensoras de derechos humanos en el Perú",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-demanda-fortalecer-la-proteccion-de-las-mujeres-defensoras-de-derechos-humanos-en-el-peru/",
+          "fecha": "2026-11-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo fortalece capacidades del personal educativo para prevenir y atender la violencia escolar en San Miguel",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-fortalece-capacidades-del-personal-educativo-para-prevenir-y-atender-la-violencia-escolar-en-san-miguel/",
+          "fecha": "2026-11-28T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo exhorta a retirar árboles caídos y atender postes eléctricos en riesgo en Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-retirar-arboles-caidos-y-atender-postes-electricos-en-riesgo-en-piura/",
+          "fecha": "2026-11-28T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Piura: Acciones urgentes para atender a las familias afectadas por las inundaciones en Piura",
+          "url": "https://www.defensoria.gob.pe/piura-acciones-urgentes-para-atender-a-las-familias-afectadas-por-las-inundaciones-en-piura/",
+          "fecha": "2026-11-28T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo solicita actualizar registro de personas afectadas y garantizar operatividad de equipos de evacuación de aguas",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-actualizar-registro-de-personas-afectadas-y-garantizar-operatividad-de-equipos-de-evacuacion-de-aguas/",
+          "fecha": "2026-11-28T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -2522,41 +2565,6 @@
           "titulo": "Defensoría del Pueblo pide restablecer el suministro regular de agua y garantizar el traslado de pacientes del Centro de Salud I-4 de Paimas",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-pide-restablecer-el-suministro-regular-de-agua-y-garantizar-el-traslado-de-pacientes-del-centro-de-salud-i-4-de-paimas/",
           "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo articula acciones urgentes para garantizar la protección integral de adolescente víctima de presunta violencia sexual",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-articula-acciones-urgentes-para-garantizar-la-proteccion-integral-de-adolescente-victima-de-presunta-violencia-sexual/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo impulsa acciones preventivas en mercado La Perla ante el fenómeno El Niño",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-impulsa-acciones-preventivas-en-mercado-la-perla-ante-el-fenomeno-el-nino/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo realiza seguimiento a acciones de EsSalud para restablecer funcionamiento del banco de sangre del Hospital II Huaraz",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-realiza-seguimiento-a-acciones-de-essalud-para-restablecer-funcionamiento-del-banco-de-sangre-del-hospital-ii-huaraz/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo supervisa la Costa Verde y advierte que urge reforzar medidas preventivas ante oleajes anómalos",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-la-costa-verde-y-advierte-que-urge-reforzar-medidas-preventivas-ante-oleajes-anomalos/",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Intervención de la Defensoría del Pueblo contribuye a lograr medidas de protección para niña víctima de presunta violencia sexual",
-          "url": "https://www.defensoria.gob.pe/intervencion-de-la-defensoria-del-pueblo-contribuye-a-lograr-medidas-de-proteccion-para-nina-victima-de-presunta-violencia-sexual/",
-          "fecha": "2026-11-25T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -2703,6 +2711,41 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "Defensoría del Pueblo demanda fortalecer la protección de las mujeres defensoras de derechos humanos en el Perú",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-demanda-fortalecer-la-proteccion-de-las-mujeres-defensoras-de-derechos-humanos-en-el-peru/",
+          "fecha": "2026-11-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo fortalece capacidades del personal educativo para prevenir y atender la violencia escolar en San Miguel",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-fortalece-capacidades-del-personal-educativo-para-prevenir-y-atender-la-violencia-escolar-en-san-miguel/",
+          "fecha": "2026-11-28T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo exhorta a retirar árboles caídos y atender postes eléctricos en riesgo en Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-retirar-arboles-caidos-y-atender-postes-electricos-en-riesgo-en-piura/",
+          "fecha": "2026-11-28T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Piura: Acciones urgentes para atender a las familias afectadas por las inundaciones en Piura",
+          "url": "https://www.defensoria.gob.pe/piura-acciones-urgentes-para-atender-a-las-familias-afectadas-por-las-inundaciones-en-piura/",
+          "fecha": "2026-11-28T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo solicita actualizar registro de personas afectadas y garantizar operatividad de equipos de evacuación de aguas",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-actualizar-registro-de-personas-afectadas-y-garantizar-operatividad-de-equipos-de-evacuacion-de-aguas/",
+          "fecha": "2026-11-28T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "San Juan de Lurigancho: Defensoría del Pueblo advierte saturación de camas de emergencia y UCI y pide fortalecer la capacidad de atención frente al dengue",
           "url": "https://www.defensoria.gob.pe/san-juan-de-lurigancho-defensoria-del-pueblo-advierte-saturacion-de-camas-de-emergencia-y-uci-y-pide-fortalecer-la-capacidad-de-atencion-frente-al-dengue/",
           "fecha": "2026-11-28T00:00:00",
@@ -2815,41 +2858,6 @@
           "es_pdf": false
         },
         {
-          "titulo": "Defensoría del Pueblo articula acciones urgentes para garantizar la protección integral de adolescente víctima de presunta violencia sexual",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-articula-acciones-urgentes-para-garantizar-la-proteccion-integral-de-adolescente-victima-de-presunta-violencia-sexual/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo impulsa acciones preventivas en mercado La Perla ante el fenómeno El Niño",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-impulsa-acciones-preventivas-en-mercado-la-perla-ante-el-fenomeno-el-nino/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo realiza seguimiento a acciones de EsSalud para restablecer funcionamiento del banco de sangre del Hospital II Huaraz",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-realiza-seguimiento-a-acciones-de-essalud-para-restablecer-funcionamiento-del-banco-de-sangre-del-hospital-ii-huaraz/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo supervisa la Costa Verde y advierte que urge reforzar medidas preventivas ante oleajes anómalos",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-la-costa-verde-y-advierte-que-urge-reforzar-medidas-preventivas-ante-oleajes-anomalos/",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Intervención de la Defensoría del Pueblo contribuye a lograr medidas de protección para niña víctima de presunta violencia sexual",
-          "url": "https://www.defensoria.gob.pe/intervencion-de-la-defensoria-del-pueblo-contribuye-a-lograr-medidas-de-proteccion-para-nina-victima-de-presunta-violencia-sexual/",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
           "titulo": "Comunicado n.° 064/DP/2026",
           "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/11/Comunicado-n-064-DP.pdf",
           "fecha": "2026-11-24T00:00:00",
@@ -2859,7 +2867,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029070"
+      "timestamp": "2026-11-29T16:01:27.338761"
     },
     {
       "pais": "Uruguay",
@@ -3144,13 +3152,6 @@
           "fecha": "2026-11-05T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Diálogo técnico buscó analizar el derecho al cuidado en la negociación colectiva",
-          "url": "https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/dialogo-tecnico-busco-analizar-derecho-cuidado-negociacion-colectiva",
-          "fecha": "2026-10-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -3177,7 +3178,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029076"
+      "timestamp": "2026-11-29T16:01:27.338765"
     },
     {
       "pais": "Venezuela",
@@ -3277,7 +3278,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029084"
+      "timestamp": "2026-11-29T16:01:27.338772"
     },
     {
       "pais": "Guyana",
@@ -3356,7 +3357,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029089"
+      "timestamp": "2026-11-29T16:01:27.338776"
     },
     {
       "pais": "Costa Rica",
@@ -3390,7 +3391,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029097"
+      "timestamp": "2026-11-29T16:01:27.338782"
     },
     {
       "pais": "El Salvador",
@@ -3424,7 +3425,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029103"
+      "timestamp": "2026-11-29T16:01:27.338786"
     },
     {
       "pais": "Guatemala",
@@ -3458,7 +3459,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029108"
+      "timestamp": "2026-11-29T16:01:27.338790"
     },
     {
       "pais": "Honduras",
@@ -3486,7 +3487,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029113"
+      "timestamp": "2026-11-29T16:01:27.338797"
     },
     {
       "pais": "México",
@@ -3550,7 +3551,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029119"
+      "timestamp": "2026-11-29T16:01:27.338805"
     },
     {
       "pais": "Nicaragua",
@@ -3714,7 +3715,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029124"
+      "timestamp": "2026-11-29T16:01:27.338812"
     },
     {
       "pais": "Panamá",
@@ -3863,7 +3864,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029132"
+      "timestamp": "2026-11-29T16:01:27.338816"
     },
     {
       "pais": "Belice",
@@ -3884,7 +3885,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029143"
+      "timestamp": "2026-11-29T16:01:27.338823"
     },
     {
       "pais": "República Dominicana",
@@ -4034,7 +4035,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029149"
+      "timestamp": "2026-11-29T16:01:27.338830"
     },
     {
       "pais": "República Dominicana",
@@ -4055,7 +4056,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029154"
+      "timestamp": "2026-11-29T16:01:27.338833"
     },
     {
       "pais": "Jamaica",
@@ -4162,7 +4163,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029162"
+      "timestamp": "2026-11-29T16:01:27.338839"
     },
     {
       "pais": "Trinidad y Tobago",
@@ -4190,7 +4191,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029167"
+      "timestamp": "2026-11-29T16:01:27.338842"
     },
     {
       "pais": "Curaçao",
@@ -4290,7 +4291,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029173"
+      "timestamp": "2026-11-29T16:01:27.338846"
     },
     {
       "pais": "Haití",
@@ -4318,7 +4319,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029178"
+      "timestamp": "2026-11-29T16:01:27.338854"
     },
     {
       "pais": "Canadá",
@@ -4504,7 +4505,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029184"
+      "timestamp": "2026-11-29T16:01:27.338860"
     },
     {
       "pais": "Canadá",
@@ -4633,7 +4634,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029189"
+      "timestamp": "2026-11-29T16:01:27.338866"
     },
     {
       "pais": "Canadá",
@@ -4654,7 +4655,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029196"
+      "timestamp": "2026-11-29T16:01:27.338870"
     },
     {
       "pais": "Canadá",
@@ -4746,7 +4747,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029202"
+      "timestamp": "2026-11-29T16:01:27.338876"
     },
     {
       "pais": "Canadá",
@@ -4916,7 +4917,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029209"
+      "timestamp": "2026-11-29T16:01:27.338883"
     },
     {
       "pais": "Canadá",
@@ -4937,7 +4938,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029218"
+      "timestamp": "2026-11-29T16:01:27.338888"
     },
     {
       "pais": "Canadá",
@@ -4958,7 +4959,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029223"
+      "timestamp": "2026-11-29T16:01:27.338892"
     },
     {
       "pais": "Canadá",
@@ -5022,7 +5023,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029229"
+      "timestamp": "2026-11-29T16:01:27.338895"
     },
     {
       "pais": "Canadá",
@@ -5072,7 +5073,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029234"
+      "timestamp": "2026-11-29T16:01:27.338899"
     },
     {
       "pais": "Regional",
@@ -5085,7 +5086,7 @@
         {
           "url": "https://ganhri.org/news-events/",
           "tipo": "news",
-          "ok": false,
+          "ok": true,
           "items": 0
         }
       ],
@@ -5093,7 +5094,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029240"
+      "timestamp": "2026-11-29T16:01:27.338905"
     },
     {
       "pais": "Regional",
@@ -5203,20 +5204,6 @@
           "fecha": "2026-11-17T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "La RINDHCA en coordinación con la Corte Interamericana de Derechos Humanos llevan a cabo la cuarta sesión del Curso específico: Democracia, Estado de Derecho y Derechos Humanos en la jurisprudencia de la Corte Interamericana de Derechos Humanos",
-          "url": "https://www.rindhca.org/la-rindhca-en-coordinacion-con-la-corte-interamericana-de-derechos-humanos-llevan-a-cabo-la-cuarta-sesion-del-curso-especifico-democracia-estado-de-derecho-y-derechos-humanos-en-la-jurisprudencia-de/",
-          "fecha": "2026-10-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "RINDHCA lleva a cabo el Webinar regional “Acceso a la reparación en empresas y derechos humanos e informe clave de la Defensoría de Pueblo de Colombia, con la participación de las personas integrantes del Grupo de trabajo sobre Empresas y Derechos Humanos de esta red.",
-          "url": "https://www.rindhca.org/rindhca-lleva-a-cabo-el-webinar-regional-acceso-a-la-reparacion-en-empresas-y-derechos-humanos-e-informe-clave-de-la-defensoria-de-pueblo-de-colombia-con-la-participacion-de-las-personas-int/",
-          "fecha": "2026-10-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -5250,7 +5237,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029247"
+      "timestamp": "2026-11-29T16:01:27.338911"
     },
     {
       "pais": "Regional",
@@ -5320,7 +5307,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029255"
+      "timestamp": "2026-11-29T16:01:27.338918"
     },
     {
       "pais": "Regional",
@@ -5341,7 +5328,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029260"
+      "timestamp": "2026-11-29T16:01:27.338927"
     },
     {
       "pais": "Regional",
@@ -5368,7 +5355,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-11-28T15:58:41.029265"
+      "timestamp": "2026-11-29T16:01:27.338937"
     }
   ]
 }
