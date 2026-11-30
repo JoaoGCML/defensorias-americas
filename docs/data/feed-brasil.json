@@ -4,11 +4,239 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-brasil.json",
   "items": [
     {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/igreja-de-nossa-senhora-do-rosario-dos-homens-pretos-e-reconhecida-como-lugar-de-memoria-em-sao-paulo",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/igreja-de-nossa-senhora-do-rosario-dos-homens-pretos-e-reconhecida-como-lugar-de-memoria-em-sao-paulo",
+      "title": "Igreja de Nossa Senhora do Rosário dos Homens Pretos é reconhecida como lugar de memória em São Paulo",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.rj.def.br/noticia/detalhes/33195-Defensoria-Antirracista-seminario-reune-diferentes-vozes-e-apresenta-acoes-de-combate-ao-racismo",
+      "url": "https://defensoria.rj.def.br/noticia/detalhes/33195-Defensoria-Antirracista-seminario-reune-diferentes-vozes-e-apresenta-acoes-de-combate-ao-racismo",
+      "title": "Defensoria Antirracista: seminário reúne diferentes vozes e apresenta ações de combate ao racismo",
+      "summary": "Defensoria Pública do Estado do Rio de Janeiro (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.rj.def.br/noticia/detalhes/33197-Defensor-Publico-Geral-apresenta-I-A-da-Defensoria-RJ-no-IX-Congresso-Internacional-do-IBDFAM",
+      "url": "https://defensoria.rj.def.br/noticia/detalhes/33197-Defensor-Publico-Geral-apresenta-I-A-da-Defensoria-RJ-no-IX-Congresso-Internacional-do-IBDFAM",
+      "title": "Defensor Público-Geral apresenta I.A da Defensoria RJ no IX Congresso Internacional do IBDFAM",
+      "summary": "Defensoria Pública do Estado do Rio de Janeiro (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4405/",
+      "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4405/",
+      "title": "Defensoria Pública de Pernambuco leva orientação jurídica e cidadania à comunidade do Coque durante Caravana da TV Jornal",
+      "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/30/defensoria-recebe-desembargador-do-tjsp-para-palestra-sobre-punitivismo-no-judiciario/",
+      "url": "https://defensoria.am.def.br/2026/11/30/defensoria-recebe-desembargador-do-tjsp-para-palestra-sobre-punitivismo-no-judiciario/",
+      "title": "Defensoria recebe desembargador do TJSP para palestra sobre punitivismo no Judiciário",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/30/defensoria-cobra-providencias-da-fcecon-apos-interrupcao-de-consultas-prejudicar-pacientes-oncologicos/",
+      "url": "https://defensoria.am.def.br/2026/11/30/defensoria-cobra-providencias-da-fcecon-apos-interrupcao-de-consultas-prejudicar-pacientes-oncologicos/",
+      "title": "Defensoria cobra providências da FCecon após interrupção de consultas prejudicar pacientes",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/30/em-dezembro-defensoria-oferece-assistencia-juridica-gratuita-em-codajas-fonte-boa-e-beruri/",
+      "url": "https://defensoria.am.def.br/2026/11/30/em-dezembro-defensoria-oferece-assistencia-juridica-gratuita-em-codajas-fonte-boa-e-beruri/",
+      "title": "Em dezembro, Defensoria oferece assistência jurídica gratuita em Codajás, Fonte Boa e Beruri",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/30/defensoria-leva-assistencia-juridica-a-sete-municipios-do-interior-do-amazonas-em-novembro/",
+      "url": "https://defensoria.am.def.br/2026/11/30/defensoria-leva-assistencia-juridica-a-sete-municipios-do-interior-do-amazonas-em-novembro/",
+      "title": "Defensoria leva assistência jurídica a sete municípios do interior do Amazonas em novembro",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/30/defensoria-oferece-estrutura-para-participacao-em-audiencias-virtuais-e-acesso-a-servicos-do-judiciario/",
+      "url": "https://defensoria.am.def.br/2026/11/30/defensoria-oferece-estrutura-para-participacao-em-audiencias-virtuais-e-acesso-a-servicos-do-judiciario/",
+      "title": "Defensoria oferece estrutura para participação em audiências virtuais e acesso a serviços do Judiciário",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/30/defensoria-leva-orientacoes-sobre-saude-mental-e-direitos-de-estagiarios-a-unidades-do-interior-do-amazonas/",
+      "url": "https://defensoria.am.def.br/2026/11/30/defensoria-leva-orientacoes-sobre-saude-mental-e-direitos-de-estagiarios-a-unidades-do-interior-do-amazonas/",
+      "title": "Defensoria leva orientações sobre saúde mental e direitos de estagiários a unidades do interior",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/30/defensoria-publica-encerra-nesta-quarta-feira-inscricoes-para-residencia-juridica-em-humaita/",
+      "url": "https://defensoria.am.def.br/2026/11/30/defensoria-publica-encerra-nesta-quarta-feira-inscricoes-para-residencia-juridica-em-humaita/",
+      "title": "Defensoria Pública encerra nesta quarta-feira inscrições para residência jurídica em Humaitá",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/30/defensoria-fiscaliza-unidades-prisionais-no-interior-para-garantir-direitos-dos-custodiados/",
+      "url": "https://defensoria.am.def.br/2026/11/30/defensoria-fiscaliza-unidades-prisionais-no-interior-para-garantir-direitos-dos-custodiados/",
+      "title": "Defensoria fiscaliza unidades prisionais no interior para garantir direitos dos custodiados",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://defensoria.al.def.br/index.php/noticias/lista-dos-defensores-publicos-plantonistas-de-28-a-30-11-2026",
       "url": "https://defensoria.al.def.br/index.php/noticias/lista-dos-defensores-publicos-plantonistas-de-28-a-30-11-2026",
       "title": "Lista dos defensores públicos plantonistas de 28 a 30.11.2026",
       "summary": "Defensoria Pública do Estado de Alagoas (Brasil)",
       "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.ce.def.br/noticia/ultimos-dias-para-adotar-cartinhas-da-campanha-natal-solidario-da-defensoria-do-ceara/",
+      "url": "https://www.defensoria.ce.def.br/noticia/ultimos-dias-para-adotar-cartinhas-da-campanha-natal-solidario-da-defensoria-do-ceara/",
+      "title": "Arquivos:Notícias",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-8522424931286495768",
+      "url": "",
+      "title": "30 de novembro de 2026",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-336959619066004992",
+      "url": "",
+      "title": "Últimos dias para adotar cartinhas da campanha Natal Solidário da Defensoria do Ceará",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:8419746207229059312",
+      "url": "",
+      "title": "Projeto Amar Defensoria chega a comunidades tradicionais de Fortim e Aracati com atendimento jurídico e roda de conversa",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:8922525578137869575",
+      "url": "",
+      "title": "Atuação da Defensoria Pública garante permanência de 65 famílias em comunidade de Fortaleza",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.rs.def.br/estado-e-condenado-a-indenizar-assistido-da-defensoria-publica-por-abordagem-policial-violenta",
+      "url": "https://www.defensoria.rs.def.br/estado-e-condenado-a-indenizar-assistido-da-defensoria-publica-por-abordagem-policial-violenta",
+      "title": "Estado é condenado a indenizar assistido da Defensoria Pública por abordagem policial violenta",
+      "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/11/29/defensoria-ta-na-area-atende-casos-de-dividas-nao-reconhecidas-e-cobrancas-abusivas/",
+      "url": "https://defensoria.am.def.br/2026/11/29/defensoria-ta-na-area-atende-casos-de-dividas-nao-reconhecidas-e-cobrancas-abusivas/",
+      "title": "‘Defensoria Tá na Área’ atende casos de dívidas não reconhecidas e cobranças abusivas",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-29T00:00:00",
       "tags": [
         "Brasil",
         "Sudamérica",
@@ -28,7 +256,163 @@
       ]
     },
     {
-      "id": "urn:defensorias:3952362778066957545",
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/cidadania-poprua-amplia-atendimento-com-tres-novas-unidades-em-salvador",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/cidadania-poprua-amplia-atendimento-com-tres-novas-unidades-em-salvador",
+      "title": "Cidadania PopRua amplia atendimento com três novas unidades em Salvador",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/no-centro-de-treinamento-paralimpico-brasileiro-mdhc-destaca-papel-do-esporte-na-inclusao",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/no-centro-de-treinamento-paralimpico-brasileiro-mdhc-destaca-papel-do-esporte-na-inclusao",
+      "title": "No Centro de Treinamento Paralímpico Brasileiro, MDHC destaca papel do esporte na inclusão",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/conanda-realiza-assembleia-descentralizada-no-recife-para-debater-politicas-de-protecao-a-infancia-e-a-adolescencia",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/conanda-realiza-assembleia-descentralizada-no-recife-para-debater-politicas-de-protecao-a-infancia-e-a-adolescencia",
+      "title": "Conanda realiza assembleia descentralizada no Recife para debater políticas de proteção à infância e à adolescência",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/26o-encontro-nacional-do-ppcaam-fortalece-estrategias-de-protecao-a-vida-de-criancas-e-adolescentes-ameacados-de-morte",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/26o-encontro-nacional-do-ppcaam-fortalece-estrategias-de-protecao-a-vida-de-criancas-e-adolescentes-ameacados-de-morte",
+      "title": "26º Encontro Nacional do PPCAAM fortalece estratégias de proteção à vida de crianças e adolescentes ameaçados de morte",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/lugares-pela-memoria-mdhc-acompanha-aprovacao-do-tombamento-do-antigo-doi-codi-do-rio-de-janeiro",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/lugares-pela-memoria-mdhc-acompanha-aprovacao-do-tombamento-do-antigo-doi-codi-do-rio-de-janeiro",
+      "title": "Lugares pela Memória: MDHC acompanha aprovação do tombamento do antigo DOI-CODI do Rio de Janeiro",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-destaca-direitos-das-pessoas-idosas-no-campo-em-encontro-de-estudos-rurais-em-minas-gerais",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-destaca-direitos-das-pessoas-idosas-no-campo-em-encontro-de-estudos-rurais-em-minas-gerais",
+      "title": "MDHC destaca direitos das pessoas idosas no campo em encontro de estudos rurais em Minas Gerais",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-recebe-liderancas-indigenas-da-bahia-e-do-para-para-tratar-de-medidas-de-protecao-e-defesa-de-direitos-humanos",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-recebe-liderancas-indigenas-da-bahia-e-do-para-para-tratar-de-medidas-de-protecao-e-defesa-de-direitos-humanos",
+      "title": "MDHC recebe lideranças indígenas da Bahia e do Pará para tratar de medidas de proteção e defesa de direitos humanos",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-sinaliza-cedem-da-unesp-como-lugar-de-memoria-em-sao-paulo",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-sinaliza-cedem-da-unesp-como-lugar-de-memoria-em-sao-paulo",
+      "title": "MDHC sinaliza CEDEM da Unesp como Lugar de Memória em São Paulo",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/ouvidoria-itinerante-direitos-em-movimento-leva-servicos-e-acoes-de-cidadania-a-populacao-de-muana-no-marajo-pa",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/ouvidoria-itinerante-direitos-em-movimento-leva-servicos-e-acoes-de-cidadania-a-populacao-de-muana-no-marajo-pa",
+      "title": "Ouvidoria Itinerante: Direitos em Movimento leva serviços e ações de cidadania à população de Muaná, no Marajó (PA)",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/etapas-livres-do-encontro-nacional-de-politicas-para-a-poprua-reunem-participantes-de-12-estados-e-somam-515-recomendacoes",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/etapas-livres-do-encontro-nacional-de-politicas-para-a-poprua-reunem-participantes-de-12-estados-e-somam-515-recomendacoes",
+      "title": "Etapas livres do Encontro Nacional de Políticas para a PopRua reúnem participantes de 12 estados e somam 515 recomendações",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-amplia-atuacao-no-marajo-atraves-do-programa-cidadania-marajo-com-acesso-a-agua-potavel-forum-da-sociedade-civil-e-servicos-itinerantes",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-amplia-atuacao-no-marajo-atraves-do-programa-cidadania-marajo-com-acesso-a-agua-potavel-forum-da-sociedade-civil-e-servicos-itinerantes",
+      "title": "MDHC amplia atuação no Marajó através do Programa Cidadania Marajó com acesso à água potável, fórum da sociedade civil e serviços itinerantes",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/estado-e-familiares-de-francisco-bezerra-celebram-acordo-de-reparacao-firmado-junto-a-corte-interamericana",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/estado-e-familiares-de-francisco-bezerra-celebram-acordo-de-reparacao-firmado-junto-a-corte-interamericana",
+      "title": "Estado e familiares de Francisco Bezerra celebram acordo de reparação firmado junto à Comissão Interamericana",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/governo-do-brasil-regulamenta-fluxo-nacional-contra-o-casamento-infantil-e-fortalece-atuacao-dos-conselhos-tutelares",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/governo-do-brasil-regulamenta-fluxo-nacional-contra-o-casamento-infantil-e-fortalece-atuacao-dos-conselhos-tutelares",
+      "title": "Governo do Brasil regulamenta fluxo nacional contra o casamento infantil e fortalece atuação dos Conselhos Tutelares",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-5165246183702349594",
       "url": "",
       "title": "Defensoria de SP inaugura Sala de Retratos e lança livro sobre seus 20 anos",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -40,7 +424,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-4139575607417910167",
+      "id": "urn:defensorias:-2783392285560125260",
       "url": "",
       "title": "Em livro sobre os 20 anos da Lei Maria da Penha, integrantes da Defensoria de SP discutem o uso de acusações de alienação parental",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -52,7 +436,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-7730988479942633904",
+      "id": "urn:defensorias:1070468773403188430",
       "url": "",
       "title": "Defensoria Pública de SP abre inscrições para o mutirão #DáPraResolver em Guarulhos",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -64,7 +448,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-4125467435584714990",
+      "id": "urn:defensorias:4949461376848674134",
       "url": "",
       "title": "Defensoria de SP obtém liminar para religar energia de mulher que teve a luz cortada por dívida em nome do ex-companheiro",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -138,7 +522,7 @@
     {
       "id": "https://defensoria.am.def.br/2026/11/27/defensoria-realiza-primeira-acao-de-atendimento-para-regularizacao-fundiaria-voltada-aos-profissionais-da-educacao-da-zona-rural/",
       "url": "https://defensoria.am.def.br/2026/11/27/defensoria-realiza-primeira-acao-de-atendimento-para-regularizacao-fundiaria-voltada-aos-profissionais-da-educacao-da-zona-rural/",
-      "title": "Defensoria Pública promove regularização fundiária para profissionais da educação rural",
+      "title": "Defensoria Pública promove regularização fundiária para profissionais da educação",
       "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
       "date_published": "2026-11-27T00:00:00",
       "tags": [
@@ -152,6 +536,30 @@
       "url": "https://defensoria.am.def.br/2026/11/27/defensoria-itinerante-encerra-acao-em-sao-gabriel-da-cachoeira-com-mais-de-350-atendimentos/",
       "title": "Defensoria Itinerante encerra ação em São Gabriel da Cachoeira com mais de 350 atendimentos",
       "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-5348662788314847560",
+      "url": "",
+      "title": "27 de novembro de 2026",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-2688304592566317039",
+      "url": "",
+      "title": "Djamila Ribeiro na Defensoria: encontro no Novembro Negro destaca escuta, memória e compromisso com uma Justiça antirracista",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
       "date_published": "2026-11-27T00:00:00",
       "tags": [
         "Brasil",
@@ -177,6 +585,30 @@
       "title": "Defensoria Pública e Universidade La Salle firmam parceria na área de mediação familiar",
       "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
       "date_published": "2026-11-27T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/governo-do-brasil-anuncia-criacao-da-rede-de-pesquisa-para-identificacao-de-mortos-e-desaparecidos-politicos-da-ditadura",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/governo-do-brasil-anuncia-criacao-da-rede-de-pesquisa-para-identificacao-de-mortos-e-desaparecidos-politicos-da-ditadura",
+      "title": "Governo do Brasil anuncia criação da Rede de Pesquisa para identificação de mortos e desaparecidos políticos da ditadura",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-inaugura-nesta-sexta-feira-27-placa-que-reconhece-igreja-de-nossa-senhora-do-rosario-dos-homens-pretos-como-lugar-de-memoria-em-sao-paulo",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-inaugura-nesta-sexta-feira-27-placa-que-reconhece-igreja-de-nossa-senhora-do-rosario-dos-homens-pretos-como-lugar-de-memoria-em-sao-paulo",
+      "title": "MDHC inaugura nesta sexta-feira (27) placa que reconhece Igreja de Nossa Senhora do Rosário dos Homens Pretos como lugar de memória, em São Paulo",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
       "tags": [
         "Brasil",
         "Sudamérica",
@@ -256,10 +688,10 @@
       ]
     },
     {
-      "id": "https://www.defensoria.rs.def.br/justica-restabelece-interdicao-parcial-de-penitenciarias-de-charqueadas-por-calor-excessivo-apos-manifestacao-da-defensoria-publ",
-      "url": "https://www.defensoria.rs.def.br/justica-restabelece-interdicao-parcial-de-penitenciarias-de-charqueadas-por-calor-excessivo-apos-manifestacao-da-defensoria-publ",
-      "title": "DPE reforça pedido de medidas contra o calor excessivo em penitenciárias estaduais de Charqueadas",
-      "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
+      "id": "urn:defensorias:6950247180435512473",
+      "url": "",
+      "title": "26 de novembro de 2026",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
       "date_published": "2026-11-26T00:00:00",
       "tags": [
         "Brasil",
@@ -268,7 +700,151 @@
       ]
     },
     {
-      "id": "urn:defensorias:-3597812724362618739",
+      "id": "urn:defensorias:-746277249524202842",
+      "url": "",
+      "title": "Assessoria de Estágio prorroga prazo para entrega de documentação de classificados na seleção de estágio em Direito",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-9134685471279910051",
+      "url": "",
+      "title": "Assessoria de Estágio convoca aprovados na seleção simplificada de estágio em Direito para posse em Aracati e Fortaleza",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-7411163698007119776",
+      "url": "",
+      "title": "Assessoria de Estágio divulga resultado final e homologação de seleção na área do Direito para atuação em Aracati",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:3176927159467996419",
+      "url": "",
+      "title": "Defensoria abre seleção simplificada de estágio de graduação em Direito para atuação em Caucaia",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-1739037678504388682",
+      "url": "",
+      "title": "Ceará recebe cinco Selos Esperança Garcia 2026 e é o estado nordestino mais premiado",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:8128364419222809756",
+      "url": "",
+      "title": "Defensoria articula plano para levar assistência religiosa de matriz africana às unidades prisionais do Ceará",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-8093746326654827187",
+      "url": "",
+      "title": "Defensoria do Ceará recebe duas vans para atendimento de mulheres em situação de violência",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:3139045598765881846",
+      "url": "",
+      "title": "Atuação da Defensoria Pública ajuda consumidora da zona rural na troca de um climatizador para seu filho com deficiência",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-26T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/no-marajo-mdhc-conclui-entrega-de-16-embarcacoes-para-conselhos-tutelares",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/no-marajo-mdhc-conclui-entrega-de-16-embarcacoes-para-conselhos-tutelares",
+      "title": "No Marajó, MDHC conclui entrega de 16 embarcações para Conselhos Tutelares",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-25T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/brasil-leva-politicas-para-a-populacao-lgbtqia-a-forum-da-onu-em-genebra",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/brasil-leva-politicas-para-a-populacao-lgbtqia-a-forum-da-onu-em-genebra",
+      "title": "Brasil leva políticas para a população LGBTQIA+ a fórum da ONU em Genebra",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-25T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-inaugura-nesta-quinta-feira-26-placa-que-reconhece-cedem-unesp-como-lugar-de-memoria-em-sao-paulo",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-inaugura-nesta-quinta-feira-26-placa-que-reconhece-cedem-unesp-como-lugar-de-memoria-em-sao-paulo",
+      "title": "MDHC inaugura nesta quinta-feira (26) placa que reconhece CEDEM/UNESP como lugar de memória, em São Paulo",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-25T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/em-audiencia-na-corte-interamericana-de-direitos-humanos-brasil-admite-responsabilidade-parcial-por-violacoes-contra-luiza-melinho",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/em-audiencia-na-corte-interamericana-de-direitos-humanos-brasil-admite-responsabilidade-parcial-por-violacoes-contra-luiza-melinho",
+      "title": "Em audiência na Corte Interamericana de Direitos Humanos, Brasil admite responsabilidade parcial por violações contra Luiza Melinho",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-11-25T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-9166340373832835066",
       "url": "",
       "title": "Defensoria de SP obtém anulação de multa ambiental de mais de R$ 1 milhão aplicada a pescador em Ubatuba",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -280,7 +856,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:3427899446147665648",
+      "id": "urn:defensorias:-7831585427107276817",
       "url": "",
       "title": "Comunidade quilombola de Mongaguá obtém decisão contra exigências indevidas para registro de associação",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -376,7 +952,19 @@
       ]
     },
     {
-      "id": "urn:defensorias:-722210362515018630",
+      "id": "urn:defensorias:7174823138648702424",
+      "url": "",
+      "title": "25 de novembro de 2026",
+      "summary": "Defensoria Pública do Estado do Ceará (Brasil)",
+      "date_published": "2026-11-25T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:3435821955143803987",
       "url": "",
       "title": "Black Friday: Defensoria de SP orienta consumidores na Estação Palmeiras-Barra Funda nesta quarta (25)",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -412,18 +1000,6 @@
       ]
     },
     {
-      "id": "https://defensoria.rj.def.br/noticia/detalhes/33181-DPRJ-marca-presenca-em-Coloquio-Internacional-sobre-Cuidado-da-Crianca-e-do-Adolescente",
-      "url": "https://defensoria.rj.def.br/noticia/detalhes/33181-DPRJ-marca-presenca-em-Coloquio-Internacional-sobre-Cuidado-da-Crianca-e-do-Adolescente",
-      "title": "Defensoria marca presença em Colóquio Internacional sobre Cuidado da Criança e do Adolescente",
-      "summary": "Defensoria Pública do Estado do Rio de Janeiro (Brasil)",
-      "date_published": "2026-11-24T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
       "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4397/",
       "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4397/",
       "title": "Defensoria Pública de Pernambuco orienta consumidores sobre cuidados na Black Friday",
@@ -441,78 +1017,6 @@
       "title": "Defensoria Pública de Pernambuco orienta sobre abandono afetivo e o dever de cuidado parental",
       "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
       "date_published": "2026-11-24T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/11/24/emenda-propoe-recomposicao-de-r-6998-milhoes-para-a-defensoria-publica-em-2027/",
-      "url": "https://defensoria.am.def.br/2026/11/24/emenda-propoe-recomposicao-de-r-6998-milhoes-para-a-defensoria-publica-em-2027/",
-      "title": "Emenda propõe recomposição de R$ 69,98 milhões para a Defensoria Pública do Amazonas em 2027",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-24T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/11/24/nucleo-especializado-da-defensoria-atua-na-defesa-dos-direitos-do-consumidor/",
-      "url": "https://defensoria.am.def.br/2026/11/24/nucleo-especializado-da-defensoria-atua-na-defesa-dos-direitos-do-consumidor/",
-      "title": "Núcleo especializado da Defensoria atua na defesa dos direitos do consumidor",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-24T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/11/24/defensoria-consegue-na-justica-transferencia-de-paciente-em-estado-grave-de-eirunepe-para-manaus/",
-      "url": "https://defensoria.am.def.br/2026/11/24/defensoria-consegue-na-justica-transferencia-de-paciente-em-estado-grave-de-eirunepe-para-manaus/",
-      "title": "Defensoria garante na Justiça transferência de paciente grave de Eirunepé para Manaus",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-24T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/11/24/centro-de-estagio-academico-da-defensoria-passa-a-atender-em-novo-endereco-em-manaus/",
-      "url": "https://defensoria.am.def.br/2026/11/24/centro-de-estagio-academico-da-defensoria-passa-a-atender-em-novo-endereco-em-manaus/",
-      "title": "Centro de Estágio Acadêmico da Defensoria passa a atender em novo endereço em Manaus",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-24T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/11/24/defensoria-inaugura-posto-de-atendimento-avancado-em-urucurituba-e-passa-a-atender-a-populacao-todos-os-dias/",
-      "url": "https://defensoria.am.def.br/2026/11/24/defensoria-inaugura-posto-de-atendimento-avancado-em-urucurituba-e-passa-a-atender-a-populacao-todos-os-dias/",
-      "title": "Defensoria inaugura Posto de Atendimento em Urucurituba para atender a população",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-24T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.rj.def.br/noticia/detalhes/33179-DPRJ-participa-de-painel-sobre-inovacao-com-grandes-instituicoes-do-Judiciario-do-Rio",
-      "url": "https://defensoria.rj.def.br/noticia/detalhes/33179-DPRJ-participa-de-painel-sobre-inovacao-com-grandes-instituicoes-do-Judiciario-do-Rio",
-      "title": "Defensoria participa de painel sobre inovação com grandes instituições do estado do RJ",
-      "summary": "Defensoria Pública do Estado do Rio de Janeiro (Brasil)",
-      "date_published": "2026-11-23T00:00:00",
       "tags": [
         "Brasil",
         "Sudamérica",
@@ -556,55 +1060,7 @@
       ]
     },
     {
-      "id": "https://defensoria.am.def.br/2026/11/23/defensoria-publica-apresenta-exposicao-sem-medo-de-viver-no-forum-henoch-reis/",
-      "url": "https://defensoria.am.def.br/2026/11/23/defensoria-publica-apresenta-exposicao-sem-medo-de-viver-no-forum-henoch-reis/",
-      "title": "Defensoria Pública apresenta exposição ‘Sem Medo de Viver’ no Fórum Henoch Reis",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-23T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/11/23/defensoria-ta-na-area-saiba-como-agendar-atendimento-para-a-acao-deste-sabado-no-centro-de-manaus/",
-      "url": "https://defensoria.am.def.br/2026/11/23/defensoria-ta-na-area-saiba-como-agendar-atendimento-para-a-acao-deste-sabado-no-centro-de-manaus/",
-      "title": "‘Defensoria Tá na Área’: saiba como agendar atendimento para a ação deste sábado no Centro de Manaus",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-23T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/11/23/defensoria-obtem-absolvicao-de-indigena-da-etnia-kulina-em-julgamento-por-homicidio-em-jurua/",
-      "url": "https://defensoria.am.def.br/2026/11/23/defensoria-obtem-absolvicao-de-indigena-da-etnia-kulina-em-julgamento-por-homicidio-em-jurua/",
-      "title": "Defensoria obtém absolvição de indígena em julgamento por homicídio em Juruá",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-23T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/11/22/com-recorde-de-inscricoes-defensoria-publica-realiza-prova-de-selecao-para-estagio-de-direito-em-manaus/",
-      "url": "https://defensoria.am.def.br/2026/11/22/com-recorde-de-inscricoes-defensoria-publica-realiza-prova-de-selecao-para-estagio-de-direito-em-manaus/",
-      "title": "Com recorde de inscrições, Defensoria realiza prova de seleção para estágio de Direito em Manaus",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-11-22T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "urn:defensorias:4944591136747967298",
+      "id": "urn:defensorias:-2430771497967019493",
       "url": "",
       "title": "Corregedor-Geral da Defensoria Pública de SP é eleito como presidente do Conselho Nacional de Corregedoras e Corregedores-Gerais das Defensorias Públicas dos Estados do Distrito Federal e da União (CNCG)",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -633,18 +1089,6 @@
       "title": "Núcleo de Sucessões da Defensoria Pública de Pernambuco oferece assistência jurídica para garantir direitos de herdeiros",
       "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
       "date_published": "2026-11-18T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.defensoria.pe.def.br/noticias/detalhe/4388/",
-      "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4388/",
-      "title": "NUTHAM fortalece a defesa do direito à moradia e a proteção de comunidades em situação de vulnerabilidade",
-      "summary": "Defensoria Pública do Estado de Pernambuco (Brasil)",
-      "date_published": "2026-11-17T00:00:00",
       "tags": [
         "Brasil",
         "Sudamérica",

@@ -4,6 +4,18 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-chile.json",
   "items": [
     {
+      "id": "https://www.indh.cl/indh-valparaiso-artequin-vina-jugar-es-un-derecho/",
+      "url": "https://www.indh.cl/indh-valparaiso-artequin-vina-jugar-es-un-derecho/",
+      "title": "INDH Valparaíso y Artequin Viña del Mar informan resultados de la muestra “Jugar es un derecho”",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-11-30T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://www.indh.cl/indh-los-rios-violencia-contra-mujeres/",
       "url": "https://www.indh.cl/indh-los-rios-violencia-contra-mujeres/",
       "title": "“La violencia contra las mujeres no es un asunto privado”: Jefa de INDH Los Ríos participó en acto del 25N",
@@ -88,7 +100,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:2254295006293222877",
+      "id": "urn:defensorias:-2346430076002170394",
       "url": "",
       "title": "ADN | Defensoría de la Niñez alerta en el Congreso...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -108,7 +120,7 @@
       "tags": [
         "Chile",
         "Sudamérica",
-        "noticias"
+        "noticias_regionales"
       ]
     },
     {
@@ -124,19 +136,7 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-arica-y-parinacota-escuela-formacion/",
-      "url": "https://www.indh.cl/indh-arica-y-parinacota-escuela-formacion/",
-      "title": "INDH Arica y Parinacota finalizó Escuela de Formación en la que líderes sociales adquirieron herramientas para enfrentar vulneraciones ambientales",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-11-23T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "urn:defensorias:3205522247974982991",
+      "id": "urn:defensorias:-4483195249341885398",
       "url": "",
       "title": "Defensoría de la Niñez presenta en el Congreso muestra que ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -148,7 +148,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:5597065377163118823",
+      "id": "urn:defensorias:4791682421084263176",
       "url": "",
       "title": "Informe Anual 2026: Defensoría de la Niñez alerta brechas en ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -160,7 +160,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-1213561762221474608",
+      "id": "urn:defensorias:8582442936009567201",
       "url": "",
       "title": "Emol | Defensoría de la Niñez alerta por cuidado alternativo:...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:201866779011646958",
+      "id": "urn:defensorias:2299361723895923878",
       "url": "",
       "title": "La Tercera | “El Estado falló”: defensor de la Niñez...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -184,7 +184,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-8879910361928478052",
+      "id": "urn:defensorias:-5371280522766008990",
       "url": "",
       "title": "Defensoría de la Niñez buscará revertir inadmisibilidad de amparo ante ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -196,7 +196,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-8385713122309000161",
+      "id": "urn:defensorias:8172574665266081754",
       "url": "",
       "title": "Defensoría de la Niñez y UNICEF impulsan mecanismo de monitoreo ...",
       "summary": "Defensoría de la Niñez (Chile)",
