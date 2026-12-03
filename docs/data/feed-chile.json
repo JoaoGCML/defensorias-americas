@@ -4,7 +4,43 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-chile.json",
   "items": [
     {
-      "id": "urn:defensorias:35860888964640571",
+      "id": "https://www.indh.cl/reforma-al-indh-finalizan-audiencias/",
+      "url": "https://www.indh.cl/reforma-al-indh-finalizan-audiencias/",
+      "title": "Reforma al INDH: Finalizan las audiencias públicas con advertencias sobre pérdida de autonomía, atribuciones y presencia territorial",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-02T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.indh.cl/indh-rios-premio-relatos-que-fluyen/",
+      "url": "https://www.indh.cl/indh-rios-premio-relatos-que-fluyen/",
+      "title": "INDH de Los Ríos premió a participantes del concurso de microcuentos “Relatos que fluyen” y presentó libro con sus obras en Valdivia",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-02T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.indh.cl/indh-aysen-visita-melinka/",
+      "url": "https://www.indh.cl/indh-aysen-visita-melinka/",
+      "title": "INDH Aysén realizó visita a Melinka para conocer brechas en el ejercicio de derechos y fortalecer el trabajo con instituciones y comunidad",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-02T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:3782178784844994115",
       "url": "",
       "title": "Defensoría de la Niñez firma convenio de colaboración con UNIACC ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -76,18 +112,6 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-araucania-ruralidad-convivencia-teatro/",
-      "url": "https://www.indh.cl/indh-araucania-ruralidad-convivencia-teatro/",
-      "title": "Ruralidad y convivencia escolar: INDH La Araucanía y la compañía de teatro Karamelos presentaron obra sobre el respeto a las diferencias en escuela de Ercilla",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-11-25T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
       "id": "https://www.indh.cl/indh-biobio-conversatorio-derechos-humanos-democracia/",
       "url": "https://www.indh.cl/indh-biobio-conversatorio-derechos-humanos-democracia/",
       "title": "Derechos humanos y democracia: Jefa de INDH Biobío expuso en conversatorio organizado en la Universidad de Concepción",
@@ -96,7 +120,7 @@
       "tags": [
         "Chile",
         "Sudamérica",
-        "noticias"
+        "noticias_regionales"
       ]
     },
     {
@@ -108,23 +132,11 @@
       "tags": [
         "Chile",
         "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.indh.cl/indh-ohiggins-talleres-carabineros/",
-      "url": "https://www.indh.cl/indh-ohiggins-talleres-carabineros/",
-      "title": "INDH O’Higgins realizó talleres con funcionarias y funcionarios de Carabineros sobre función policial y uso de la fuerza en Rancagua y Pichilemu",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-11-24T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
         "noticias_regionales"
       ]
     },
     {
-      "id": "urn:defensorias:-3791332426136911953",
+      "id": "urn:defensorias:-1023117266486586551",
       "url": "",
       "title": "ADN | Defensoría de la Niñez alerta en el Congreso...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -136,19 +148,7 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-tarapaca-cierran-vertedero/",
-      "url": "https://www.indh.cl/indh-tarapaca-cierran-vertedero/",
-      "title": "Tras una serie de gestiones realizadas por la sede regional del INDH cierran vertedero clandestino que afectaba a comunidad en Tarapacá",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-11-23T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "urn:defensorias:-6662253797648763217",
+      "id": "urn:defensorias:7485528042972616982",
       "url": "",
       "title": "Defensoría de la Niñez presenta en el Congreso muestra que ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -160,7 +160,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:5436909399057483446",
+      "id": "urn:defensorias:8033217675392818769",
       "url": "",
       "title": "Informe Anual 2026: Defensoría de la Niñez alerta brechas en ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:7491745603657582867",
+      "id": "urn:defensorias:1737719127964504965",
       "url": "",
       "title": "Emol | Defensoría de la Niñez alerta por cuidado alternativo:...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -184,7 +184,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-1726476052825591135",
+      "id": "urn:defensorias:-6164524047087373106",
       "url": "",
       "title": "La Tercera | “El Estado falló”: defensor de la Niñez...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -196,7 +196,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-6019686143859937405",
+      "id": "urn:defensorias:-812379178705964536",
       "url": "",
       "title": "Defensoría de la Niñez buscará revertir inadmisibilidad de amparo ante ...",
       "summary": "Defensoría de la Niñez (Chile)",

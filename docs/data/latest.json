@@ -1,6 +1,6 @@
 {
   "dias": 30,
-  "timestamp": "20261202_0403",
+  "timestamp": "20261203_0845",
   "instituciones": [
     {
       "pais": "Argentina",
@@ -33,7 +33,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.139712"
+      "timestamp": "2026-12-03T08:44:09.349659"
     },
     {
       "pais": "Argentina",
@@ -61,7 +61,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.143385"
+      "timestamp": "2026-12-03T08:44:09.353658"
     },
     {
       "pais": "Argentina",
@@ -82,7 +82,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.143870"
+      "timestamp": "2026-12-03T08:44:09.354314"
     },
     {
       "pais": "Bolivia",
@@ -113,6 +113,20 @@
         }
       ],
       "todos_items": [
+        {
+          "titulo": "DEFENSORÍA DEL PUEBLO MONITOREA TERCER DIA DE PARO INDEFINIDO DE TRANSPORTE Y REGISTRA INTERVENCIÓN POLICIAL EN LA PAZ",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-monitorea-tercer-dia-de-paro-indefinido-de-transporte-y-registra-intervencion-policial-en-la-paz",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensor del Pueblo impulsa ruta interinstitucional para proteger a niñez y adolescencia en situación de calle",
+          "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-impulsa-ruta-interinstitucional-para-proteger-a-ninyez-y-adolescencia-en-situacion-de-calle",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
         {
           "titulo": "DEFENSORÍA DEL PUEBLO MONITOREA PARO NACIONAL DEL TRANSPORTE Y VERIFICA ARRESTO DE 20 PERSONAS EN EL ALTO",
           "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-monitorea-paro-nacional-del-transporte-y-verifica-arresto-de-20-personas-en-el-alto",
@@ -168,23 +182,23 @@
           "fecha": "2026-11-27T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensor del Pueblo y la Universidad Privada Domingo Savio impulsan capacitación en derechos humanos y prevención de la tortura",
-          "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-y-la-universidad-privada-domingo-savio-impulsan-capacitacion-en-derechos-humanos-y-prevencion-de-la-tortura",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Potosí: Defensor del Pueblo impulsa la campaña “¿Quién paga la cuenta?” para sensibilizar sobre el impacto de la violencia contra las mujeres",
-          "url": "https://www.defensoria.gob.bo/noticias/potosidefensor-del-pueblo-impulsa-la-campanya-quien-paga-la-cuenta-%E2%80%9D-para-sensibilizar-sobre-el-impacto-de-la-violencia-contra-las-mujeres",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_en_periodo": [
+        {
+          "titulo": "DEFENSORÍA DEL PUEBLO MONITOREA TERCER DIA DE PARO INDEFINIDO DE TRANSPORTE Y REGISTRA INTERVENCIÓN POLICIAL EN LA PAZ",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-monitorea-tercer-dia-de-paro-indefinido-de-transporte-y-registra-intervencion-policial-en-la-paz",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensor del Pueblo impulsa ruta interinstitucional para proteger a niñez y adolescencia en situación de calle",
+          "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-impulsa-ruta-interinstitucional-para-proteger-a-ninyez-y-adolescencia-en-situacion-de-calle",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
         {
           "titulo": "DEFENSORÍA DEL PUEBLO MONITOREA PARO NACIONAL DEL TRANSPORTE Y VERIFICA ARRESTO DE 20 PERSONAS EN EL ALTO",
           "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-monitorea-paro-nacional-del-transporte-y-verifica-arresto-de-20-personas-en-el-alto",
@@ -233,25 +247,11 @@
           "fecha": "2026-11-27T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensor del Pueblo y la Universidad Privada Domingo Savio impulsan capacitación en derechos humanos y prevención de la tortura",
-          "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-y-la-universidad-privada-domingo-savio-impulsan-capacitacion-en-derechos-humanos-y-prevencion-de-la-tortura",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Potosí: Defensor del Pueblo impulsa la campaña “¿Quién paga la cuenta?” para sensibilizar sobre el impacto de la violencia contra las mujeres",
-          "url": "https://www.defensoria.gob.bo/noticias/potosidefensor-del-pueblo-impulsa-la-campanya-quien-paga-la-cuenta-%E2%80%9D-para-sensibilizar-sobre-el-impacto-de-la-violencia-contra-las-mujeres",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.144082"
+      "timestamp": "2026-12-03T08:44:09.354614"
     },
     {
       "pais": "Brasil",
@@ -476,7 +476,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.144470"
+      "timestamp": "2026-12-03T08:44:09.355128"
     },
     {
       "pais": "Brasil",
@@ -495,6 +495,48 @@
       ],
       "todos_items": [
         {
+          "titulo": "Disque 100 recebe prêmio nacional por iniciativas de modernização e qualificação do atendimento",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/disque-100-recebe-premio-nacional-por-iniciativas-de-modernizacao-e-qualificacao-do-atendimento",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Disque 100: MDHC promove letramento racial a profissionais que atuam no serviço",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/disque-100-mdhc-promove-letramento-racial-a-profissionais-que-atuam-no-servico",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Encontro nacional debate uso de evidências em direitos humanos e premia pesquisas em Brasília",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/encontro-nacional-debate-uso-de-evidencias-em-direitos-humanos-e-premia-pesquisas-em-brasilia",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Na Unesco, MDHC apresenta política de proteção de crianças e adolescentes no ambiente digital",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/na-unesco-mdhc-apresenta-politica-de-protecao-de-criancas-e-adolescentes-no-ambiente-digital",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Celebração marca os 20 anos da Rede de Atenção às Pessoas Egressas do Sistema Prisional",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/celebracao-marca-os-20-anos-da-rede-de-atencao-as-pessoas-egressas-do-sistema-prisional",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Mostra de Cinema e Direitos Humanos passa a ser política pública permanente do MDHC",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mostra-de-cinema-e-direitos-humanos-passa-a-ser-politica-publica-permanente-do-mdhc",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Com presença do MDHC, encontro Brasil que Cuida destaca o direito ao cuidado e à participação na vida pública",
           "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/com-presenca-do-mdhc-encontro-brasil-que-cuida-destaca-o-direito-ao-cuidado-e-a-participacao-na-vida-publica",
           "fecha": "2026-12-01T00:00:00",
@@ -589,54 +631,54 @@
           "titulo": "Igreja de Nossa Senhora do Rosário dos Homens Pretos é reconhecida como lugar de memória em São Paulo",
           "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/igreja-de-nossa-senhora-do-rosario-dos-homens-pretos-e-reconhecida-como-lugar-de-memoria-em-sao-paulo",
           "fecha": "2026-11-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MDHC alcança 46% de pessoas negras em seu quadro e supera meta de 30%",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-alcanca-46-de-pessoas-negras-em-seu-quadro-e-supera-meta-de-30",
-          "fecha": "2026-11-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Cidadania PopRua amplia atendimento com três novas unidades em Salvador",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/cidadania-poprua-amplia-atendimento-com-tres-novas-unidades-em-salvador",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "No Centro de Treinamento Paralímpico Brasileiro, MDHC destaca papel do esporte na inclusão",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/no-centro-de-treinamento-paralimpico-brasileiro-mdhc-destaca-papel-do-esporte-na-inclusao",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Conanda realiza assembleia descentralizada no Recife para debater políticas de proteção à infância e à adolescência",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/conanda-realiza-assembleia-descentralizada-no-recife-para-debater-politicas-de-protecao-a-infancia-e-a-adolescencia",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "26º Encontro Nacional do PPCAAM fortalece estratégias de proteção à vida de crianças e adolescentes ameaçados de morte",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/26o-encontro-nacional-do-ppcaam-fortalece-estrategias-de-protecao-a-vida-de-criancas-e-adolescentes-ameacados-de-morte",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Lugares pela Memória: MDHC acompanha aprovação do tombamento do antigo DOI-CODI do Rio de Janeiro",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/lugares-pela-memoria-mdhc-acompanha-aprovacao-do-tombamento-do-antigo-doi-codi-do-rio-de-janeiro",
-          "fecha": "2026-11-27T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         }
       ],
       "items_en_periodo": [
         {
+          "titulo": "Disque 100 recebe prêmio nacional por iniciativas de modernização e qualificação do atendimento",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/disque-100-recebe-premio-nacional-por-iniciativas-de-modernizacao-e-qualificacao-do-atendimento",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Disque 100: MDHC promove letramento racial a profissionais que atuam no serviço",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/disque-100-mdhc-promove-letramento-racial-a-profissionais-que-atuam-no-servico",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Encontro nacional debate uso de evidências em direitos humanos e premia pesquisas em Brasília",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/encontro-nacional-debate-uso-de-evidencias-em-direitos-humanos-e-premia-pesquisas-em-brasilia",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Na Unesco, MDHC apresenta política de proteção de crianças e adolescentes no ambiente digital",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/na-unesco-mdhc-apresenta-politica-de-protecao-de-criancas-e-adolescentes-no-ambiente-digital",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Celebração marca os 20 anos da Rede de Atenção às Pessoas Egressas do Sistema Prisional",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/celebracao-marca-os-20-anos-da-rede-de-atencao-as-pessoas-egressas-do-sistema-prisional",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Mostra de Cinema e Direitos Humanos passa a ser política pública permanente do MDHC",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mostra-de-cinema-e-direitos-humanos-passa-a-ser-politica-publica-permanente-do-mdhc",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Com presença do MDHC, encontro Brasil que Cuida destaca o direito ao cuidado e à participação na vida pública",
           "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/com-presenca-do-mdhc-encontro-brasil-que-cuida-destaca-o-direito-ao-cuidado-e-a-participacao-na-vida-publica",
           "fecha": "2026-12-01T00:00:00",
@@ -733,53 +775,11 @@
           "fecha": "2026-11-30T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "MDHC alcança 46% de pessoas negras em seu quadro e supera meta de 30%",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-alcanca-46-de-pessoas-negras-em-seu-quadro-e-supera-meta-de-30",
-          "fecha": "2026-11-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Cidadania PopRua amplia atendimento com três novas unidades em Salvador",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/cidadania-poprua-amplia-atendimento-com-tres-novas-unidades-em-salvador",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "No Centro de Treinamento Paralímpico Brasileiro, MDHC destaca papel do esporte na inclusão",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/no-centro-de-treinamento-paralimpico-brasileiro-mdhc-destaca-papel-do-esporte-na-inclusao",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Conanda realiza assembleia descentralizada no Recife para debater políticas de proteção à infância e à adolescência",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/conanda-realiza-assembleia-descentralizada-no-recife-para-debater-politicas-de-protecao-a-infancia-e-a-adolescencia",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "26º Encontro Nacional do PPCAAM fortalece estratégias de proteção à vida de crianças e adolescentes ameaçados de morte",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/26o-encontro-nacional-do-ppcaam-fortalece-estrategias-de-protecao-a-vida-de-criancas-e-adolescentes-ameacados-de-morte",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Lugares pela Memória: MDHC acompanha aprovação do tombamento do antigo DOI-CODI do Rio de Janeiro",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/lugares-pela-memoria-mdhc-acompanha-aprovacao-do-tombamento-do-antigo-doi-codi-do-rio-de-janeiro",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.144655"
+      "timestamp": "2026-12-03T08:44:09.355958"
     },
     {
       "pais": "Brasil",
@@ -800,7 +800,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.145337"
+      "timestamp": "2026-12-03T08:44:09.356542"
     },
     {
       "pais": "Brasil",
@@ -813,8 +813,8 @@
         {
           "url": "https://www.defensoria.sp.def.br/noticias",
           "tipo": "noticias",
-          "ok": false,
-          "items": 0
+          "ok": true,
+          "items": 8
         },
         {
           "url": "https://www.defensoria.sp.def.br/imprensa",
@@ -823,11 +823,125 @@
           "items": 0
         }
       ],
-      "todos_items": [],
-      "items_en_periodo": [],
+      "todos_items": [
+        {
+          "titulo": "Defensoria de SP inaugura Sala de Retratos e lança livro sobre seus 20 anos",
+          "url": "",
+          "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Em livro sobre os 20 anos da Lei Maria da Penha, integrantes da Defensoria de SP discutem o uso de acusações de alienação parental",
+          "url": "",
+          "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública de SP abre inscrições para o mutirão #DáPraResolver em Guarulhos",
+          "url": "",
+          "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria de SP obtém liminar para religar energia de mulher que teve a luz cortada por dívida em nome do ex-companheiro",
+          "url": "",
+          "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria de SP obtém anulação de multa ambiental de mais de R$ 1 milhão aplicada a pescador em Ubatuba",
+          "url": "",
+          "fecha": "2026-11-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Comunidade quilombola de Mongaguá obtém decisão contra exigências indevidas para registro de associação",
+          "url": "",
+          "fecha": "2026-11-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Black Friday: Defensoria de SP orienta consumidores na Estação Palmeiras-Barra Funda nesta quarta (25)",
+          "url": "",
+          "fecha": "2026-11-24T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Corregedor-Geral da Defensoria Pública de SP é eleito como presidente do Conselho Nacional de Corregedoras e Corregedores-Gerais das Defensorias Públicas dos Estados do Distrito Federal e da União (CNCG)",
+          "url": "",
+          "fecha": "2026-11-19T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        }
+      ],
+      "items_en_periodo": [
+        {
+          "titulo": "Defensoria de SP inaugura Sala de Retratos e lança livro sobre seus 20 anos",
+          "url": "",
+          "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Em livro sobre os 20 anos da Lei Maria da Penha, integrantes da Defensoria de SP discutem o uso de acusações de alienação parental",
+          "url": "",
+          "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública de SP abre inscrições para o mutirão #DáPraResolver em Guarulhos",
+          "url": "",
+          "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria de SP obtém liminar para religar energia de mulher que teve a luz cortada por dívida em nome do ex-companheiro",
+          "url": "",
+          "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria de SP obtém anulação de multa ambiental de mais de R$ 1 milhão aplicada a pescador em Ubatuba",
+          "url": "",
+          "fecha": "2026-11-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Comunidade quilombola de Mongaguá obtém decisão contra exigências indevidas para registro de associação",
+          "url": "",
+          "fecha": "2026-11-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Black Friday: Defensoria de SP orienta consumidores na Estação Palmeiras-Barra Funda nesta quarta (25)",
+          "url": "",
+          "fecha": "2026-11-24T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Corregedor-Geral da Defensoria Pública de SP é eleito como presidente do Conselho Nacional de Corregedoras e Corregedores-Gerais das Defensorias Públicas dos Estados do Distrito Federal e da União (CNCG)",
+          "url": "",
+          "fecha": "2026-11-19T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        }
+      ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.145998"
+      "timestamp": "2026-12-03T08:44:09.357237"
     },
     {
       "pais": "Brasil",
@@ -860,6 +974,27 @@
           "es_pdf": false
         },
         {
+          "titulo": "DPRJ e Light firmam acordo para garantir melhorias no fornecimento de energia em Paquetá",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33205-DPRJ-e-Light-firmam-acordo-para-garantir-melhorias-no-fornecimento-de-energia-em-Paqueta",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "DPRJ participa de encontro sobre justiça restaurativa e cooperação institucional",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33204-DPRJ-participa-de-encontro-sobre-justica-restaurativa-e-cooperacao-institucional",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública promove Seminário de Ideias e Instituições Constitucionais",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33203-Defensoria-Publica-promove-Seminario-de-Ideias-e-Instituicoes-Constitucionais",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoria Antirracista: seminário reúne diferentes vozes e apresenta ações de combate ao racismo",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33195-Defensoria-Antirracista-seminario-reune-diferentes-vozes-e-apresenta-acoes-de-combate-ao-racismo",
           "fecha": "2026-11-30T00:00:00",
@@ -891,27 +1026,6 @@
           "titulo": "Quilombo Sacopã conquista CNPJ com apoio jurídico da Coordenadoria de Promoção da Equidade Racial",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33190-Quilombo-Sacopa-conquista-CNPJ-com-apoio-juridico-da-Coordenadoria-de-Promocao-da-Equidade-Racial",
           "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ garante pleno restabelecimento de energia elétrica e água em Paquetá",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33189-DPRJ-garante-pleno-restabelecimento-de-energia-eletrica-e-agua-em-Paqueta",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Pomar e Coinfância reúnem adolescentes em encontro especial sobre direitos",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33188-Pomar-e-Coinfancia-reunem-adolescentes-em-encontro-especial-sobre-direitos",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ realiza Blitz da Saúde com palestra e exames voltados ao bem-estar",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33186-Blitz-da-Saude-oferece-exames-e-palestra-que-dao-atencao-ao-cuidado-na-DPRJ",
-          "fecha": "2026-11-25T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         }
@@ -932,6 +1046,27 @@
           "es_pdf": false
         },
         {
+          "titulo": "DPRJ e Light firmam acordo para garantir melhorias no fornecimento de energia em Paquetá",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33205-DPRJ-e-Light-firmam-acordo-para-garantir-melhorias-no-fornecimento-de-energia-em-Paqueta",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "DPRJ participa de encontro sobre justiça restaurativa e cooperação institucional",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33204-DPRJ-participa-de-encontro-sobre-justica-restaurativa-e-cooperacao-institucional",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública promove Seminário de Ideias e Instituições Constitucionais",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33203-Defensoria-Publica-promove-Seminario-de-Ideias-e-Instituicoes-Constitucionais",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoria Antirracista: seminário reúne diferentes vozes e apresenta ações de combate ao racismo",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33195-Defensoria-Antirracista-seminario-reune-diferentes-vozes-e-apresenta-acoes-de-combate-ao-racismo",
           "fecha": "2026-11-30T00:00:00",
@@ -965,32 +1100,11 @@
           "fecha": "2026-11-26T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ garante pleno restabelecimento de energia elétrica e água em Paquetá",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33189-DPRJ-garante-pleno-restabelecimento-de-energia-eletrica-e-agua-em-Paqueta",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Pomar e Coinfância reúnem adolescentes em encontro especial sobre direitos",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33188-Pomar-e-Coinfancia-reunem-adolescentes-em-encontro-especial-sobre-direitos",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ realiza Blitz da Saúde com palestra e exames voltados ao bem-estar",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33186-Blitz-da-Saude-oferece-exames-e-palestra-que-dao-atencao-ao-cuidado-na-DPRJ",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146689"
+      "timestamp": "2026-12-03T08:44:09.357655"
     },
     {
       "pais": "Brasil",
@@ -1009,6 +1123,20 @@
       ],
       "todos_items": [
         {
+          "titulo": "DPPE reforça garantia de direitos e leva assistência jurídica à população em situação de rua durante Ronda de Direitos",
+          "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4411/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública de Pernambuco amplia acesso à Justiça para pessoas em situação de rua na Casa do Pão",
+          "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4410/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Ações de cidadania da Defensoria Pública realizam mais de 100 atendimentos em Dois Unidos e Olinda",
           "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4407/",
           "fecha": "2026-12-01T00:00:00",
@@ -1074,20 +1202,6 @@
         {
           "titulo": "Defensoria Pública de Pernambuco realiza Ação de Cidadania em Enseada dos Corais e amplia acesso a direitos",
           "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4395/",
-          "fecha": "2026-11-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública de Pernambuco prestigia posse de Procuradores e Promotores de Justiça",
-          "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4394/",
-          "fecha": "2026-11-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública de Pernambuco prestigia posse do presidente do TRE-PE e reforça diálogo institucional",
-          "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4393/",
           "fecha": "2026-11-23T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -1095,6 +1209,20 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "DPPE reforça garantia de direitos e leva assistência jurídica à população em situação de rua durante Ronda de Direitos",
+          "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4411/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública de Pernambuco amplia acesso à Justiça para pessoas em situação de rua na Casa do Pão",
+          "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4410/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Ações de cidadania da Defensoria Pública realizam mais de 100 atendimentos em Dois Unidos e Olinda",
           "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4407/",
           "fecha": "2026-12-01T00:00:00",
@@ -1163,25 +1291,11 @@
           "fecha": "2026-11-23T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública de Pernambuco prestigia posse de Procuradores e Promotores de Justiça",
-          "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4394/",
-          "fecha": "2026-11-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública de Pernambuco prestigia posse do presidente do TRE-PE e reforça diálogo institucional",
-          "url": "https://www.defensoria.pe.def.br/noticias/detalhe/4393/",
-          "fecha": "2026-11-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146713"
+      "timestamp": "2026-12-03T08:44:09.357687"
     },
     {
       "pais": "Brasil",
@@ -1200,7 +1314,28 @@
       ],
       "todos_items": [
         {
-          "titulo": "Em Brasília, Defensoria apresenta ao INSS projeto para ampliar atendimento jurídico a comunidades ribeirinhas",
+          "titulo": "Defensoria do Amazonas participa de conferência internacional sobre acesso à Justiça",
+          "url": "https://defensoria.am.def.br/2026/12/02/defensoria-do-amazonas-participa-de-conferencia-internacional-sobre-acesso-a-justica/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria do Amazonas promove debate sobre punitivismo e encarceramento em massa",
+          "url": "https://defensoria.am.def.br/2026/12/02/defensoria-do-amazonas-promove-debate-sobre-punitivismo-e-encarceramento-em-massa/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Após audiência da Defensoria, Âmbar descarta instalação de medidores aéreos em Iranduba",
+          "url": "https://defensoria.am.def.br/2026/12/02/apos-audiencia-da-defensoria-ambar-descarta-instalacao-de-medidores-aereos-em-iranduba/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria apresenta ao INSS projeto para ampliar atendimento jurídico a comunidades ribeirinhas",
           "url": "https://defensoria.am.def.br/2026/12/01/em-brasilia-defensoria-apresenta-ao-inss-projeto-para-ampliar-atendimento-juridico-a-comunidades-ribeirinhas/",
           "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
@@ -1314,27 +1449,6 @@
         {
           "titulo": "Defensoria promove discussão sobre jurisprudência e experiências práticas no Tribunal do Júri",
           "url": "https://defensoria.am.def.br/2026/11/26/defensoria-promove-discussao-sobre-jurisprudencia-e-experiencias-praticas-no-tribunal-do-juri/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Projeto Gente da 319: Defensoria do Amazonas leva regularização fundiária à Vila do Puru Puru",
-          "url": "https://defensoria.am.def.br/2026/11/26/projeto-gente-da-319-defensoria-do-amazonas-leva-regularizacao-fundiaria-a-vila-do-puru-puru/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria garante na Justiça transparência em programa habitacional de Codajás",
-          "url": "https://defensoria.am.def.br/2026/11/26/justica-atende-a-pedido-da-defensoria-e-determina-transparencia-na-selecao-de-familias-para-programa-habitacional-em-codajas/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "‘Defensoria Tá na Área’ oferece atendimento jurídico gratuito neste sábado no Centro de Manaus",
-          "url": "https://defensoria.am.def.br/2026/11/26/defensoria-ta-na-area-oferece-atendimento-juridico-gratuito-neste-sabado-no-centro-de-manaus/",
           "fecha": "2026-11-26T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -1342,7 +1456,28 @@
       ],
       "items_en_periodo": [
         {
-          "titulo": "Em Brasília, Defensoria apresenta ao INSS projeto para ampliar atendimento jurídico a comunidades ribeirinhas",
+          "titulo": "Defensoria do Amazonas participa de conferência internacional sobre acesso à Justiça",
+          "url": "https://defensoria.am.def.br/2026/12/02/defensoria-do-amazonas-participa-de-conferencia-internacional-sobre-acesso-a-justica/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria do Amazonas promove debate sobre punitivismo e encarceramento em massa",
+          "url": "https://defensoria.am.def.br/2026/12/02/defensoria-do-amazonas-promove-debate-sobre-punitivismo-e-encarceramento-em-massa/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Após audiência da Defensoria, Âmbar descarta instalação de medidores aéreos em Iranduba",
+          "url": "https://defensoria.am.def.br/2026/12/02/apos-audiencia-da-defensoria-ambar-descarta-instalacao-de-medidores-aereos-em-iranduba/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria apresenta ao INSS projeto para ampliar atendimento jurídico a comunidades ribeirinhas",
           "url": "https://defensoria.am.def.br/2026/12/01/em-brasilia-defensoria-apresenta-ao-inss-projeto-para-ampliar-atendimento-juridico-a-comunidades-ribeirinhas/",
           "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
@@ -1459,32 +1594,11 @@
           "fecha": "2026-11-26T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Projeto Gente da 319: Defensoria do Amazonas leva regularização fundiária à Vila do Puru Puru",
-          "url": "https://defensoria.am.def.br/2026/11/26/projeto-gente-da-319-defensoria-do-amazonas-leva-regularizacao-fundiaria-a-vila-do-puru-puru/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria garante na Justiça transparência em programa habitacional de Codajás",
-          "url": "https://defensoria.am.def.br/2026/11/26/justica-atende-a-pedido-da-defensoria-e-determina-transparencia-na-selecao-de-familias-para-programa-habitacional-em-codajas/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "‘Defensoria Tá na Área’ oferece atendimento jurídico gratuito neste sábado no Centro de Manaus",
-          "url": "https://defensoria.am.def.br/2026/11/26/defensoria-ta-na-area-oferece-atendimento-juridico-gratuito-neste-sabado-no-centro-de-manaus/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146723"
+      "timestamp": "2026-12-03T08:44:09.357702"
     },
     {
       "pais": "Brasil",
@@ -1503,6 +1617,20 @@
       ],
       "todos_items": [
         {
+          "titulo": "Defensoria Pública reúne órgãos e concessionárias para discutir o abastecimento de água em Alagoas",
+          "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-reune-orgaos-e-concessionarias-para-discutir-o-abastecimento-de-agua-em-alagoas",
+          "fecha": null,
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública obtém sentença que obriga Maceió a ampliar oferta de colonoscopias",
+          "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-obtem-sentenca-que-obriga-maceio-a-ampliar-oferta-de-colonoscopias",
+          "fecha": null,
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoria Pública leva serviços a comunidades em Teotônio Vilela e Maceió nesta semana",
           "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-leva-servicos-a-comunidades-em-teotonio-vilela-e-maceio-nesta-semana",
           "fecha": null,
@@ -1519,20 +1647,6 @@
         {
           "titulo": "Defensoria Pública participa de debate sobre violência contra a mulher e feminicídio na Uncisal",
           "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-participa-de-debate-sobre-violencia-contra-a-mulher-e-feminicidio-na-uncisal",
-          "fecha": null,
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública participa do 2º Mutirão Pop Rua Jud em Arapiraca",
-          "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-participa-do-2o-mutirao-pop-rua-jud-em-arapiraca",
-          "fecha": null,
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Expresso Leitura promove encontro com a arte e a cultura na Pinacoteca da UFAL",
-          "url": "https://defensoria.al.def.br/index.php/noticias/expresso-leitura-promove-encontro-com-a-arte-e-a-cultura-na-pinacoteca-da-ufal",
           "fecha": null,
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -1541,6 +1655,20 @@
       "items_en_periodo": [],
       "items_sin_fecha": [
         {
+          "titulo": "Defensoria Pública reúne órgãos e concessionárias para discutir o abastecimento de água em Alagoas",
+          "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-reune-orgaos-e-concessionarias-para-discutir-o-abastecimento-de-agua-em-alagoas",
+          "fecha": null,
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Pública obtém sentença que obriga Maceió a ampliar oferta de colonoscopias",
+          "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-obtem-sentenca-que-obriga-maceio-a-ampliar-oferta-de-colonoscopias",
+          "fecha": null,
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoria Pública leva serviços a comunidades em Teotônio Vilela e Maceió nesta semana",
           "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-leva-servicos-a-comunidades-em-teotonio-vilela-e-maceio-nesta-semana",
           "fecha": null,
@@ -1560,24 +1688,10 @@
           "fecha": null,
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública participa do 2º Mutirão Pop Rua Jud em Arapiraca",
-          "url": "https://defensoria.al.def.br/index.php/noticias/defensoria-publica-participa-do-2o-mutirao-pop-rua-jud-em-arapiraca",
-          "fecha": null,
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Expresso Leitura promove encontro com a arte e a cultura na Pinacoteca da UFAL",
-          "url": "https://defensoria.al.def.br/index.php/noticias/expresso-leitura-promove-encontro-com-a-arte-e-a-cultura-na-pinacoteca-da-ufal",
-          "fecha": null,
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146731"
+      "timestamp": "2026-12-03T08:44:09.357715"
     },
     {
       "pais": "Brasil",
@@ -1611,8 +1725,36 @@
         },
         {
           "titulo": "Arquivos:Notícias",
-          "url": "https://www.defensoria.ce.def.br/noticia/vulgados-gabaritos-de-selecoes-de-pos-graduacao-em-direito-em-3-localidades/",
-          "fecha": "2026-12-01T00:00:00",
+          "url": "https://www.defensoria.ce.def.br/noticia/defensoria-e-homenageada-na-alece-pela-atuacao-em-linguagem-simples/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "2 de dezembro de 2026",
+          "url": "",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria é homenageada na Alece pela atuação em Linguagem Simples",
+          "url": "",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Projetos da Defensoria Pública recebem menção honrosa no 1º Prêmio TJCE em Direitos Humanos",
+          "url": "",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Amar Defensoria encerra atendimentos em 2026 com ação no Quilombo do Cumbe e Fortim",
+          "url": "",
+          "fecha": "2026-12-02T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -1695,34 +1837,6 @@
         },
         {
           "titulo": "Assessoria de Estágio prorroga prazo para entrega de documentação de classificados na seleção de estágio em Direito",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Assessoria de Estágio convoca aprovados na seleção simplificada de estágio em Direito para posse em Aracati e Fortaleza",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Assessoria de Estágio divulga resultado final e homologação de seleção na área do Direito para atuação em Aracati",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria abre seleção simplificada de estágio de graduação em Direito para atuação em Caucaia",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Ceará recebe cinco Selos Esperança Garcia 2026 e é o estado nordestino mais premiado",
           "url": "",
           "fecha": "2026-11-26T00:00:00",
           "tipo_seccion": "noticias",
@@ -1732,8 +1846,36 @@
       "items_en_periodo": [
         {
           "titulo": "Arquivos:Notícias",
-          "url": "https://www.defensoria.ce.def.br/noticia/vulgados-gabaritos-de-selecoes-de-pos-graduacao-em-direito-em-3-localidades/",
-          "fecha": "2026-12-01T00:00:00",
+          "url": "https://www.defensoria.ce.def.br/noticia/defensoria-e-homenageada-na-alece-pela-atuacao-em-linguagem-simples/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "2 de dezembro de 2026",
+          "url": "",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria é homenageada na Alece pela atuação em Linguagem Simples",
+          "url": "",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Projetos da Defensoria Pública recebem menção honrosa no 1º Prêmio TJCE em Direitos Humanos",
+          "url": "",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Amar Defensoria encerra atendimentos em 2026 com ação no Quilombo do Cumbe e Fortim",
+          "url": "",
+          "fecha": "2026-12-02T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -1816,34 +1958,6 @@
         },
         {
           "titulo": "Assessoria de Estágio prorroga prazo para entrega de documentação de classificados na seleção de estágio em Direito",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Assessoria de Estágio convoca aprovados na seleção simplificada de estágio em Direito para posse em Aracati e Fortaleza",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Assessoria de Estágio divulga resultado final e homologação de seleção na área do Direito para atuação em Aracati",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria abre seleção simplificada de estágio de graduação em Direito para atuação em Caucaia",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Ceará recebe cinco Selos Esperança Garcia 2026 e é o estado nordestino mais premiado",
           "url": "",
           "fecha": "2026-11-26T00:00:00",
           "tipo_seccion": "noticias",
@@ -1867,7 +1981,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146738"
+      "timestamp": "2026-12-03T08:44:09.357728"
     },
     {
       "pais": "Brasil",
@@ -1886,7 +2000,14 @@
       ],
       "todos_items": [
         {
-          "titulo": "Ouvidoria da Defensoria Pública visita aldeia Tekoá Pakurity, em Eldorado do Sul",
+          "titulo": "Escola de Triunfo é vencedora da premiação de boas práticas do projeto “Chega Disso!”",
+          "url": "https://www.defensoria.rs.def.br/escola-de-triunfo-e-vencedora-da-premiacao-de-boas-praticas-do-projeto-chega-disso",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Ouvidoria da Defensoria Pública visita aldeia Tekoá Pakurity, em Barra do Ribeiro",
           "url": "https://www.defensoria.rs.def.br/ouvidoria-da-defensoria-publica-visita-aldeia-tekoa-pakurity-em-eldorado-do-sul",
           "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
@@ -1895,13 +2016,6 @@
         {
           "titulo": "Projeto “Chega Disso!” inicia atividades no interior do Estado com oficina para adolescentes em Santo Ângelo",
           "url": "https://www.defensoria.rs.def.br/projeto-chega-disso-inicia-atividades-no-interior-do-estado-com-oficina-para-adolescentes-em-santo-angelo",
-          "fecha": "2026-12-01T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPE/RS garante impronúncia de assistido acusado injustamente de tentativa de homicídio contra policiais",
-          "url": "https://www.defensoria.rs.def.br/dpe-rs-garante-impronuncia-de-assistido-acusado-injustamente-de-tentativa-de-homicidio-contra-policiais",
           "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -1909,7 +2023,14 @@
       ],
       "items_en_periodo": [
         {
-          "titulo": "Ouvidoria da Defensoria Pública visita aldeia Tekoá Pakurity, em Eldorado do Sul",
+          "titulo": "Escola de Triunfo é vencedora da premiação de boas práticas do projeto “Chega Disso!”",
+          "url": "https://www.defensoria.rs.def.br/escola-de-triunfo-e-vencedora-da-premiacao-de-boas-praticas-do-projeto-chega-disso",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Ouvidoria da Defensoria Pública visita aldeia Tekoá Pakurity, em Barra do Ribeiro",
           "url": "https://www.defensoria.rs.def.br/ouvidoria-da-defensoria-publica-visita-aldeia-tekoa-pakurity-em-eldorado-do-sul",
           "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
@@ -1921,18 +2042,11 @@
           "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "DPE/RS garante impronúncia de assistido acusado injustamente de tentativa de homicídio contra policiais",
-          "url": "https://www.defensoria.rs.def.br/dpe-rs-garante-impronuncia-de-assistido-acusado-injustamente-de-tentativa-de-homicidio-contra-policiais",
-          "fecha": "2026-12-01T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146744"
+      "timestamp": "2026-12-03T08:44:09.357739"
     },
     {
       "pais": "Chile",
@@ -1959,7 +2073,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146750"
+      "timestamp": "2026-12-03T08:44:09.357768"
     },
     {
       "pais": "Chile",
@@ -2091,7 +2205,7 @@
         {
           "titulo": "NUESTRAS REDES SOCIALES",
           "url": "https://twitter.com/defensorianinez",
-          "fecha": "2025-02-02T00:00:00",
+          "fecha": null,
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -2233,6 +2347,13 @@
           "es_pdf": false
         },
         {
+          "titulo": "NUESTRAS REDES SOCIALES",
+          "url": "https://twitter.com/defensorianinez",
+          "fecha": null,
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoría de la Niñez en la Prensa",
           "url": "",
           "fecha": null,
@@ -2241,7 +2362,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146759"
+      "timestamp": "2026-12-03T08:44:09.357781"
     },
     {
       "pais": "Chile",
@@ -2273,6 +2394,27 @@
       ],
       "todos_items": [
         {
+          "titulo": "Reforma al INDH: Finalizan las audiencias públicas con advertencias sobre pérdida de autonomía, atribuciones y presencia territorial",
+          "url": "https://www.indh.cl/reforma-al-indh-finalizan-audiencias/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "INDH de Los Ríos premió a participantes del concurso de microcuentos “Relatos que fluyen” y presentó libro con sus obras en Valdivia",
+          "url": "https://www.indh.cl/indh-rios-premio-relatos-que-fluyen/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "INDH Aysén realizó visita a Melinka para conocer brechas en el ejercicio de derechos y fortalecer el trabajo con instituciones y comunidad",
+          "url": "https://www.indh.cl/indh-aysen-visita-melinka/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "INDH Magallanes finaliza exitoso ciclo de teatro infantil que acercó el derecho al agua a más de 600 niñas y niños de la región",
           "url": "https://www.indh.cl/indh-magallanes-teatro-infantil/",
           "fecha": "2026-12-01T00:00:00",
@@ -2308,43 +2450,43 @@
           "es_pdf": false
         },
         {
-          "titulo": "Ruralidad y convivencia escolar: INDH La Araucanía y la compañía de teatro Karamelos presentaron obra sobre el respeto a las diferencias en escuela de Ercilla",
-          "url": "https://www.indh.cl/indh-araucania-ruralidad-convivencia-teatro/",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
           "titulo": "Derechos humanos y democracia: Jefa de INDH Biobío expuso en conversatorio organizado en la Universidad de Concepción",
           "url": "https://www.indh.cl/indh-biobio-conversatorio-derechos-humanos-democracia/",
           "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
+          "tipo_seccion": "noticias_regionales",
           "es_pdf": false
         },
         {
           "titulo": "INDH de O’Higgins y el Museo de la Memoria realizaron jornada sobre el impacto de la prisión política en mujeres con estudiantes de Rancagua y Coltauco",
           "url": "https://www.indh.cl/indh-ohiggins-museo-memoria-impacto-prision-politica/",
           "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "INDH O’Higgins realizó talleres con funcionarias y funcionarios de Carabineros sobre función policial y uso de la fuerza en Rancagua y Pichilemu",
-          "url": "https://www.indh.cl/indh-ohiggins-talleres-carabineros/",
-          "fecha": "2026-11-24T00:00:00",
-          "tipo_seccion": "noticias_regionales",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Tras una serie de gestiones realizadas por la sede regional del INDH cierran vertedero clandestino que afectaba a comunidad en Tarapacá",
-          "url": "https://www.indh.cl/indh-tarapaca-cierran-vertedero/",
-          "fecha": "2026-11-23T00:00:00",
           "tipo_seccion": "noticias_regionales",
           "es_pdf": false
         }
       ],
       "items_en_periodo": [
         {
+          "titulo": "Reforma al INDH: Finalizan las audiencias públicas con advertencias sobre pérdida de autonomía, atribuciones y presencia territorial",
+          "url": "https://www.indh.cl/reforma-al-indh-finalizan-audiencias/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "INDH de Los Ríos premió a participantes del concurso de microcuentos “Relatos que fluyen” y presentó libro con sus obras en Valdivia",
+          "url": "https://www.indh.cl/indh-rios-premio-relatos-que-fluyen/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "INDH Aysén realizó visita a Melinka para conocer brechas en el ejercicio de derechos y fortalecer el trabajo con instituciones y comunidad",
+          "url": "https://www.indh.cl/indh-aysen-visita-melinka/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "INDH Magallanes finaliza exitoso ciclo de teatro infantil que acercó el derecho al agua a más de 600 niñas y niños de la región",
           "url": "https://www.indh.cl/indh-magallanes-teatro-infantil/",
           "fecha": "2026-12-01T00:00:00",
@@ -2380,44 +2522,23 @@
           "es_pdf": false
         },
         {
-          "titulo": "Ruralidad y convivencia escolar: INDH La Araucanía y la compañía de teatro Karamelos presentaron obra sobre el respeto a las diferencias en escuela de Ercilla",
-          "url": "https://www.indh.cl/indh-araucania-ruralidad-convivencia-teatro/",
-          "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
           "titulo": "Derechos humanos y democracia: Jefa de INDH Biobío expuso en conversatorio organizado en la Universidad de Concepción",
           "url": "https://www.indh.cl/indh-biobio-conversatorio-derechos-humanos-democracia/",
           "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
+          "tipo_seccion": "noticias_regionales",
           "es_pdf": false
         },
         {
           "titulo": "INDH de O’Higgins y el Museo de la Memoria realizaron jornada sobre el impacto de la prisión política en mujeres con estudiantes de Rancagua y Coltauco",
           "url": "https://www.indh.cl/indh-ohiggins-museo-memoria-impacto-prision-politica/",
           "fecha": "2026-11-25T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "INDH O’Higgins realizó talleres con funcionarias y funcionarios de Carabineros sobre función policial y uso de la fuerza en Rancagua y Pichilemu",
-          "url": "https://www.indh.cl/indh-ohiggins-talleres-carabineros/",
-          "fecha": "2026-11-24T00:00:00",
-          "tipo_seccion": "noticias_regionales",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Tras una serie de gestiones realizadas por la sede regional del INDH cierran vertedero clandestino que afectaba a comunidad en Tarapacá",
-          "url": "https://www.indh.cl/indh-tarapaca-cierran-vertedero/",
-          "fecha": "2026-11-23T00:00:00",
           "tipo_seccion": "noticias_regionales",
           "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146769"
+      "timestamp": "2026-12-03T08:44:09.357794"
     },
     {
       "pais": "Colombia",
@@ -2451,7 +2572,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146778"
+      "timestamp": "2026-12-03T08:44:09.357807"
     },
     {
       "pais": "Colombia",
@@ -2478,7 +2599,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146785"
+      "timestamp": "2026-12-03T08:44:09.357818"
     },
     {
       "pais": "Ecuador",
@@ -2506,7 +2627,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146790"
+      "timestamp": "2026-12-03T08:44:09.357829"
     },
     {
       "pais": "Paraguay",
@@ -2698,7 +2819,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146795"
+      "timestamp": "2026-12-03T08:44:09.357839"
     },
     {
       "pais": "Paraguay",
@@ -2833,7 +2954,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146800"
+      "timestamp": "2026-12-03T08:44:09.357851"
     },
     {
       "pais": "Perú",
@@ -2868,6 +2989,55 @@
           "titulo": "Defensoría del Pueblo llama la atención a las autoridades y servidores públicos por falta de coordinación que impidió operación oportuna de motobombas provocando inundaciones y aniegos que afectan a miles de personas en Piura",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-llama-la-atencion-a-las-autoridades-y-servidores-publicos-por-falta-de-coordinacion-que-impidio-operacion-oportuna-de-motobombas-provocando-inundaciones-y-aniegos-que-afectan-a-m/",
           "fecha": "2026-11-27T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo supervisa establecimientos de salud ante el incremento de casos de dengue.",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-establecimientos-de-salud-ante-el-incremento-de-casos-de-dengue/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo saluda donación de la Fundación Romero para fortalecer la atención de pacientes con dengue en Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-saluda-donacion-de-la-fundacion-romero-para-fortalecer-la-atencion-de-pacientes-con-dengue-en-piura/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Ayacucho: Defensoría del Pueblo solicita a la UNSCH informar sobre situación de docentes vinculados a casos de índole penal",
+          "url": "https://www.defensoria.gob.pe/ayacucho-defensoria-del-pueblo-solicita-a-la-unsch-informar-sobre-situacion-de-docentes-vinculados-a-casos-de-indole-penal/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo atiende demandas de comunidades campesinas por acceso al agua y situación de la represa Paucarani",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-atiende-demandas-de-comunidades-campesinas-por-acceso-al-agua-y-situacion-de-la-represa-paucarani/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo lidera articulación interinstitucional para la prevención y seguimiento de conflictos sociales en La Libertad",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-lidera-articulacion-interinstitucional-para-la-prevencion-y-seguimiento-de-conflictos-sociales-en-la-libertad/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo lidera primera reunión del espacio de coordinación para prevenir conflictos sociales en la provincia de Virú",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-lidera-primera-reunion-del-espacio-de-coordinacion-para-prevenir-conflictos-sociales-en-la-provincia-de-viru/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo supervisó restablecimiento del tránsito en la carretera central tras protesta de mineros artesanales",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-superviso-restablecimiento-del-transito-en-la-carretera-central-tras-protesta-de-mineros-artesanales/",
+          "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -2952,55 +3122,6 @@
           "titulo": "Defensoría del Pueblo exige acciones inmediatas a municipalidades y empresas de servicios tras intensas lluvias en Sullana",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exige-acciones-inmediatas-a-municipalidades-y-empresas-de-servicios-tras-intensas-lluvias-en-sullana/",
           "fecha": "2026-11-29T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo reitera a las municipalidades de Piura la urgencia de empadronar a las familias afectadas por las lluvias y actualizar la información en el SINPAD",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-reitera-a-las-municipalidades-de-piura-la-urgencia-de-empadronar-a-las-familias-afectadas-por-las-lluvias-y-actualizar-la-informacion-en-el-sinpad/",
-          "fecha": "2026-11-29T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo demanda fortalecer la protección de las mujeres defensoras de derechos humanos en el Perú",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-demanda-fortalecer-la-proteccion-de-las-mujeres-defensoras-de-derechos-humanos-en-el-peru/",
-          "fecha": "2026-11-29T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo fortalece capacidades del personal educativo para prevenir y atender la violencia escolar en San Miguel",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-fortalece-capacidades-del-personal-educativo-para-prevenir-y-atender-la-violencia-escolar-en-san-miguel/",
-          "fecha": "2026-11-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo exhorta a retirar árboles caídos y atender postes eléctricos en riesgo en Piura",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-retirar-arboles-caidos-y-atender-postes-electricos-en-riesgo-en-piura/",
-          "fecha": "2026-11-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Piura: Acciones urgentes para atender a las familias afectadas por las inundaciones en Piura",
-          "url": "https://www.defensoria.gob.pe/piura-acciones-urgentes-para-atender-a-las-familias-afectadas-por-las-inundaciones-en-piura/",
-          "fecha": "2026-11-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo solicita actualizar registro de personas afectadas y garantizar operatividad de equipos de evacuación de aguas",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-actualizar-registro-de-personas-afectadas-y-garantizar-operatividad-de-equipos-de-evacuacion-de-aguas/",
-          "fecha": "2026-11-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo supervisa el servicio de emergencia del Hospital La Caleta ante demoras y sobrecarga en la atención",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-el-servicio-de-emergencia-del-hospital-la-caleta-ante-demoras-y-sobrecarga-en-la-atencion/",
-          "fecha": "2026-11-27T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -3147,6 +3268,55 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "Defensoría del Pueblo supervisa establecimientos de salud ante el incremento de casos de dengue.",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-establecimientos-de-salud-ante-el-incremento-de-casos-de-dengue/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo saluda donación de la Fundación Romero para fortalecer la atención de pacientes con dengue en Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-saluda-donacion-de-la-fundacion-romero-para-fortalecer-la-atencion-de-pacientes-con-dengue-en-piura/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Ayacucho: Defensoría del Pueblo solicita a la UNSCH informar sobre situación de docentes vinculados a casos de índole penal",
+          "url": "https://www.defensoria.gob.pe/ayacucho-defensoria-del-pueblo-solicita-a-la-unsch-informar-sobre-situacion-de-docentes-vinculados-a-casos-de-indole-penal/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo atiende demandas de comunidades campesinas por acceso al agua y situación de la represa Paucarani",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-atiende-demandas-de-comunidades-campesinas-por-acceso-al-agua-y-situacion-de-la-represa-paucarani/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo lidera articulación interinstitucional para la prevención y seguimiento de conflictos sociales en La Libertad",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-lidera-articulacion-interinstitucional-para-la-prevencion-y-seguimiento-de-conflictos-sociales-en-la-libertad/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo lidera primera reunión del espacio de coordinación para prevenir conflictos sociales en la provincia de Virú",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-lidera-primera-reunion-del-espacio-de-coordinacion-para-prevenir-conflictos-sociales-en-la-provincia-de-viru/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo supervisó restablecimiento del tránsito en la carretera central tras protesta de mineros artesanales",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-superviso-restablecimiento-del-transito-en-la-carretera-central-tras-protesta-de-mineros-artesanales/",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoría del Pueblo advierte sobredemanda y ausencia de personal médico durante supervisión al Hospital II Jorge Reátegui Delgado",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-advierte-sobredemanda-y-ausencia-de-personal-medico-durante-supervision-al-hospital-ii-jorge-reategui-delgado/",
           "fecha": "2026-12-01T00:00:00",
@@ -3231,57 +3401,8 @@
           "es_pdf": false
         },
         {
-          "titulo": "Defensoría del Pueblo reitera a las municipalidades de Piura la urgencia de empadronar a las familias afectadas por las lluvias y actualizar la información en el SINPAD",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-reitera-a-las-municipalidades-de-piura-la-urgencia-de-empadronar-a-las-familias-afectadas-por-las-lluvias-y-actualizar-la-informacion-en-el-sinpad/",
-          "fecha": "2026-11-29T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo demanda fortalecer la protección de las mujeres defensoras de derechos humanos en el Perú",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-demanda-fortalecer-la-proteccion-de-las-mujeres-defensoras-de-derechos-humanos-en-el-peru/",
-          "fecha": "2026-11-29T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo fortalece capacidades del personal educativo para prevenir y atender la violencia escolar en San Miguel",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-fortalece-capacidades-del-personal-educativo-para-prevenir-y-atender-la-violencia-escolar-en-san-miguel/",
-          "fecha": "2026-11-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo exhorta a retirar árboles caídos y atender postes eléctricos en riesgo en Piura",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-retirar-arboles-caidos-y-atender-postes-electricos-en-riesgo-en-piura/",
-          "fecha": "2026-11-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Piura: Acciones urgentes para atender a las familias afectadas por las inundaciones en Piura",
-          "url": "https://www.defensoria.gob.pe/piura-acciones-urgentes-para-atender-a-las-familias-afectadas-por-las-inundaciones-en-piura/",
-          "fecha": "2026-11-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo solicita actualizar registro de personas afectadas y garantizar operatividad de equipos de evacuación de aguas",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-actualizar-registro-de-personas-afectadas-y-garantizar-operatividad-de-equipos-de-evacuacion-de-aguas/",
-          "fecha": "2026-11-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
           "titulo": "Defensoría del Pueblo llama la atención a las autoridades y servidores públicos por falta de coordinación que impidió operación oportuna de motobombas provocando inundaciones y aniegos que afectan a miles de personas en Piura",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-llama-la-atencion-a-las-autoridades-y-servidores-publicos-por-falta-de-coordinacion-que-impidio-operacion-oportuna-de-motobombas-provocando-inundaciones-y-aniegos-que-afectan-a-m/",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo supervisa el servicio de emergencia del Hospital La Caleta ante demoras y sobrecarga en la atención",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-el-servicio-de-emergencia-del-hospital-la-caleta-ante-demoras-y-sobrecarga-en-la-atencion/",
           "fecha": "2026-11-27T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -3303,7 +3424,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146805"
+      "timestamp": "2026-12-03T08:44:09.357862"
     },
     {
       "pais": "Uruguay",
@@ -3635,7 +3756,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146810"
+      "timestamp": "2026-12-03T08:44:09.357875"
     },
     {
       "pais": "Venezuela",
@@ -3735,7 +3856,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146816"
+      "timestamp": "2026-12-03T08:44:09.357885"
     },
     {
       "pais": "Guyana",
@@ -3814,7 +3935,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146821"
+      "timestamp": "2026-12-03T08:44:09.357897"
     },
     {
       "pais": "Costa Rica",
@@ -3848,7 +3969,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146826"
+      "timestamp": "2026-12-03T08:44:09.357904"
     },
     {
       "pais": "El Salvador",
@@ -3882,7 +4003,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146832"
+      "timestamp": "2026-12-03T08:44:09.357912"
     },
     {
       "pais": "Guatemala",
@@ -3916,7 +4037,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146837"
+      "timestamp": "2026-12-03T08:44:09.357918"
     },
     {
       "pais": "Honduras",
@@ -3944,7 +4065,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146843"
+      "timestamp": "2026-12-03T08:44:09.357926"
     },
     {
       "pais": "México",
@@ -4008,7 +4129,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146849"
+      "timestamp": "2026-12-03T08:44:09.357934"
     },
     {
       "pais": "Nicaragua",
@@ -4172,7 +4293,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146853"
+      "timestamp": "2026-12-03T08:44:09.357942"
     },
     {
       "pais": "Panamá",
@@ -4321,7 +4442,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146859"
+      "timestamp": "2026-12-03T08:44:09.357948"
     },
     {
       "pais": "Belice",
@@ -4342,7 +4463,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146864"
+      "timestamp": "2026-12-03T08:44:09.357955"
     },
     {
       "pais": "República Dominicana",
@@ -4488,18 +4609,11 @@
           "fecha": "2026-11-12T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensor del Pueblo celebra «Creciendo con Integridad» para promover valores institucionales",
-          "url": "https://defensordelpueblo.gob.do/2026/11/03/defensor-del-pueblo-celebra-creciendo-con-integridad-para-promover-valores-institucionales/",
-          "fecha": "2026-11-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146871"
+      "timestamp": "2026-12-03T08:44:09.357963"
     },
     {
       "pais": "República Dominicana",
@@ -4520,7 +4634,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146875"
+      "timestamp": "2026-12-03T08:44:09.357969"
     },
     {
       "pais": "Jamaica",
@@ -4534,21 +4648,100 @@
         {
           "url": "https://opd.gov.jm/news",
           "tipo": "news",
-          "ok": false,
-          "items": 0
+          "ok": true,
+          "items": 8
         },
         {
           "url": "https://opd.gov.jm/articles/news-release",
           "tipo": "press_release",
-          "ok": false,
-          "items": 0
+          "ok": true,
+          "items": 8
         }
       ],
-      "todos_items": [],
+      "todos_items": [
+        {
+          "titulo": "Main navigation",
+          "url": "https://opd.gov.jm/",
+          "fecha": "2026-01-31T00:00:00",
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Information",
+          "url": "https://opd.gov.jm/publications-and-reports",
+          "fecha": null,
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Citizen Support",
+          "url": "https://opd.gov.jm/news",
+          "fecha": "2026-01-31T00:00:00",
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Public Defender Launches Investigation into…",
+          "url": "https://opd.gov.jm/news/public-defender-launches-investigation-jamaicas-sexual-offenders-registry",
+          "fecha": "2026-01-31T00:00:00",
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Office of the Public Defender 25th Anniversary -…",
+          "url": "https://opd.gov.jm/news/office-public-defender-25th-anniversary-2025",
+          "fecha": "2026-01-31T00:00:00",
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Quick Links",
+          "url": "https://opd.gov.jm/mandate",
+          "fecha": null,
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "CTA - Footer",
+          "url": "https://opd.gov.jm/form/complaint",
+          "fecha": null,
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Get Involved",
+          "url": "https://opd.gov.jm/articles/news-release",
+          "fecha": "2026-01-31T00:00:00",
+          "tipo_seccion": "press_release",
+          "es_pdf": false
+        }
+      ],
       "items_en_periodo": [],
-      "items_sin_fecha": [],
+      "items_sin_fecha": [
+        {
+          "titulo": "Information",
+          "url": "https://opd.gov.jm/publications-and-reports",
+          "fecha": null,
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Quick Links",
+          "url": "https://opd.gov.jm/mandate",
+          "fecha": null,
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
+        {
+          "titulo": "CTA - Footer",
+          "url": "https://opd.gov.jm/form/complaint",
+          "fecha": null,
+          "tipo_seccion": "news",
+          "es_pdf": false
+        }
+      ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146880"
+      "timestamp": "2026-12-03T08:44:09.357975"
     },
     {
       "pais": "Trinidad y Tobago",
@@ -4576,7 +4769,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146886"
+      "timestamp": "2026-12-03T08:44:09.357982"
     },
     {
       "pais": "Curaçao",
@@ -4594,6 +4787,13 @@
         }
       ],
       "todos_items": [
+        {
+          "titulo": "Ombudsman van Curaçao en Ombudsman van Aruba richten regionaal netwerk op van kinderombudsinstituten (CLANOC)",
+          "url": "https://www.ombudsman.cw/ombudsman-van-curacao-en-ombudsman-van-aruba-richten-regionaal-netwerk-op-van-0",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
         {
           "titulo": "Nationale Live Dialoog over Kinderrechten",
           "url": "https://www.ombudsman.cw/nationale-live-dialoog-over-kinderrechten",
@@ -4656,16 +4856,16 @@
           "fecha": "2026-02-09T00:00:00",
           "tipo_seccion": "news",
           "es_pdf": false
-        },
-        {
-          "titulo": "Hoge Colleges van Staat versterken samenwerking",
-          "url": "https://www.ombudsman.cw/hoge-colleges-van-staat-versterken-samenwerking",
-          "fecha": "2025-12-04T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
         }
       ],
       "items_en_periodo": [
+        {
+          "titulo": "Ombudsman van Curaçao en Ombudsman van Aruba richten regionaal netwerk op van kinderombudsinstituten (CLANOC)",
+          "url": "https://www.ombudsman.cw/ombudsman-van-curacao-en-ombudsman-van-aruba-richten-regionaal-netwerk-op-van-0",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "news",
+          "es_pdf": false
+        },
         {
           "titulo": "Nationale Live Dialoog over Kinderrechten",
           "url": "https://www.ombudsman.cw/nationale-live-dialoog-over-kinderrechten",
@@ -4676,7 +4876,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146890"
+      "timestamp": "2026-12-03T08:44:09.357989"
     },
     {
       "pais": "Haití",
@@ -4704,7 +4904,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146895"
+      "timestamp": "2026-12-03T08:44:09.357995"
     },
     {
       "pais": "Canadá",
@@ -4890,7 +5090,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146900"
+      "timestamp": "2026-12-03T08:44:09.358004"
     },
     {
       "pais": "Canadá",
@@ -5019,7 +5219,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146905"
+      "timestamp": "2026-12-03T08:44:09.358010"
     },
     {
       "pais": "Canadá",
@@ -5040,7 +5240,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146927"
+      "timestamp": "2026-12-03T08:44:09.358016"
     },
     {
       "pais": "Canadá",
@@ -5132,7 +5332,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146935"
+      "timestamp": "2026-12-03T08:44:09.358023"
     },
     {
       "pais": "Canadá",
@@ -5302,7 +5502,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146942"
+      "timestamp": "2026-12-03T08:44:09.358029"
     },
     {
       "pais": "Canadá",
@@ -5323,7 +5523,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146947"
+      "timestamp": "2026-12-03T08:44:09.358035"
     },
     {
       "pais": "Canadá",
@@ -5344,7 +5544,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146953"
+      "timestamp": "2026-12-03T08:44:09.358042"
     },
     {
       "pais": "Canadá",
@@ -5408,7 +5608,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146958"
+      "timestamp": "2026-12-03T08:44:09.358048"
     },
     {
       "pais": "Canadá",
@@ -5458,7 +5658,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146962"
+      "timestamp": "2026-12-03T08:44:09.358053"
     },
     {
       "pais": "Regional",
@@ -5479,7 +5679,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146967"
+      "timestamp": "2026-12-03T08:44:09.358061"
     },
     {
       "pais": "Regional",
@@ -5501,6 +5701,20 @@
           "titulo": "Filtrar por categoría",
           "url": "",
           "fecha": null,
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "La RINDHCA participó en el taller regional “Por el derecho a defender derechos humanos en asuntos ambientales” en Bogotá, Colombia",
+          "url": "https://www.rindhca.org/la-rindhca-participo-en-el-taller-regional-por-el-derecho-a-defender-derechos-humanos-en-asuntos-ambientales-en-bogota-colombia/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "La RINDHCA acompaña a Belice en el camino hacia el establecimiento de su Institución Nacional de Derechos Humanos",
+          "url": "https://www.rindhca.org/la-rindhca-acompana-a-belice-en-el-camino-hacia-el-establecimiento-de-su-institucion-nacional-de-derechos-humanos/",
+          "fecha": "2026-12-02T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -5533,20 +5747,6 @@
           "es_pdf": false
         },
         {
-          "titulo": "RINDHCA lleva a cabo el Webinar regional “Acceso a la reparación en empresas y derechos humanos e informe clave de la Defensoría de Pueblo de Colombia, con la participación de las personas integrantes del Grupo de trabajo sobre Empresas y Derechos Humanos de esta red.",
-          "url": "https://www.rindhca.org/rindhca-lleva-a-cabo-el-webinar-regional-acceso-a-la-reparacion-en-empresas-y-derechos-humanos-e-informe-clave-de-la-defensoria-de-pueblo-de-colombia-con-la-participacion-de-las-personas-int/",
-          "fecha": "2026-10-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "La RINDHCA participa en la Segunda Sesión del Grupo de trabajo intergubernamental abierto para la elaboración de un Instrumento jurídicamente vinculante sobre la promoción y protección de los derechos humanos de las personas mayores",
-          "url": "https://www.rindhca.org/la-rindhca-participa-en-la-segunda-sesion-del-grupo-de-trabajo-intergubernamental-abierto-para-la-elaboracion-de-un-instrumento-juridicamente-vinculante-sobre-la-promocion-y-proteccion-de-los-derechos/",
-          "fecha": "2026-10-29T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
           "titulo": "¿Quiénes somos?",
           "url": "",
           "fecha": null,
@@ -5569,6 +5769,20 @@
         }
       ],
       "items_en_periodo": [
+        {
+          "titulo": "La RINDHCA participó en el taller regional “Por el derecho a defender derechos humanos en asuntos ambientales” en Bogotá, Colombia",
+          "url": "https://www.rindhca.org/la-rindhca-participo-en-el-taller-regional-por-el-derecho-a-defender-derechos-humanos-en-asuntos-ambientales-en-bogota-colombia/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "La RINDHCA acompaña a Belice en el camino hacia el establecimiento de su Institución Nacional de Derechos Humanos",
+          "url": "https://www.rindhca.org/la-rindhca-acompana-a-belice-en-el-camino-hacia-el-establecimiento-de-su-institucion-nacional-de-derechos-humanos/",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
         {
           "titulo": "La Secretaría Técnica Permanente de la RINDHCA participó como observadora en el 48° Período de Sesiones del Subcomité de Acreditación de la GANHRI",
           "url": "https://www.rindhca.org/la-secretaria-tecnica-permanente-de-la-rindhca-participo-como-observadora-en-el-48-periodo-de-sesiones-del-subcomite-de-acreditacion-de-la-ganhri/",
@@ -5622,7 +5836,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146971"
+      "timestamp": "2026-12-03T08:44:09.358067"
     },
     {
       "pais": "Regional",
@@ -5692,7 +5906,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146977"
+      "timestamp": "2026-12-03T08:44:09.358073"
     },
     {
       "pais": "Regional",
@@ -5705,15 +5919,241 @@
         {
           "url": "https://www.oas.org/es/cidh/",
           "tipo": "comunicados",
-          "ok": false,
-          "items": 0
+          "ok": true,
+          "items": 16
         }
       ],
-      "todos_items": [],
-      "items_en_periodo": [],
+      "todos_items": [
+        {
+          "titulo": "269/26—CIDH rechaza el archivo de la causa por esterilizaciones forzadas en Perú y urge garantizar el acceso a la justicia",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/269.asp&utm_content=country-per&utm_term=class-mon",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "268/26—CIDH da seguimiento a las medidas cautelares del defensor José Vicente Haro en Venezuela",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/268.asp&utm_content=country-ven&utm_term=class-mc",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "R267/26—RELE: condena asesinatos en Ecuador, México y Costa Rica y llama a los Estados a investigar de forma diligente",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/expresion/prensa/comunicados/2026/267.asp&utm_term=class-mon",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "266/26—CIDH: Viviana Giacaman Sarah asume como Relatora Especial",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/266.asp&utm_term=class-inst",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "265/26—CIDH condena la violencia y sus efectos sobre el espacio cívico en Guatemala",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/265.asp&utm_content=country-gtm&utm_term=class-mon",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "264/26—CIDH: Los Estados deben prevenir, sancionar y erradicar la violencia obstétrica",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/264.asp&utm_term=class-ef",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "263/26—La CIDH expresa su preocupación por la situación de Christa Pike ante el intento de ejecutarla en Estados Unidos",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/263.asp&utm_content=country-usa&utm_term=class-mon",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "262/26—CIDH y ACNUR: diálogo interamericano reconoce contribución de las Américas a la protección de las personas refugiadas",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/262.asp&utm_term=class-dc",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "261/26—CIDH otorga medidas cautelares a J.F.V.P. en Colombia",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/261.asp&utm_content=country-col&utm_term=class-mc",
+          "fecha": "2026-11-25T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "260/26—CIDH otorga medidas cautelares a tres personas privadas de libertad en Venezuela",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/260.asp&utm_content=country-ven&utm_term=class-mc",
+          "fecha": "2026-11-25T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "259/26—CIDH presenta caso a la Corte IDH por allanamiento y detención ilegales y faltas al debido proceso de Giovanna Anaya Nalvarte en Perú",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/259.asp&utm_content=country-per&utm_term=class-corteidh",
+          "fecha": "2026-11-24T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "258/26—Venezuela: CIDH llama a garantizar independencia y transparencia en la selección de magistraturas del Tribunal Supremo de Justicia",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/258.asp&utm_content=country-ven&utm_term=class-mon",
+          "fecha": "2026-11-24T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "257/26—CIDH y REDESCA llaman a proteger derechos de la niñez y adolescencia frente a avances de la inteligencia artificial",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/257.asp&utm_term=class-ef",
+          "fecha": "2026-11-23T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "256/26—CIDH llama a combatir el crimen organizado garantizando la protección de los derechos humanos",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/256.asp&utm_term=class-ef",
+          "fecha": "2026-11-23T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "R255/26—RELE condena escalada represiva en Cuba y llama a cesar las represalias contra quienes ejercen la libertad de expresión",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/expresion/prensa/comunicados/2026/255.asp&utm_content=country-cub&utm_term=class-mon",
+          "fecha": "2026-11-24T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "254/26—CIDH recibe solicitudes de audiencias públicas para el 198 Período de Sesiones en Washington DC",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/254.asp&utm_term=class-inst",
+          "fecha": "2026-11-20T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        }
+      ],
+      "items_en_periodo": [
+        {
+          "titulo": "269/26—CIDH rechaza el archivo de la causa por esterilizaciones forzadas en Perú y urge garantizar el acceso a la justicia",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/269.asp&utm_content=country-per&utm_term=class-mon",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "R267/26—RELE: condena asesinatos en Ecuador, México y Costa Rica y llama a los Estados a investigar de forma diligente",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/expresion/prensa/comunicados/2026/267.asp&utm_term=class-mon",
+          "fecha": "2026-12-02T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "268/26—CIDH da seguimiento a las medidas cautelares del defensor José Vicente Haro en Venezuela",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/268.asp&utm_content=country-ven&utm_term=class-mc",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "266/26—CIDH: Viviana Giacaman Sarah asume como Relatora Especial",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/266.asp&utm_term=class-inst",
+          "fecha": "2026-12-01T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "265/26—CIDH condena la violencia y sus efectos sobre el espacio cívico en Guatemala",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/265.asp&utm_content=country-gtm&utm_term=class-mon",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "264/26—CIDH: Los Estados deben prevenir, sancionar y erradicar la violencia obstétrica",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/264.asp&utm_term=class-ef",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "263/26—La CIDH expresa su preocupación por la situación de Christa Pike ante el intento de ejecutarla en Estados Unidos",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/263.asp&utm_content=country-usa&utm_term=class-mon",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "262/26—CIDH y ACNUR: diálogo interamericano reconoce contribución de las Américas a la protección de las personas refugiadas",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/262.asp&utm_term=class-dc",
+          "fecha": "2026-11-30T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "261/26—CIDH otorga medidas cautelares a J.F.V.P. en Colombia",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/261.asp&utm_content=country-col&utm_term=class-mc",
+          "fecha": "2026-11-25T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "260/26—CIDH otorga medidas cautelares a tres personas privadas de libertad en Venezuela",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/260.asp&utm_content=country-ven&utm_term=class-mc",
+          "fecha": "2026-11-25T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "259/26—CIDH presenta caso a la Corte IDH por allanamiento y detención ilegales y faltas al debido proceso de Giovanna Anaya Nalvarte en Perú",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/259.asp&utm_content=country-per&utm_term=class-corteidh",
+          "fecha": "2026-11-24T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "258/26—Venezuela: CIDH llama a garantizar independencia y transparencia en la selección de magistraturas del Tribunal Supremo de Justicia",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/258.asp&utm_content=country-ven&utm_term=class-mon",
+          "fecha": "2026-11-24T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "R255/26—RELE condena escalada represiva en Cuba y llama a cesar las represalias contra quienes ejercen la libertad de expresión",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/expresion/prensa/comunicados/2026/255.asp&utm_content=country-cub&utm_term=class-mon",
+          "fecha": "2026-11-24T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "257/26—CIDH y REDESCA llaman a proteger derechos de la niñez y adolescencia frente a avances de la inteligencia artificial",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/257.asp&utm_term=class-ef",
+          "fecha": "2026-11-23T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "256/26—CIDH llama a combatir el crimen organizado garantizando la protección de los derechos humanos",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/256.asp&utm_term=class-ef",
+          "fecha": "2026-11-23T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        },
+        {
+          "titulo": "254/26—CIDH recibe solicitudes de audiencias públicas para el 198 Período de Sesiones en Washington DC",
+          "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2026/254.asp&utm_term=class-inst",
+          "fecha": "2026-11-20T00:00:00",
+          "tipo_seccion": "comunicados",
+          "es_pdf": false
+        }
+      ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146987"
+      "timestamp": "2026-12-03T08:44:09.358085"
     },
     {
       "pais": "Regional",
@@ -5740,7 +6180,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-02T04:02:44.146993"
+      "timestamp": "2026-12-03T08:44:09.358092"
     }
   ]
 }
