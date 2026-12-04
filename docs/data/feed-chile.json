@@ -4,6 +4,18 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-chile.json",
   "items": [
     {
+      "id": "https://www.indh.cl/comunicado-6/",
+      "url": "https://www.indh.cl/comunicado-6/",
+      "title": "Comunicado",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-03T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://www.indh.cl/reforma-al-indh-finalizan-audiencias/",
       "url": "https://www.indh.cl/reforma-al-indh-finalizan-audiencias/",
       "title": "Reforma al INDH: Finalizan las audiencias públicas con advertencias sobre pérdida de autonomía, atribuciones y presencia territorial",
@@ -40,7 +52,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:3782178784844994115",
+      "id": "urn:defensorias:9097382094275899325",
       "url": "",
       "title": "Defensoría de la Niñez firma convenio de colaboración con UNIACC ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -108,7 +120,7 @@
       "tags": [
         "Chile",
         "Sudamérica",
-        "noticias"
+        "noticias_regionales"
       ]
     },
     {
@@ -136,7 +148,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-1023117266486586551",
+      "id": "urn:defensorias:2306141896290822588",
       "url": "",
       "title": "ADN | Defensoría de la Niñez alerta en el Congreso...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -148,7 +160,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:7485528042972616982",
+      "id": "urn:defensorias:-3089583700787664176",
       "url": "",
       "title": "Defensoría de la Niñez presenta en el Congreso muestra que ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -160,7 +172,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:8033217675392818769",
+      "id": "urn:defensorias:-1583255937425178281",
       "url": "",
       "title": "Informe Anual 2026: Defensoría de la Niñez alerta brechas en ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -172,7 +184,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:1737719127964504965",
+      "id": "urn:defensorias:8923564903842682066",
       "url": "",
       "title": "Emol | Defensoría de la Niñez alerta por cuidado alternativo:...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -184,7 +196,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-6164524047087373106",
+      "id": "urn:defensorias:-1111183086221777839",
       "url": "",
       "title": "La Tercera | “El Estado falló”: defensor de la Niñez...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -193,18 +205,6 @@
         "Chile",
         "Sudamérica",
         "prensa"
-      ]
-    },
-    {
-      "id": "urn:defensorias:-812379178705964536",
-      "url": "",
-      "title": "Defensoría de la Niñez buscará revertir inadmisibilidad de amparo ante ...",
-      "summary": "Defensoría de la Niñez (Chile)",
-      "date_published": "2026-11-04T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias"
       ]
     }
   ]
