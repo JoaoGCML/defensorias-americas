@@ -1,6 +1,6 @@
 {
   "dias": 30,
-  "timestamp": "20261205_1608",
+  "timestamp": "20261206_1611",
   "instituciones": [
     {
       "pais": "Argentina",
@@ -33,7 +33,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.255101"
+      "timestamp": "2026-12-06T16:10:33.075813"
     },
     {
       "pais": "Argentina",
@@ -61,7 +61,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.264820"
+      "timestamp": "2026-12-06T16:10:33.079037"
     },
     {
       "pais": "Argentina",
@@ -82,7 +82,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.265295"
+      "timestamp": "2026-12-06T16:10:33.079406"
     },
     {
       "pais": "Bolivia",
@@ -96,8 +96,8 @@
         {
           "url": "https://www.defensoria.gob.bo/noticias",
           "tipo": "noticias",
-          "ok": false,
-          "items": 0
+          "ok": true,
+          "items": 10
         },
         {
           "url": "https://www.defensoria.gob.bo/comunicados",
@@ -112,11 +112,153 @@
           "items": 0
         }
       ],
-      "todos_items": [],
-      "items_en_periodo": [],
+      "todos_items": [
+        {
+          "titulo": "Defensoría del Pueblo y Dr. Sonrisas Bolivia cierran ciclo 2026 del Círculo de Bienestar y Sabiduría",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-y-drsonrisas-bolivia-cierran-ciclo-2026-del-circulo-de-bienestar-y-sabiduria",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Quinto día de paro: Defensoría reporta medidas de presión en siete departamentos y normalidad en Cochabamba y Pando",
+          "url": "https://www.defensoria.gob.bo/noticias/quinto-dia-de-parodefensoria-reporta-medidas-de-presion-en-siete-departamentos-y-normalidad-en-cochabamba-y-pando",
+          "fecha": "2026-12-04T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo socializa recomendaciones del Examen Periódico Universal para incorporar el enfoque de derechos humanos en la gestión pública",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-socializa-recomendaciones-del-examen-periodico-universal-para-incorporar-el-enfoque-de-derechos-humanos-en-la-gestion-publica",
+          "fecha": "2026-12-04T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensor del Pueblo inicia campaña ‘Mi Identidad, Mi Derecho’ para restituir documentos a niñez y adolescencia en situación de calle",
+          "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-inicia-campanya-%E2%80%98mi-identidad,-mi-derecho%E2%80%99-para-restituir-documentos-a-ninyez-y-adolescencia-en-situacion-de-calle",
+          "fecha": "2026-12-04T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "DEFENSORÍA DEL PUEBLO CONDENA Y RECHAZA DECLARACIONES DEL MINISTRO DE TRABAJO QUE REPRODUCEN ESTEREOTIPOS DE GÉNERO Y DESCONOCEN EL APORTE HISTÓRICO DE LAS MUJERES A LA CONSTRUCCIÓN DEL ESTADO BOLIVIANO (PRONUNCIAMIENTO))",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-condena-y-rechaza-declaraciones-del-ministro-de-trabajo-que-reproducen-estereotipos-de-genero-y-desconocen-el-aporte-historico-de-las-mujeres-a-la-construccion-del-estado-bolivianopronunciamiento",
+          "fecha": "2026-12-04T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "PRONUNCIAMIENTO: LA DEFENSORÍA DEL PUEBLO EXHORTA A AUTORIDADES A ACTUAR DE MANERA INMEDIATA ANTE EL COLAPSO DE UN DIQUE DE COLAS EN POTOSÍ",
+          "url": "https://www.defensoria.gob.bo/noticias/pronunciamientola-defensoria-del-pueblo-exhorta-a-autoridades-a-actuar-de-manera-inmediata-ante-el-colapso-de-un-dique-de-colas-en-potosi",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "CONFLICTIVIDAD: DEFENSORÍA DEL PUEBLO REGISTRA CINCO PUNTOS DE BLOQUEO EN EL PAÍS",
+          "url": "https://www.defensoria.gob.bo/noticias/conflictividaddefensoria-del-pueblo-registra-cinco-puntos-de-bloqueo-en-el-pais",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo crea Observatorio que fortalecerá el Acceso a la Justicia de Poblaciones en Situación de Vulnerabilidad",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-crea-observatorio-que-fortalecera-el-acceso-a-la-justicia-de-poblaciones-en-situacion-de-vulnerabilidad",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "PRONUNCIAMIENTO: CONMEMORACIÓN DEL DÍA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD",
+          "url": "https://www.defensoria.gob.bo/noticias/pronunciamientoconmemoracion-del-dia-internacional-de-las-personas-con-discapacidad",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Justicia concede medida cautelar para que jóvenes continúen el proceso de admisión al Colegio Militar sin requisito de estatura mínima",
+          "url": "https://www.defensoria.gob.bo/noticias/justicia-concede-medida-cautelar-para-que-jovenes-continuen-el-proceso-de-admision-al-colegio-militar-sin-requisito-de-estatura-minima",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        }
+      ],
+      "items_en_periodo": [
+        {
+          "titulo": "Defensoría del Pueblo y Dr. Sonrisas Bolivia cierran ciclo 2026 del Círculo de Bienestar y Sabiduría",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-y-drsonrisas-bolivia-cierran-ciclo-2026-del-circulo-de-bienestar-y-sabiduria",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Quinto día de paro: Defensoría reporta medidas de presión en siete departamentos y normalidad en Cochabamba y Pando",
+          "url": "https://www.defensoria.gob.bo/noticias/quinto-dia-de-parodefensoria-reporta-medidas-de-presion-en-siete-departamentos-y-normalidad-en-cochabamba-y-pando",
+          "fecha": "2026-12-04T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo socializa recomendaciones del Examen Periódico Universal para incorporar el enfoque de derechos humanos en la gestión pública",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-socializa-recomendaciones-del-examen-periodico-universal-para-incorporar-el-enfoque-de-derechos-humanos-en-la-gestion-publica",
+          "fecha": "2026-12-04T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensor del Pueblo inicia campaña ‘Mi Identidad, Mi Derecho’ para restituir documentos a niñez y adolescencia en situación de calle",
+          "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-inicia-campanya-%E2%80%98mi-identidad,-mi-derecho%E2%80%99-para-restituir-documentos-a-ninyez-y-adolescencia-en-situacion-de-calle",
+          "fecha": "2026-12-04T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "DEFENSORÍA DEL PUEBLO CONDENA Y RECHAZA DECLARACIONES DEL MINISTRO DE TRABAJO QUE REPRODUCEN ESTEREOTIPOS DE GÉNERO Y DESCONOCEN EL APORTE HISTÓRICO DE LAS MUJERES A LA CONSTRUCCIÓN DEL ESTADO BOLIVIANO (PRONUNCIAMIENTO))",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-condena-y-rechaza-declaraciones-del-ministro-de-trabajo-que-reproducen-estereotipos-de-genero-y-desconocen-el-aporte-historico-de-las-mujeres-a-la-construccion-del-estado-bolivianopronunciamiento",
+          "fecha": "2026-12-04T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "PRONUNCIAMIENTO: LA DEFENSORÍA DEL PUEBLO EXHORTA A AUTORIDADES A ACTUAR DE MANERA INMEDIATA ANTE EL COLAPSO DE UN DIQUE DE COLAS EN POTOSÍ",
+          "url": "https://www.defensoria.gob.bo/noticias/pronunciamientola-defensoria-del-pueblo-exhorta-a-autoridades-a-actuar-de-manera-inmediata-ante-el-colapso-de-un-dique-de-colas-en-potosi",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "CONFLICTIVIDAD: DEFENSORÍA DEL PUEBLO REGISTRA CINCO PUNTOS DE BLOQUEO EN EL PAÍS",
+          "url": "https://www.defensoria.gob.bo/noticias/conflictividaddefensoria-del-pueblo-registra-cinco-puntos-de-bloqueo-en-el-pais",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo crea Observatorio que fortalecerá el Acceso a la Justicia de Poblaciones en Situación de Vulnerabilidad",
+          "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-crea-observatorio-que-fortalecera-el-acceso-a-la-justicia-de-poblaciones-en-situacion-de-vulnerabilidad",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "PRONUNCIAMIENTO: CONMEMORACIÓN DEL DÍA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD",
+          "url": "https://www.defensoria.gob.bo/noticias/pronunciamientoconmemoracion-del-dia-internacional-de-las-personas-con-discapacidad",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Justicia concede medida cautelar para que jóvenes continúen el proceso de admisión al Colegio Militar sin requisito de estatura mínima",
+          "url": "https://www.defensoria.gob.bo/noticias/justicia-concede-medida-cautelar-para-que-jovenes-continuen-el-proceso-de-admision-al-colegio-militar-sin-requisito-de-estatura-minima",
+          "fecha": "2026-12-03T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        }
+      ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.265572"
+      "timestamp": "2026-12-06T16:10:33.079760"
     },
     {
       "pais": "Brasil",
@@ -341,7 +483,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.265991"
+      "timestamp": "2026-12-06T16:10:33.079945"
     },
     {
       "pais": "Brasil",
@@ -644,7 +786,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.266237"
+      "timestamp": "2026-12-06T16:10:33.080553"
     },
     {
       "pais": "Brasil",
@@ -665,7 +807,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.267170"
+      "timestamp": "2026-12-06T16:10:33.080768"
     },
     {
       "pais": "Brasil",
@@ -806,7 +948,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268222"
+      "timestamp": "2026-12-06T16:10:33.081080"
     },
     {
       "pais": "Brasil",
@@ -969,7 +1111,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268509"
+      "timestamp": "2026-12-06T16:10:33.081297"
     },
     {
       "pais": "Brasil",
@@ -1160,7 +1302,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268539"
+      "timestamp": "2026-12-06T16:10:33.081313"
     },
     {
       "pais": "Brasil",
@@ -1463,7 +1605,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268552"
+      "timestamp": "2026-12-06T16:10:33.081324"
     },
     {
       "pais": "Brasil",
@@ -1482,7 +1624,7 @@
       ],
       "todos_items": [
         {
-          "titulo": "Escala de plantão cível e crimina - 05 a 11 de dezembro",
+          "titulo": "Escala de plantão cível e crimina - 05 a 08 de dezembro",
           "url": "https://defensoria.al.def.br/index.php/noticias/escala-de-plantao-civel-e-crimina-05-a-11-de-dezembro",
           "fecha": null,
           "tipo_seccion": "noticias",
@@ -1520,7 +1662,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [
         {
-          "titulo": "Escala de plantão cível e crimina - 05 a 11 de dezembro",
+          "titulo": "Escala de plantão cível e crimina - 05 a 08 de dezembro",
           "url": "https://defensoria.al.def.br/index.php/noticias/escala-de-plantao-civel-e-crimina-05-a-11-de-dezembro",
           "fecha": null,
           "tipo_seccion": "noticias",
@@ -1556,7 +1698,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268563"
+      "timestamp": "2026-12-06T16:10:33.081334"
     },
     {
       "pais": "Brasil",
@@ -1846,7 +1988,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268572"
+      "timestamp": "2026-12-06T16:10:33.081340"
     },
     {
       "pais": "Brasil",
@@ -1911,7 +2053,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268581"
+      "timestamp": "2026-12-06T16:10:33.081349"
     },
     {
       "pais": "Chile",
@@ -1938,7 +2080,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268596"
+      "timestamp": "2026-12-06T16:10:33.081358"
     },
     {
       "pais": "Chile",
@@ -2220,7 +2362,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268606"
+      "timestamp": "2026-12-06T16:10:33.081365"
     },
     {
       "pais": "Chile",
@@ -2410,7 +2552,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268618"
+      "timestamp": "2026-12-06T16:10:33.081372"
     },
     {
       "pais": "Colombia",
@@ -2444,7 +2586,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268633"
+      "timestamp": "2026-12-06T16:10:33.081379"
     },
     {
       "pais": "Colombia",
@@ -2471,7 +2613,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268647"
+      "timestamp": "2026-12-06T16:10:33.081387"
     },
     {
       "pais": "Ecuador",
@@ -2499,7 +2641,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268657"
+      "timestamp": "2026-12-06T16:10:33.081392"
     },
     {
       "pais": "Paraguay",
@@ -2691,7 +2833,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268668"
+      "timestamp": "2026-12-06T16:10:33.081398"
     },
     {
       "pais": "Paraguay",
@@ -2826,7 +2968,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268678"
+      "timestamp": "2026-12-06T16:10:33.081402"
     },
     {
       "pais": "Perú",
@@ -2858,9 +3000,44 @@
       ],
       "todos_items": [
         {
-          "titulo": "Defensoría del Pueblo exhorta al Estado a garantizar el ejercicio pleno y efectivo de los derechos de las personas con discapacidad",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-al-estado-a-garantizar-el-ejercicio-pleno-y-efectivo-de-los-derechos-de-las-personas-con-discapacidad/",
-          "fecha": "2026-12-03T00:00:00",
+          "titulo": "Defensoría del Pueblo exhorta a la ONPE, JNE y gobiernos regionales y locales a reforzar medidas de preparación y contingencia ante riesgos por lluvias intensas durante las Elecciones Regionales",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-la-onpe-jne-y-gobiernos-regionales-y-locales-a-reforzar-medidas-de-preparacion-y-contingencia-ante-riesgos-por-lluvias-intensas-durante-las-elecciones-regionales/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo | Comunicado sobre los hechos ocurridos en Oxapampa",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-comunicado-sobre-los-hechos-ocurridos-en-oxapampa/",
+          "fecha": "2026-12-06T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo pide garantizar operatividad de motobombas y permanencia de operadores las 24 horas en Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-pide-garantizar-operatividad-de-motobombas-y-permanencia-de-operadores-las-24-horas-en-piura/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo supervisó el desplazamiento del material electoral hacia los locales de votación",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-superviso-el-desplazamiento-del-material-electoral-hacia-los-locales-de-votacion/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo emite recomendaciones urgentes a las ODPE de Piura para garantizar la seguridad y el derecho al voto ante lluvias intensas",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-emite-recomendaciones-urgentes-a-las-odpe-de-piura-para-garantizar-la-seguridad-y-el-derecho-al-voto-ante-lluvias-intensas/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo recomienda al Gobierno Regional de Piura fortalecer la difusión de alertas sobre lluvias y caudal del río Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-recomienda-al-gobierno-regional-de-piura-fortalecer-la-difusion-de-alertas-sobre-lluvias-y-caudal-del-rio-piura/",
+          "fecha": "2026-12-05T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -2959,41 +3136,6 @@
           "titulo": "Datem del Marañón: articulamos acciones con autoridades para garantizar la seguridad y transparencia durante la segunda vuelta electoral de este domingo",
           "url": "https://www.defensoria.gob.pe/datem-del-maranon-articulamos-acciones-con-autoridades-para-garantizar-la-seguridad-y-transparencia-durante-la-segunda-vuelta-electoral-de-este-domingo/",
           "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Intervención defensorial logra garantizar la programación del tratamiento de hemodiálisis para cinco pacientes en Chimbote",
-          "url": "https://www.defensoria.gob.pe/intervencion-defensorial-logra-garantizar-la-programacion-del-tratamiento-de-hemodialisis-para-cinco-pacientes-en-chimbote/",
-          "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Piura: Defensoría del Pueblo advierte riesgo de saturación de servicios de salud y exige respuesta articulada ante incremento del dengue",
-          "url": "https://www.defensoria.gob.pe/piura-defensoria-del-pueblo-advierte-riesgo-de-saturacion-de-servicios-de-salud-y-exige-respuesta-articulada-ante-incremento-del-dengue/",
-          "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo advierte deficiencias en las condiciones de atención y seguridad de municipalidad provincial de Huaral",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-advierte-deficiencias-en-las-condiciones-de-atencion-y-seguridad-de-municipalidad-provincial-de-huaral/",
-          "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo participa en reunión de coordinación interinstitucional para fortalecer acciones frente al Fenómeno El Niño en Áncash",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-participa-en-reunion-de-coordinacion-interinstitucional-para-fortalecer-acciones-frente-al-fenomeno-el-nino-en-ancash/",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo saluda la elección del doctor Carlos Arias Lazarte como Presidente de la Corte Suprema de Justicia y del Poder Judicial para el periodo 2027‑2028",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-saluda-la-eleccion-del-doctor-carlos-arias-lazarte-como-presidente-de-la-corte-suprema-de-justicia-y-del-poder-judicial-para-el-periodo-2027%e2%80%912028/",
-          "fecha": "2026-12-03T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -3140,6 +3282,48 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "Defensoría del Pueblo | Comunicado sobre los hechos ocurridos en Oxapampa",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-comunicado-sobre-los-hechos-ocurridos-en-oxapampa/",
+          "fecha": "2026-12-06T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo exhorta a la ONPE, JNE y gobiernos regionales y locales a reforzar medidas de preparación y contingencia ante riesgos por lluvias intensas durante las Elecciones Regionales",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-la-onpe-jne-y-gobiernos-regionales-y-locales-a-reforzar-medidas-de-preparacion-y-contingencia-ante-riesgos-por-lluvias-intensas-durante-las-elecciones-regionales/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo pide garantizar operatividad de motobombas y permanencia de operadores las 24 horas en Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-pide-garantizar-operatividad-de-motobombas-y-permanencia-de-operadores-las-24-horas-en-piura/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo supervisó el desplazamiento del material electoral hacia los locales de votación",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-superviso-el-desplazamiento-del-material-electoral-hacia-los-locales-de-votacion/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo emite recomendaciones urgentes a las ODPE de Piura para garantizar la seguridad y el derecho al voto ante lluvias intensas",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-emite-recomendaciones-urgentes-a-las-odpe-de-piura-para-garantizar-la-seguridad-y-el-derecho-al-voto-ante-lluvias-intensas/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo recomienda al Gobierno Regional de Piura fortalecer la difusión de alertas sobre lluvias y caudal del río Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-recomienda-al-gobierno-regional-de-piura-fortalecer-la-difusion-de-alertas-sobre-lluvias-y-caudal-del-rio-piura/",
+          "fecha": "2026-12-05T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoría del Pueblo supervisa medidas de prevención y control ante incremento de casos de dengue en La Convención",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-medidas-de-prevencion-y-control-ante-incremento-de-casos-de-dengue-en-la-convencion/",
           "fecha": "2026-12-04T00:00:00",
@@ -3238,48 +3422,6 @@
           "es_pdf": false
         },
         {
-          "titulo": "Intervención defensorial logra garantizar la programación del tratamiento de hemodiálisis para cinco pacientes en Chimbote",
-          "url": "https://www.defensoria.gob.pe/intervencion-defensorial-logra-garantizar-la-programacion-del-tratamiento-de-hemodialisis-para-cinco-pacientes-en-chimbote/",
-          "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Piura: Defensoría del Pueblo advierte riesgo de saturación de servicios de salud y exige respuesta articulada ante incremento del dengue",
-          "url": "https://www.defensoria.gob.pe/piura-defensoria-del-pueblo-advierte-riesgo-de-saturacion-de-servicios-de-salud-y-exige-respuesta-articulada-ante-incremento-del-dengue/",
-          "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo advierte deficiencias en las condiciones de atención y seguridad de municipalidad provincial de Huaral",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-advierte-deficiencias-en-las-condiciones-de-atencion-y-seguridad-de-municipalidad-provincial-de-huaral/",
-          "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo exhorta al Estado a garantizar el ejercicio pleno y efectivo de los derechos de las personas con discapacidad",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-al-estado-a-garantizar-el-ejercicio-pleno-y-efectivo-de-los-derechos-de-las-personas-con-discapacidad/",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo participa en reunión de coordinación interinstitucional para fortalecer acciones frente al Fenómeno El Niño en Áncash",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-participa-en-reunion-de-coordinacion-interinstitucional-para-fortalecer-acciones-frente-al-fenomeno-el-nino-en-ancash/",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo saluda la elección del doctor Carlos Arias Lazarte como Presidente de la Corte Suprema de Justicia y del Poder Judicial para el periodo 2027‑2028",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-saluda-la-eleccion-del-doctor-carlos-arias-lazarte-como-presidente-de-la-corte-suprema-de-justicia-y-del-poder-judicial-para-el-periodo-2027%e2%80%912028/",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
           "titulo": "Comunicado n.° 067/DP/2026",
           "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/12/Comunicado-067-2026.pdf.pdf",
           "fecha": "2026-12-03T00:00:00",
@@ -3310,7 +3452,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268688"
+      "timestamp": "2026-12-06T16:10:33.081407"
     },
     {
       "pais": "Uruguay",
@@ -3642,7 +3784,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268700"
+      "timestamp": "2026-12-06T16:10:33.081411"
     },
     {
       "pais": "Venezuela",
@@ -3742,7 +3884,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268709"
+      "timestamp": "2026-12-06T16:10:33.081415"
     },
     {
       "pais": "Guyana",
@@ -3821,7 +3963,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268718"
+      "timestamp": "2026-12-06T16:10:33.081419"
     },
     {
       "pais": "Costa Rica",
@@ -3855,7 +3997,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268728"
+      "timestamp": "2026-12-06T16:10:33.081427"
     },
     {
       "pais": "El Salvador",
@@ -3889,7 +4031,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268736"
+      "timestamp": "2026-12-06T16:10:33.081431"
     },
     {
       "pais": "Guatemala",
@@ -3923,7 +4065,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268748"
+      "timestamp": "2026-12-06T16:10:33.081441"
     },
     {
       "pais": "Honduras",
@@ -3951,7 +4093,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268759"
+      "timestamp": "2026-12-06T16:10:33.081448"
     },
     {
       "pais": "México",
@@ -4015,7 +4157,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268773"
+      "timestamp": "2026-12-06T16:10:33.081453"
     },
     {
       "pais": "Nicaragua",
@@ -4179,7 +4321,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268782"
+      "timestamp": "2026-12-06T16:10:33.081461"
     },
     {
       "pais": "Panamá",
@@ -4328,7 +4470,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268797"
+      "timestamp": "2026-12-06T16:10:33.081472"
     },
     {
       "pais": "Belice",
@@ -4349,7 +4491,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268808"
+      "timestamp": "2026-12-06T16:10:33.081476"
     },
     {
       "pais": "República Dominicana",
@@ -4499,7 +4641,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268817"
+      "timestamp": "2026-12-06T16:10:33.081481"
     },
     {
       "pais": "República Dominicana",
@@ -4520,7 +4662,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268826"
+      "timestamp": "2026-12-06T16:10:33.081485"
     },
     {
       "pais": "Jamaica",
@@ -4627,7 +4769,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268836"
+      "timestamp": "2026-12-06T16:10:33.081489"
     },
     {
       "pais": "Trinidad y Tobago",
@@ -4655,7 +4797,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268845"
+      "timestamp": "2026-12-06T16:10:33.081493"
     },
     {
       "pais": "Curaçao",
@@ -4762,7 +4904,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268856"
+      "timestamp": "2026-12-06T16:10:33.081502"
     },
     {
       "pais": "Haití",
@@ -4790,7 +4932,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268866"
+      "timestamp": "2026-12-06T16:10:33.081508"
     },
     {
       "pais": "Canadá",
@@ -4983,7 +5125,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268874"
+      "timestamp": "2026-12-06T16:10:33.081512"
     },
     {
       "pais": "Canadá",
@@ -5112,7 +5254,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268886"
+      "timestamp": "2026-12-06T16:10:33.081532"
     },
     {
       "pais": "Canadá",
@@ -5133,7 +5275,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268897"
+      "timestamp": "2026-12-06T16:10:33.081538"
     },
     {
       "pais": "Canadá",
@@ -5225,7 +5367,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268910"
+      "timestamp": "2026-12-06T16:10:33.081547"
     },
     {
       "pais": "Canadá",
@@ -5395,7 +5537,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268920"
+      "timestamp": "2026-12-06T16:10:33.081551"
     },
     {
       "pais": "Canadá",
@@ -5416,7 +5558,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268930"
+      "timestamp": "2026-12-06T16:10:33.081555"
     },
     {
       "pais": "Canadá",
@@ -5437,7 +5579,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268940"
+      "timestamp": "2026-12-06T16:10:33.081559"
     },
     {
       "pais": "Canadá",
@@ -5501,7 +5643,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268952"
+      "timestamp": "2026-12-06T16:10:33.081566"
     },
     {
       "pais": "Canadá",
@@ -5551,7 +5693,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268963"
+      "timestamp": "2026-12-06T16:10:33.081571"
     },
     {
       "pais": "Regional",
@@ -5572,7 +5714,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268972"
+      "timestamp": "2026-12-06T16:10:33.081576"
     },
     {
       "pais": "Regional",
@@ -5729,7 +5871,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268985"
+      "timestamp": "2026-12-06T16:10:33.081582"
     },
     {
       "pais": "Regional",
@@ -5799,7 +5941,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.268994"
+      "timestamp": "2026-12-06T16:10:33.081586"
     },
     {
       "pais": "Regional",
@@ -6046,7 +6188,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.269006"
+      "timestamp": "2026-12-06T16:10:33.081590"
     },
     {
       "pais": "Regional",
@@ -6073,7 +6215,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-05T16:07:50.269017"
+      "timestamp": "2026-12-06T16:10:33.081595"
     }
   ]
 }
