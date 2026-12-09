@@ -4,6 +4,18 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-canada.json",
   "items": [
     {
+      "id": "https://www.chrc-ccdp.gc.ca/resources/newsroom/canadas-future-human-rights-question",
+      "url": "https://www.chrc-ccdp.gc.ca/resources/newsroom/canadas-future-human-rights-question",
+      "title": "Canada's future is a human rights question",
+      "summary": "Canadian Human Rights Commission (Canadá)",
+      "date_published": "2026-12-09T00:00:00",
+      "tags": [
+        "Canadá",
+        "Norteamérica",
+        "newsroom"
+      ]
+    },
+    {
       "id": "https://www.chrc-ccdp.gc.ca/resources/newsroom/stronger-canada-accessible-canada",
       "url": "https://www.chrc-ccdp.gc.ca/resources/newsroom/stronger-canada-accessible-canada",
       "title": "A stronger Canada is an accessible Canada",
@@ -49,30 +61,6 @@
         "Canadá",
         "Norteamérica",
         "newsroom"
-      ]
-    },
-    {
-      "id": "https://protecteurducitoyen.qc.ca/fr/enquetes/cas-vecus/detention-respecter-dietes-prescrites-par-medecin",
-      "url": "https://protecteurducitoyen.qc.ca/fr/enquetes/cas-vecus/detention-respecter-dietes-prescrites-par-medecin",
-      "title": "Détention : respecter les diètes prescrites par un médecin",
-      "summary": "Protecteur du citoyen du Québec (Canadá)",
-      "date_published": "2026-11-09T00:00:00",
-      "tags": [
-        "Canadá",
-        "Norteamérica",
-        "nouvelles"
-      ]
-    },
-    {
-      "id": "https://www.ombudsman.ab.ca/recent-events-for-the-alberta-ombudsmans-office/",
-      "url": "https://www.ombudsman.ab.ca/recent-events-for-the-alberta-ombudsmans-office/",
-      "title": "Fall Outreach and Engagement",
-      "summary": "Alberta Ombudsman (Canadá)",
-      "date_published": "2026-11-09T00:00:00",
-      "tags": [
-        "Canadá",
-        "Norteamérica",
-        "news"
       ]
     }
   ]

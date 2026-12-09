@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Notas de Prensa — Defensorías de las Américas · Chile</title>
   <id>urn:defensorias-americas:prensa:chile</id>
-  <updated>2026-12-08T19:21:48Z</updated>
+  <updated>2026-12-09T22:09:28Z</updated>
   <link rel="self" href="https://JoaoGCML.github.io/defensorias-americas/data/feed-chile.xml" />
   <rights>Contenido de fuentes institucionales públicas</rights>
+  <entry>
+    <title>INDH de Coquimbo participó en el lanzamiento de “Biblioteca en señas”, en el marco del Día Internacional de las Personas con Discapacidad</title>
+    <id>https://www.indh.cl/indh-coquimbo-biblioteca/</id>
+    <link href="https://www.indh.cl/indh-coquimbo-biblioteca/" />
+    <updated>2026-12-09T00:00:00</updated>
+    <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias</summary>
+  </entry>
   <entry>
     <title>Estudiantes de cuatro establecimientos de Ñuble presentaron sus proyectos para mejorar la convivencia escolar desarrollados junto al INDH</title>
     <id>https://www.indh.cl/indh-nuble-estudiantes-proyectos-convivencia/</id>
@@ -27,11 +34,23 @@
     <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias</summary>
   </entry>
   <entry>
+    <title>Defensoría de la Niñez impulsa el diálogo interinstitucional para el ...</title>
+    <id>urn:defensorias-americas:7507870138116221406</id>
+    <updated>2026-12-03T00:00:00</updated>
+    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
+  </entry>
+  <entry>
     <title>Comunicado</title>
     <id>https://www.indh.cl/comunicado-6/</id>
     <link href="https://www.indh.cl/comunicado-6/" />
     <updated>2026-12-03T00:00:00</updated>
     <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Líderes estudiantiles de O’Higgins transforman preocupaciones de sus comunidades en ...</title>
+    <id>urn:defensorias-americas:6599360566918188019</id>
+    <updated>2026-12-02T00:00:00</updated>
+    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
   </entry>
   <entry>
     <title>Reforma al INDH: Finalizan las audiencias públicas con advertencias sobre pérdida de autonomía, atribuciones y presencia territorial</title>
@@ -56,7 +75,13 @@
   </entry>
   <entry>
     <title>Defensoría de la Niñez firma convenio de colaboración con UNIACC ...</title>
-    <id>urn:defensorias-americas:6477557245698611659</id>
+    <id>urn:defensorias-americas:-6530742106864116840</id>
+    <updated>2026-12-01T00:00:00</updated>
+    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Sede Magallanes: Defensoría de la Niñez, INDH y Servicio de ...</title>
+    <id>urn:defensorias-americas:4751155014554875256</id>
     <updated>2026-12-01T00:00:00</updated>
     <summary>Defensoría de la Niñez (Chile) — noticias</summary>
   </entry>
@@ -65,7 +90,13 @@
     <id>https://www.indh.cl/indh-magallanes-teatro-infantil/</id>
     <link href="https://www.indh.cl/indh-magallanes-teatro-infantil/" />
     <updated>2026-12-01T00:00:00</updated>
-    <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias</summary>
+    <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias_regionales</summary>
+  </entry>
+  <entry>
+    <title>Arica y Parinacota: Defensoría de la Niñez promueve el derecho ...</title>
+    <id>urn:defensorias-americas:-3218003924153517414</id>
+    <updated>2026-11-30T00:00:00</updated>
+    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
   </entry>
   <entry>
     <title>INDH Valparaíso y Artequin Viña del Mar informan resultados de la muestra “Jugar es un derecho”</title>
@@ -75,39 +106,44 @@
     <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias_regionales</summary>
   </entry>
   <entry>
-    <title>“La violencia contra las mujeres no es un asunto privado”: Jefa de INDH Los Ríos participó en acto del 25N</title>
-    <id>https://www.indh.cl/indh-los-rios-violencia-contra-mujeres/</id>
-    <link href="https://www.indh.cl/indh-los-rios-violencia-contra-mujeres/" />
-    <updated>2026-11-26T00:00:00</updated>
-    <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias_regionales</summary>
+    <title>Niños y niñas de Choapa eligen el derecho a vivir ...</title>
+    <id>urn:defensorias-americas:1215355625303545141</id>
+    <updated>2026-11-29T00:00:00</updated>
+    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Sede Biobío conversa con 105 estudiantes de Chillán sobre su ...</title>
+    <id>urn:defensorias-americas:6636902608969641071</id>
+    <updated>2026-11-28T00:00:00</updated>
+    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Sede Tarapacá: Defensoría de la Niñez comparte resultados de estudio ...</title>
+    <id>urn:defensorias-americas:6575744330106887040</id>
+    <updated>2026-11-28T00:00:00</updated>
+    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
   </entry>
   <entry>
     <title>ADN | Defensoría de la Niñez alerta en el Congreso...</title>
-    <id>urn:defensorias-americas:-3707243248152589873</id>
+    <id>urn:defensorias-americas:2258973727583496680</id>
     <updated>2026-11-23T00:00:00</updated>
     <summary>Defensoría de la Niñez (Chile) — prensa</summary>
   </entry>
   <entry>
     <title>Defensoría de la Niñez presenta en el Congreso muestra que ...</title>
-    <id>urn:defensorias-americas:5036672300031585096</id>
+    <id>urn:defensorias-americas:-7399058687206641412</id>
     <updated>2026-11-17T00:00:00</updated>
     <summary>Defensoría de la Niñez (Chile) — noticias</summary>
   </entry>
   <entry>
-    <title>Informe Anual 2026: Defensoría de la Niñez alerta brechas en ...</title>
-    <id>urn:defensorias-americas:539106831142830790</id>
-    <updated>2026-11-12T00:00:00</updated>
-    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
-  </entry>
-  <entry>
     <title>Emol | Defensoría de la Niñez alerta por cuidado alternativo:...</title>
-    <id>urn:defensorias-americas:-4998281321713942974</id>
+    <id>urn:defensorias-americas:-2002932142105304922</id>
     <updated>2026-11-12T00:00:00</updated>
     <summary>Defensoría de la Niñez (Chile) — prensa</summary>
   </entry>
   <entry>
     <title>La Tercera | “El Estado falló”: defensor de la Niñez...</title>
-    <id>urn:defensorias-americas:6876935166847564068</id>
+    <id>urn:defensorias-americas:2630603501855038664</id>
     <updated>2026-11-12T00:00:00</updated>
     <summary>Defensoría de la Niñez (Chile) — prensa</summary>
   </entry>
