@@ -4,6 +4,18 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-chile.json",
   "items": [
     {
+      "id": "https://www.indh.cl/indh-maule-conmemoro-78-declaracion-universal/",
+      "url": "https://www.indh.cl/indh-maule-conmemoro-78-declaracion-universal/",
+      "title": "INDH Maule conmemoró los 78 años de la Declaración Universal de los Derechos Humanos con recorrido de memoria en Cerro Gúmera",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-11T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://www.indh.cl/director-indh-informe-anual-2026/",
       "url": "https://www.indh.cl/director-indh-informe-anual-2026/",
       "title": "Director del INDH, Yerko Ljubetic, en entrega del Informe Anual 2026: “Como en otros momentos difíciles nos reconoceremos por sobre nuestras diferencias”",
@@ -64,7 +76,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-6729258141004064214",
+      "id": "urn:defensorias:3881934849674390891",
       "url": "",
       "title": "Defensoría de la Niñez impulsa el diálogo interinstitucional para el ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -88,7 +100,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:8232055119070387527",
+      "id": "urn:defensorias:2623790970999203293",
       "url": "",
       "title": "Líderes estudiantiles de O’Higgins transforman preocupaciones de sus comunidades en ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -120,7 +132,7 @@
       "tags": [
         "Chile",
         "Sudamérica",
-        "noticias"
+        "noticias_regionales"
       ]
     },
     {
@@ -136,7 +148,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-2638751956748714780",
+      "id": "urn:defensorias:-9035348535220942077",
       "url": "",
       "title": "Defensoría de la Niñez firma convenio de colaboración con UNIACC ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -148,7 +160,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-8408060588832108596",
+      "id": "urn:defensorias:8933366144994779353",
       "url": "",
       "title": "Sede Magallanes: Defensoría de la Niñez, INDH y Servicio de ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -172,7 +184,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:5572419558550375904",
+      "id": "urn:defensorias:4262248050247587197",
       "url": "",
       "title": "Arica y Parinacota: Defensoría de la Niñez promueve el derecho ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -184,19 +196,7 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-valparaiso-artequin-vina-jugar-es-un-derecho/",
-      "url": "https://www.indh.cl/indh-valparaiso-artequin-vina-jugar-es-un-derecho/",
-      "title": "INDH Valparaíso y Artequin Viña del Mar informan resultados de la muestra “Jugar es un derecho”",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-11-30T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "urn:defensorias:-6664596788959790126",
+      "id": "urn:defensorias:-8106757413483836669",
       "url": "",
       "title": "Niños y niñas de Choapa eligen el derecho a vivir ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -208,7 +208,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:8728007595211840312",
+      "id": "urn:defensorias:5068645800129334270",
       "url": "",
       "title": "Sede Biobío conversa con 105 estudiantes de Chillán sobre su ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -220,7 +220,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-6073134981312998239",
+      "id": "urn:defensorias:-3317759500092306452",
       "url": "",
       "title": "Sede Tarapacá: Defensoría de la Niñez comparte resultados de estudio ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -232,7 +232,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-5000080479462150011",
+      "id": "urn:defensorias:-3909650651495051855",
       "url": "",
       "title": "ADN | Defensoría de la Niñez alerta en el Congreso...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -244,7 +244,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:722881794365395524",
+      "id": "urn:defensorias:6834486151955237613",
       "url": "",
       "title": "Defensoría de la Niñez presenta en el Congreso muestra que ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -253,30 +253,6 @@
         "Chile",
         "Sudamérica",
         "noticias"
-      ]
-    },
-    {
-      "id": "urn:defensorias:-8742692609801049518",
-      "url": "",
-      "title": "Emol | Defensoría de la Niñez alerta por cuidado alternativo:...",
-      "summary": "Defensoría de la Niñez (Chile)",
-      "date_published": "2026-11-12T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "prensa"
-      ]
-    },
-    {
-      "id": "urn:defensorias:-7313997282526235891",
-      "url": "",
-      "title": "La Tercera | “El Estado falló”: defensor de la Niñez...",
-      "summary": "Defensoría de la Niñez (Chile)",
-      "date_published": "2026-11-12T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "prensa"
       ]
     }
   ]
