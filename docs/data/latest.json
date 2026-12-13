@@ -1,6 +1,6 @@
 {
   "dias": 30,
-  "timestamp": "20261212_2257",
+  "timestamp": "20261213_2240",
   "instituciones": [
     {
       "pais": "Argentina",
@@ -33,7 +33,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.431962"
+      "timestamp": "2026-12-13T22:38:54.954267"
     },
     {
       "pais": "Argentina",
@@ -61,7 +61,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.435544"
+      "timestamp": "2026-12-13T22:38:54.970003"
     },
     {
       "pais": "Argentina",
@@ -82,7 +82,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.435914"
+      "timestamp": "2026-12-13T22:38:54.970402"
     },
     {
       "pais": "Bolivia",
@@ -258,7 +258,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.436316"
+      "timestamp": "2026-12-13T22:38:54.970643"
     },
     {
       "pais": "Brasil",
@@ -483,7 +483,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.436550"
+      "timestamp": "2026-12-13T22:38:54.971022"
     },
     {
       "pais": "Brasil",
@@ -786,7 +786,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.437278"
+      "timestamp": "2026-12-13T22:38:54.971264"
     },
     {
       "pais": "Brasil",
@@ -807,7 +807,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.437586"
+      "timestamp": "2026-12-13T22:38:54.971929"
     },
     {
       "pais": "Brasil",
@@ -948,7 +948,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438111"
+      "timestamp": "2026-12-13T22:38:54.972519"
     },
     {
       "pais": "Brasil",
@@ -961,157 +961,15 @@
         {
           "url": "http://defensoria.rj.def.br/noticias",
           "tipo": "noticias",
-          "ok": true,
-          "items": 10
+          "ok": false,
+          "items": 0
         }
       ],
-      "todos_items": [
-        {
-          "titulo": "DPRJ vai à Justiça para garantir o cumprimento da lei do canabidiol no Rio",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33226-Defensoria-vai-a-Justica-para-garantir-o-cumprimento-da-lei-do-canabidiol-no-Rio",
-          "fecha": "2026-12-11T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Três Rios ganha nova unidade da Defensoria Pública feita com o esmero de ex-assistidos",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33228-Tres-Rios-ganha-nova-unidade-da-Defensoria-Publica-feita-com-o-esmero-de-ex-assistidos",
-          "fecha": "2026-12-11T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ ajuíza ação civil pública contra a fila de mais de 222 mil pedidos de oftalmologia no Rio",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33222-Defensoria-ajuiza-acao-civil-publica-contra-a-fila-de-mais-de-222-mil-pedidos-de-oftalmologia-no-Rio",
-          "fecha": "2026-12-09T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria garante pagamento retroativo de aluguel social a famílias da Cidade de Deus",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33221-Defensoria-garante-pagamento-retroativo-de-aluguel-social-a-familias-da-Cidade-de-Deus",
-          "fecha": "2026-12-09T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ participa de livro em homenagem ao ministro aposentado do STF Luís Roberto Barroso",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33219-DPRJ-participa-de-livro-em-homenagem-ao-ministro-aposentado-do-STF-Luis-Roberto-Barroso",
-          "fecha": "2026-12-08T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública do Rio de Janeiro recebe visita de pesquisador do Banco Mundial",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33218-Defensoria-Publica-do-Rio-de-Janeiro-recebe-visita-de-pesquisador-do-Banco-Mundial",
-          "fecha": "2026-12-08T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Atuação da Defensoria garante transporte escolar seguro a estudantes quilombolas de Cabo Frio",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33216-Atuacao-da-Defensoria-garante-transporte-escolar-seguro-a-estudantes-quilombolas-de-Cabo-Frio",
-          "fecha": "2026-12-08T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ promove capacitação em gerenciamento de crises para equipes de Tutela Coletiva",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33214-DPRJ-promove-capacitacao-em-gerenciamento-de-crises-para-equipes-de-Tutela-Coletiva",
-          "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública do Rio vence Prêmio Innovare 2026 com Câmara de Resolução de Litígios de Saúde",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33211-Defensoria-Publica-do-Rio-vence-Premio-Innovare-2026-com-Camara-de-Resolucao-de-Litigios-de-Saude",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensor Público-Geral participa da posse de 37 novos juízes do TJRJ",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33210-Defensor-Publico-Geral-participa-da-posse-de-37-novos-juizes-do-TJRJ",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        }
-      ],
-      "items_en_periodo": [
-        {
-          "titulo": "DPRJ vai à Justiça para garantir o cumprimento da lei do canabidiol no Rio",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33226-Defensoria-vai-a-Justica-para-garantir-o-cumprimento-da-lei-do-canabidiol-no-Rio",
-          "fecha": "2026-12-11T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Três Rios ganha nova unidade da Defensoria Pública feita com o esmero de ex-assistidos",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33228-Tres-Rios-ganha-nova-unidade-da-Defensoria-Publica-feita-com-o-esmero-de-ex-assistidos",
-          "fecha": "2026-12-11T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ ajuíza ação civil pública contra a fila de mais de 222 mil pedidos de oftalmologia no Rio",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33222-Defensoria-ajuiza-acao-civil-publica-contra-a-fila-de-mais-de-222-mil-pedidos-de-oftalmologia-no-Rio",
-          "fecha": "2026-12-09T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria garante pagamento retroativo de aluguel social a famílias da Cidade de Deus",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33221-Defensoria-garante-pagamento-retroativo-de-aluguel-social-a-familias-da-Cidade-de-Deus",
-          "fecha": "2026-12-09T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ participa de livro em homenagem ao ministro aposentado do STF Luís Roberto Barroso",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33219-DPRJ-participa-de-livro-em-homenagem-ao-ministro-aposentado-do-STF-Luis-Roberto-Barroso",
-          "fecha": "2026-12-08T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública do Rio de Janeiro recebe visita de pesquisador do Banco Mundial",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33218-Defensoria-Publica-do-Rio-de-Janeiro-recebe-visita-de-pesquisador-do-Banco-Mundial",
-          "fecha": "2026-12-08T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Atuação da Defensoria garante transporte escolar seguro a estudantes quilombolas de Cabo Frio",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33216-Atuacao-da-Defensoria-garante-transporte-escolar-seguro-a-estudantes-quilombolas-de-Cabo-Frio",
-          "fecha": "2026-12-08T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ promove capacitação em gerenciamento de crises para equipes de Tutela Coletiva",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33214-DPRJ-promove-capacitacao-em-gerenciamento-de-crises-para-equipes-de-Tutela-Coletiva",
-          "fecha": "2026-12-04T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública do Rio vence Prêmio Innovare 2026 com Câmara de Resolução de Litígios de Saúde",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33211-Defensoria-Publica-do-Rio-vence-Premio-Innovare-2026-com-Camara-de-Resolucao-de-Litigios-de-Saude",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensor Público-Geral participa da posse de 37 novos juízes do TJRJ",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33210-Defensor-Publico-Geral-participa-da-posse-de-37-novos-juizes-do-TJRJ",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        }
-      ],
+      "todos_items": [],
+      "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438533"
+      "timestamp": "2026-12-13T22:38:54.972830"
     },
     {
       "pais": "Brasil",
@@ -1302,7 +1160,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438556"
+      "timestamp": "2026-12-13T22:38:54.972852"
     },
     {
       "pais": "Brasil",
@@ -1605,7 +1463,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438572"
+      "timestamp": "2026-12-13T22:38:54.972870"
     },
     {
       "pais": "Brasil",
@@ -1698,7 +1556,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438594"
+      "timestamp": "2026-12-13T22:38:54.972884"
     },
     {
       "pais": "Brasil",
@@ -1719,7 +1577,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438605"
+      "timestamp": "2026-12-13T22:38:54.972893"
     },
     {
       "pais": "Brasil",
@@ -1784,7 +1642,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438617"
+      "timestamp": "2026-12-13T22:38:54.972899"
     },
     {
       "pais": "Chile",
@@ -1811,7 +1669,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438628"
+      "timestamp": "2026-12-13T22:38:54.972907"
     },
     {
       "pais": "Chile",
@@ -2121,7 +1979,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438638"
+      "timestamp": "2026-12-13T22:38:54.972913"
     },
     {
       "pais": "Chile",
@@ -2311,7 +2169,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438649"
+      "timestamp": "2026-12-13T22:38:54.972921"
     },
     {
       "pais": "Colombia",
@@ -2345,7 +2203,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438659"
+      "timestamp": "2026-12-13T22:38:54.972927"
     },
     {
       "pais": "Colombia",
@@ -2372,7 +2230,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438672"
+      "timestamp": "2026-12-13T22:38:54.972934"
     },
     {
       "pais": "Ecuador",
@@ -2400,7 +2258,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438685"
+      "timestamp": "2026-12-13T22:38:54.972939"
     },
     {
       "pais": "Paraguay",
@@ -2546,18 +2404,11 @@
           "fecha": "2026-11-17T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 13 de noviembre de 2026 Entrega de colchón hospitalario en la ciudad de Limpio Funcionarias de la Dirección Gral. de Asistencia Social de la",
-          "url": "",
-          "fecha": "2026-11-13T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438694"
+      "timestamp": "2026-12-13T22:38:54.972947"
     },
     {
       "pais": "Paraguay",
@@ -2576,6 +2427,13 @@
       ],
       "todos_items": [
         {
+          "titulo": "MNP releva condiciones en establecimientos de encierro y cuidado ante la contingencia meteorológica",
+          "url": "https://mnp.gov.py/mnp-releva-condiciones-en-establecimientos-de-encierro-y-cuidado-ante-la-contingencia-meteorologica/",
+          "fecha": "2026-12-13T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Por una América Latina libre de tortura y malos tratos",
           "url": "https://mnp.gov.py/por-una-america-latina-libre-de-tortura-y-malos-tratos/",
           "fecha": "2026-12-10T00:00:00",
@@ -2620,13 +2478,6 @@
         {
           "titulo": "El MNP y magistrados del fuero penal adolescente avanzan en el seguimiento de recomendaciones",
           "url": "https://mnp.gov.py/el-mnp-y-magistrados-del-fuero-penal-adolescente-avanzan-en-el-seguimiento-de-recomendaciones/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "El MNP compartió recomendaciones para prevenir la violencia de género en el Hospital San Jorge",
-          "url": "https://mnp.gov.py/el-mnp-compartio-recomendaciones-para-prevenir-la-violencia-de-genero-en-el-hospital-san-jorge/",
           "fecha": "2026-11-26T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -2634,6 +2485,13 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "MNP releva condiciones en establecimientos de encierro y cuidado ante la contingencia meteorológica",
+          "url": "https://mnp.gov.py/mnp-releva-condiciones-en-establecimientos-de-encierro-y-cuidado-ante-la-contingencia-meteorologica/",
+          "fecha": "2026-12-13T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Por una América Latina libre de tortura y malos tratos",
           "url": "https://mnp.gov.py/por-una-america-latina-libre-de-tortura-y-malos-tratos/",
           "fecha": "2026-12-10T00:00:00",
@@ -2681,18 +2539,11 @@
           "fecha": "2026-11-26T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "El MNP compartió recomendaciones para prevenir la violencia de género en el Hospital San Jorge",
-          "url": "https://mnp.gov.py/el-mnp-compartio-recomendaciones-para-prevenir-la-violencia-de-genero-en-el-hospital-san-jorge/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438703"
+      "timestamp": "2026-12-13T22:38:54.972952"
     },
     {
       "pais": "Perú",
@@ -2731,6 +2582,13 @@
           "es_pdf": false
         },
         {
+          "titulo": "Alerta por inundaciones en diversos departamentos del país",
+          "url": "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-6/",
+          "fecha": "2026-12-13T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoría del Pueblo exige medidas urgentes ante el desabastecimiento de agua y la emergencia del sistema Chira-Piura",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exige-medidas-urgentes-ante-el-desabastecimiento-de-agua-y-la-emergencia-del-sistema-chira-piura/",
           "fecha": "2026-12-12T00:00:00",
@@ -2741,13 +2599,6 @@
           "titulo": "Defensoria Del Pueblo exhorta a reforzar la fiscalización y las medidas de prevención tras incendio en Mesa Redonda",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-reforzar-la-fiscalizacion-y-las-medidas-de-prevencion-tras-incendio-en-mesa-redonda/",
           "fecha": "2026-12-12T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alerta por inundaciones en diversos departamentos del país",
-          "url": "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-5/",
-          "fecha": "2026-12-11T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -3006,6 +2857,13 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "Alerta por inundaciones en diversos departamentos del país",
+          "url": "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-6/",
+          "fecha": "2026-12-13T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoría del Pueblo exige medidas urgentes ante el desabastecimiento de agua y la emergencia del sistema Chira-Piura",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exige-medidas-urgentes-ante-el-desabastecimiento-de-agua-y-la-emergencia-del-sistema-chira-piura/",
           "fecha": "2026-12-12T00:00:00",
@@ -3016,13 +2874,6 @@
           "titulo": "Defensoria Del Pueblo exhorta a reforzar la fiscalización y las medidas de prevención tras incendio en Mesa Redonda",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-reforzar-la-fiscalizacion-y-las-medidas-de-prevencion-tras-incendio-en-mesa-redonda/",
           "fecha": "2026-12-12T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alerta por inundaciones en diversos departamentos del país",
-          "url": "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-5/",
-          "fecha": "2026-12-11T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -3198,7 +3049,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438711"
+      "timestamp": "2026-12-13T22:38:54.972957"
     },
     {
       "pais": "Uruguay",
@@ -3544,7 +3395,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438721"
+      "timestamp": "2026-12-13T22:38:54.972963"
     },
     {
       "pais": "Venezuela",
@@ -3644,7 +3495,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438730"
+      "timestamp": "2026-12-13T22:38:54.972968"
     },
     {
       "pais": "Guyana",
@@ -3723,7 +3574,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438739"
+      "timestamp": "2026-12-13T22:38:54.972973"
     },
     {
       "pais": "Costa Rica",
@@ -3757,7 +3608,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438748"
+      "timestamp": "2026-12-13T22:38:54.972979"
     },
     {
       "pais": "El Salvador",
@@ -3791,7 +3642,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438757"
+      "timestamp": "2026-12-13T22:38:54.972984"
     },
     {
       "pais": "Guatemala",
@@ -3825,7 +3676,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438778"
+      "timestamp": "2026-12-13T22:38:54.972995"
     },
     {
       "pais": "Honduras",
@@ -3853,7 +3704,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438787"
+      "timestamp": "2026-12-13T22:38:54.973002"
     },
     {
       "pais": "México",
@@ -3917,7 +3768,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438797"
+      "timestamp": "2026-12-13T22:38:54.973008"
     },
     {
       "pais": "Nicaragua",
@@ -4081,7 +3932,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438810"
+      "timestamp": "2026-12-13T22:38:54.973014"
     },
     {
       "pais": "Panamá",
@@ -4230,7 +4081,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438820"
+      "timestamp": "2026-12-13T22:38:54.973021"
     },
     {
       "pais": "Belice",
@@ -4251,7 +4102,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438829"
+      "timestamp": "2026-12-13T22:38:54.973026"
     },
     {
       "pais": "República Dominicana",
@@ -4401,7 +4252,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438838"
+      "timestamp": "2026-12-13T22:38:54.973032"
     },
     {
       "pais": "República Dominicana",
@@ -4422,7 +4273,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438847"
+      "timestamp": "2026-12-13T22:38:54.973037"
     },
     {
       "pais": "Jamaica",
@@ -4529,7 +4380,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438855"
+      "timestamp": "2026-12-13T22:38:54.973044"
     },
     {
       "pais": "Trinidad y Tobago",
@@ -4557,7 +4408,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438869"
+      "timestamp": "2026-12-13T22:38:54.973050"
     },
     {
       "pais": "Curaçao",
@@ -4664,7 +4515,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438880"
+      "timestamp": "2026-12-13T22:38:54.973058"
     },
     {
       "pais": "Haití",
@@ -4692,7 +4543,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438889"
+      "timestamp": "2026-12-13T22:38:54.973064"
     },
     {
       "pais": "Canadá",
@@ -4906,7 +4757,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438898"
+      "timestamp": "2026-12-13T22:38:54.973069"
     },
     {
       "pais": "Canadá",
@@ -5027,7 +4878,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438909"
+      "timestamp": "2026-12-13T22:38:54.973074"
     },
     {
       "pais": "Canadá",
@@ -5048,7 +4899,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438918"
+      "timestamp": "2026-12-13T22:38:54.973079"
     },
     {
       "pais": "Canadá",
@@ -5140,7 +4991,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438928"
+      "timestamp": "2026-12-13T22:38:54.973084"
     },
     {
       "pais": "Canadá",
@@ -5302,7 +5153,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438941"
+      "timestamp": "2026-12-13T22:38:54.973092"
     },
     {
       "pais": "Canadá",
@@ -5323,7 +5174,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438951"
+      "timestamp": "2026-12-13T22:38:54.973097"
     },
     {
       "pais": "Canadá",
@@ -5344,7 +5195,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438960"
+      "timestamp": "2026-12-13T22:38:54.973122"
     },
     {
       "pais": "Canadá",
@@ -5357,58 +5208,15 @@
         {
           "url": "https://www.ombudsman.mb.ca",
           "tipo": "news",
-          "ok": true,
-          "items": 6
+          "ok": false,
+          "items": 0
         }
       ],
-      "todos_items": [
-        {
-          "titulo": "Ombuds Day!",
-          "url": "https://www.ombudsman.mb.ca/ombuds-day/",
-          "fecha": "2020-03-10T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Manitoba Ombudsman joins national colleagues to voice support for the creation of a National Indigenous and Human Rights Ombudsperson",
-          "url": "https://www.ombudsman.mb.ca/support-for-the-creation-of-a-national-indigenous-and-human-rights-ombudsperson/",
-          "fecha": "2020-03-10T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Whistleblower Awareness Day",
-          "url": "https://www.ombudsman.mb.ca/whistleblower-awareness-day/",
-          "fecha": "2020-03-10T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Investigation Report: FIPPA Refused Access – Manitoba Human Rights Commission",
-          "url": "https://www.ombudsman.mb.ca/report/investigation-report-fippa-refused-access-manitoba-human-rights-commission-15624/",
-          "fecha": "2020-03-10T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Recommendation Implementation Status Update – Inquest into the Death of Richard Kakish",
-          "url": "https://www.ombudsman.mb.ca/report/recommendation-implementation-status-update-inquest-into-the-death-of-richard-kakish/",
-          "fecha": "2020-03-10T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Investigation Report: FIPPA Duty to Assist – Manitoba Housing and Renewal Corporation",
-          "url": "https://www.ombudsman.mb.ca/report/investigation-report-fippa-duty-to-assist-manitoba-housing-and-renewal-corporation/",
-          "fecha": "2020-03-10T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        }
-      ],
+      "todos_items": [],
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438974"
+      "timestamp": "2026-12-13T22:38:54.973134"
     },
     {
       "pais": "Canadá",
@@ -5458,7 +5266,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438982"
+      "timestamp": "2026-12-13T22:38:54.973139"
     },
     {
       "pais": "Regional",
@@ -5479,7 +5287,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.438994"
+      "timestamp": "2026-12-13T22:38:54.973145"
     },
     {
       "pais": "Regional",
@@ -5643,7 +5451,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.439005"
+      "timestamp": "2026-12-13T22:38:54.973154"
     },
     {
       "pais": "Regional",
@@ -5670,7 +5478,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.439013"
+      "timestamp": "2026-12-13T22:38:54.973159"
     },
     {
       "pais": "Regional",
@@ -5691,7 +5499,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.439021"
+      "timestamp": "2026-12-13T22:38:54.973164"
     },
     {
       "pais": "Regional",
@@ -5718,7 +5526,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-12T22:56:14.439033"
+      "timestamp": "2026-12-13T22:38:54.973169"
     }
   ]
 }
