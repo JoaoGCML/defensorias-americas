@@ -4,7 +4,31 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-chile.json",
   "items": [
     {
-      "id": "urn:defensorias:6188788549180940968",
+      "id": "https://www.indh.cl/indh-corte-concepcion-extradicion-trata/",
+      "url": "https://www.indh.cl/indh-corte-concepcion-extradicion-trata/",
+      "title": "Corte de Apelaciones de Concepción acoge solicitud de extradición de imputado por trata de personas con fines de explotación sexual: INDH actuó como querellante",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-17T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.indh.cl/indh-araucania-presentacion-informe-anual/",
+      "url": "https://www.indh.cl/indh-araucania-presentacion-informe-anual/",
+      "title": "INDH de La Araucanía realiza la presentación de su Informe Anual con foco en acceso a medicamentos",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-17T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:6791753646532125814",
       "url": "",
       "title": "Declaración pública: Defensoría de la Niñez ante la aprobación del ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -16,7 +40,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:4203872145875657464",
+      "id": "urn:defensorias:-8250368312128367654",
       "url": "",
       "title": "Expedientes de expulsión y cancelación de matrícula escolar aumentaron un ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -88,7 +112,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-1454099376029249733",
+      "id": "urn:defensorias:7816777773869600796",
       "url": "",
       "title": "Defensoría de la Niñez estrena «Sacar la voz», un podcast...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -112,18 +136,6 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/director-indh-informe-anual-2026/",
-      "url": "https://www.indh.cl/director-indh-informe-anual-2026/",
-      "title": "Director del INDH, Yerko Ljubetic, en entrega del Informe Anual 2026: “Como en otros momentos difíciles nos reconoceremos por sobre nuestras diferencias”",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-10T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
       "id": "https://www.indh.cl/indh-coquimbo-biblioteca/",
       "url": "https://www.indh.cl/indh-coquimbo-biblioteca/",
       "title": "INDH de Coquimbo participó en el lanzamiento de “Biblioteca en señas”, en el marco del Día Internacional de las Personas con Discapacidad",
@@ -132,7 +144,7 @@
       "tags": [
         "Chile",
         "Sudamérica",
-        "noticias"
+        "noticias_regionales"
       ]
     },
     {
@@ -148,19 +160,7 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-coquimbo-seminario-sistema-proteccion/",
-      "url": "https://www.indh.cl/indh-coquimbo-seminario-sistema-proteccion/",
-      "title": "INDH Coquimbo realizó seminario sobre los desafíos del sistema de protección de derechos humanos en Chile",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-07T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "urn:defensorias:2661853749687256402",
+      "id": "urn:defensorias:4577419211375824629",
       "url": "",
       "title": "Defensoría de la Niñez impulsa el diálogo interinstitucional para el ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:4136892915330927910",
+      "id": "urn:defensorias:-4072123649326182220",
       "url": "",
       "title": "Líderes estudiantiles de O’Higgins transforman preocupaciones de sus comunidades en ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -184,7 +184,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-9026007917867615484",
+      "id": "urn:defensorias:-4667110763454892356",
       "url": "",
       "title": "Defensoría de la Niñez firma convenio de colaboración con UNIACC ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -196,7 +196,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:4093373757376401157",
+      "id": "urn:defensorias:-4735512871154015209",
       "url": "",
       "title": "Sede Magallanes: Defensoría de la Niñez, INDH y Servicio de ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -208,7 +208,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-1181975486249524814",
+      "id": "urn:defensorias:9113565321654663765",
       "url": "",
       "title": "Arica y Parinacota: Defensoría de la Niñez promueve el derecho ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -220,7 +220,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:8660337025796397218",
+      "id": "urn:defensorias:1784273143897451453",
       "url": "",
       "title": "Niños y niñas de Choapa eligen el derecho a vivir ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -232,7 +232,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-6081652382202030584",
+      "id": "urn:defensorias:-7926908986744915427",
       "url": "",
       "title": "Sede Biobío conversa con 105 estudiantes de Chillán sobre su ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -244,7 +244,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:236994804306537607",
+      "id": "urn:defensorias:9008791569795720306",
       "url": "",
       "title": "ADN | Defensoría de la Niñez alerta en el Congreso...",
       "summary": "Defensoría de la Niñez (Chile)",
