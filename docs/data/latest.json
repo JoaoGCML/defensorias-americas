@@ -1,6 +1,6 @@
 {
   "dias": 30,
-  "timestamp": "20261219_1259",
+  "timestamp": "20261220_1305",
   "instituciones": [
     {
       "pais": "Argentina",
@@ -33,7 +33,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.223655"
+      "timestamp": "2026-12-20T13:04:15.533211"
     },
     {
       "pais": "Argentina",
@@ -47,13 +47,13 @@
         {
           "url": "https://www.dpn.gob.ar/noticias.php",
           "tipo": "noticias",
-          "ok": false,
+          "ok": true,
           "items": 0
         },
         {
           "url": "https://www.dpn.gob.ar/comunicados.php",
           "tipo": "comunicados",
-          "ok": false,
+          "ok": true,
           "items": 0
         }
       ],
@@ -61,7 +61,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.228709"
+      "timestamp": "2026-12-20T13:04:15.536453"
     },
     {
       "pais": "Argentina",
@@ -82,7 +82,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.229269"
+      "timestamp": "2026-12-20T13:04:15.537034"
     },
     {
       "pais": "Bolivia",
@@ -114,6 +114,13 @@
       ],
       "todos_items": [
         {
+          "titulo": "​Defensoría del Pueblo pide gestiones consulares en Tarapacá por largas filas de pasajeros en Pisiga",
+          "url": "https://www.defensoria.gob.bo/noticias/%E2%80%8Bdefensoria-del-pueblo-pide-gestiones-consulares-en-tarapaca-por-largas-filas-de-pasajeros-en-pisiga",
+          "fecha": "2026-12-19T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "DEFENSORÍA DEL PUEBLO VIABILIZA LA ENTREGA DE INSULINA AL SEDES LA PAZ PARA GARANTIZAR EL ACCESO AL MEDICAMENTO",
           "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-viabiliza-la-entrega-de-insulina-al-sedes-la-paz-para-garantizar-el-acceso-al-medicamento",
           "fecha": "2026-12-18T00:00:00",
@@ -172,13 +179,6 @@
         {
           "titulo": "Día Internacional de los Derechos Humanos: Defensoría del Pueblo ratifica su misión y recibe certificación de calidad ISO 9001:2015",
           "url": "https://www.defensoria.gob.bo/noticias/dia-internacional-de-los-derechos-humanosdefensoria-del-pueblo-ratifica-su-mision-y-recibe-certificacion-de-calidad-iso-9001-2015",
-          "fecha": "2026-12-10T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensor del Pueblo presenta la Escuela de Derechos Humanos y Cultura de Paz para fortalecer la educación y prevenir vulneraciones",
-          "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-presenta-la-escuela-de-derechos-humanos-y-cultura-de-paz-para-fortalecer-la-educacion-y-prevenir-vulneraciones",
           "fecha": "2026-12-10T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -186,6 +186,13 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "​Defensoría del Pueblo pide gestiones consulares en Tarapacá por largas filas de pasajeros en Pisiga",
+          "url": "https://www.defensoria.gob.bo/noticias/%E2%80%8Bdefensoria-del-pueblo-pide-gestiones-consulares-en-tarapaca-por-largas-filas-de-pasajeros-en-pisiga",
+          "fecha": "2026-12-19T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "DEFENSORÍA DEL PUEBLO VIABILIZA LA ENTREGA DE INSULINA AL SEDES LA PAZ PARA GARANTIZAR EL ACCESO AL MEDICAMENTO",
           "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-viabiliza-la-entrega-de-insulina-al-sedes-la-paz-para-garantizar-el-acceso-al-medicamento",
           "fecha": "2026-12-18T00:00:00",
@@ -247,18 +254,11 @@
           "fecha": "2026-12-10T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensor del Pueblo presenta la Escuela de Derechos Humanos y Cultura de Paz para fortalecer la educación y prevenir vulneraciones",
-          "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-presenta-la-escuela-de-derechos-humanos-y-cultura-de-paz-para-fortalecer-la-educacion-y-prevenir-vulneraciones",
-          "fecha": "2026-12-10T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.229749"
+      "timestamp": "2026-12-20T13:04:15.537542"
     },
     {
       "pais": "Brasil",
@@ -483,7 +483,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.230310"
+      "timestamp": "2026-12-20T13:04:15.538241"
     },
     {
       "pais": "Brasil",
@@ -504,7 +504,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.230648"
+      "timestamp": "2026-12-20T13:04:15.538476"
     },
     {
       "pais": "Brasil",
@@ -525,7 +525,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.231089"
+      "timestamp": "2026-12-20T13:04:15.538749"
     },
     {
       "pais": "Brasil",
@@ -666,7 +666,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.232297"
+      "timestamp": "2026-12-20T13:04:15.539043"
     },
     {
       "pais": "Brasil",
@@ -829,7 +829,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233039"
+      "timestamp": "2026-12-20T13:04:15.539630"
     },
     {
       "pais": "Brasil",
@@ -1020,7 +1020,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233072"
+      "timestamp": "2026-12-20T13:04:15.539647"
     },
     {
       "pais": "Brasil",
@@ -1323,7 +1323,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233092"
+      "timestamp": "2026-12-20T13:04:15.539655"
     },
     {
       "pais": "Brasil",
@@ -1403,7 +1403,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233109"
+      "timestamp": "2026-12-20T13:04:15.539661"
     },
     {
       "pais": "Brasil",
@@ -1424,7 +1424,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233122"
+      "timestamp": "2026-12-20T13:04:15.539666"
     },
     {
       "pais": "Brasil",
@@ -1443,22 +1443,22 @@
       ],
       "todos_items": [
         {
+          "titulo": "Moradores da Vila Formosa, em Alvorada, que tiveram casas levadas a leilão estão mais perto de regularizar os imóveis",
+          "url": "https://www.defensoria.rs.def.br/moradores-da-vila-formosa-em-alvorada-que-tiveram-casas-levadas-a-leilao-estao-mais-perto-da-escritura",
+          "fecha": "2026-12-19T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Itinerante realizou mais de 300 atendimentos em Tupanciretã, após catástrofe climática",
+          "url": "https://www.defensoria.rs.def.br/dpe-rs-realizou-mais-de-300-atendimentos-em-tupancireta",
+          "fecha": "2026-12-19T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Projeto “Tatame Azul” encerra atividades de 2026 celebrando a inclusão por meio do esporte",
           "url": "https://www.defensoria.rs.def.br/projeto-tatame-azul-encerra-atividades-de-2026-celebrando-a-inclusao-por-meio-do-esporte",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública do Estado prestigia cerimônia de diplomação dos eleitos em 2026",
-          "url": "https://www.defensoria.rs.def.br/defensoria-publica-do-estado-prestigia-cerimonia-de-diplomacao-dos-eleitos-em-2026",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Acordo entre DPE/RS e Corsan garante obras e fiscalização contínua do saneamento em Torres",
-          "url": "https://www.defensoria.rs.def.br/acordo-entre-dpe-rs-e-corsan-garante-obras-e-fiscalizacao-continua-do-saneamento-em-torres",
           "fecha": "2026-12-18T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -1466,22 +1466,22 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "Moradores da Vila Formosa, em Alvorada, que tiveram casas levadas a leilão estão mais perto de regularizar os imóveis",
+          "url": "https://www.defensoria.rs.def.br/moradores-da-vila-formosa-em-alvorada-que-tiveram-casas-levadas-a-leilao-estao-mais-perto-da-escritura",
+          "fecha": "2026-12-19T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria Itinerante realizou mais de 300 atendimentos em Tupanciretã, após catástrofe climática",
+          "url": "https://www.defensoria.rs.def.br/dpe-rs-realizou-mais-de-300-atendimentos-em-tupancireta",
+          "fecha": "2026-12-19T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Projeto “Tatame Azul” encerra atividades de 2026 celebrando a inclusão por meio do esporte",
           "url": "https://www.defensoria.rs.def.br/projeto-tatame-azul-encerra-atividades-de-2026-celebrando-a-inclusao-por-meio-do-esporte",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Pública do Estado prestigia cerimônia de diplomação dos eleitos em 2026",
-          "url": "https://www.defensoria.rs.def.br/defensoria-publica-do-estado-prestigia-cerimonia-de-diplomacao-dos-eleitos-em-2026",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Acordo entre DPE/RS e Corsan garante obras e fiscalização contínua do saneamento em Torres",
-          "url": "https://www.defensoria.rs.def.br/acordo-entre-dpe-rs-e-corsan-garante-obras-e-fiscalizacao-continua-do-saneamento-em-torres",
           "fecha": "2026-12-18T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -1489,7 +1489,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233134"
+      "timestamp": "2026-12-20T13:04:15.539671"
     },
     {
       "pais": "Chile",
@@ -1516,7 +1516,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233148"
+      "timestamp": "2026-12-20T13:04:15.539677"
     },
     {
       "pais": "Chile",
@@ -1833,7 +1833,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233159"
+      "timestamp": "2026-12-20T13:04:15.539683"
     },
     {
       "pais": "Chile",
@@ -2051,7 +2051,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233171"
+      "timestamp": "2026-12-20T13:04:15.539689"
     },
     {
       "pais": "Colombia",
@@ -2085,7 +2085,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233183"
+      "timestamp": "2026-12-20T13:04:15.539694"
     },
     {
       "pais": "Colombia",
@@ -2112,7 +2112,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233196"
+      "timestamp": "2026-12-20T13:04:15.539698"
     },
     {
       "pais": "Ecuador",
@@ -2140,7 +2140,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233209"
+      "timestamp": "2026-12-20T13:04:15.539703"
     },
     {
       "pais": "Paraguay",
@@ -2155,149 +2155,14 @@
           "url": "https://www.defensoriadelpueblo.gov.py/noticias",
           "tipo": "noticias",
           "ok": true,
-          "items": 12
+          "items": 0
         }
       ],
-      "todos_items": [
-        {
-          "titulo": "Noticias 18 de diciembre de 2026 Walter Olmedo asumió oficialmente como Defensor del Pueblo de la República del Paraguay El Abg. Mag. Walter Agustín O",
-          "url": "",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 18 de diciembre de 2026 Walter Olmedo y Olga Paredes asumen la conducción de la Defensoría del Pueblo El Abg. Walter Agustín Olmedo y la Abg.",
-          "url": "",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 17 de diciembre de 2026 Defensoría del Pueblo verifica situación de familias damnificadas en el Refugio 2 Chacarita Funcionarias de la Direcc",
-          "url": "",
-          "fecha": "2026-12-17T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 27 de noviembre de 2026 Charla informativa sobre las funciones de la Defensoría del Pueblo en materia de violencia contra la mujer En el marc",
-          "url": "",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 26 de noviembre de 2026 Canalizamos la donación para familias afectadas por las lluvias en Benjamín Aceval La Delegación de Villa Hayes de la",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 24 de noviembre de 2026 En la Defensoría del Pueblo nadie se va sin ser escuchado La atención a la ciudadanía comienza con una escucha respet",
-          "url": "",
-          "fecha": "2026-11-24T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 23 de noviembre de 2026 Comunicado Institucional dirigido a los funcionarios de la Defensoría del Pueblo La Defensoría del Pueblo, en el marc",
-          "url": "",
-          "fecha": "2026-11-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 17 de noviembre de 2026 Entregamos 11 colchones hospitalarios a un hogar de adultos mayores en Caacupé Tras la difusión en redes sociales del",
-          "url": "",
-          "fecha": "2026-11-17T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 17 de noviembre de 2026 Gestionamos trabajos de fumigación en cuatro comunidades de Presidente Hayes La Defensoría del Pueblo, a través de su",
-          "url": "",
-          "fecha": "2026-11-17T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 13 de noviembre de 2026 Entrega de colchón hospitalario en la ciudad de Limpio Funcionarias de la Dirección Gral. de Asistencia Social de la",
-          "url": "",
-          "fecha": "2026-11-13T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 12 de noviembre de 2026 Colegios privados no pueden impedir exámenes ni retener calificaciones por deudas, advierte la Defensoría del Pueblo",
-          "url": "",
-          "fecha": "2026-11-12T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 11 de noviembre de 2026 Caso ueno bank: Ponemos a disposición los formularios para afectados La Defensoría del Pueblo informa a la ciudadanía",
-          "url": "",
-          "fecha": "2026-11-11T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        }
-      ],
-      "items_en_periodo": [
-        {
-          "titulo": "Noticias 18 de diciembre de 2026 Walter Olmedo asumió oficialmente como Defensor del Pueblo de la República del Paraguay El Abg. Mag. Walter Agustín O",
-          "url": "",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 18 de diciembre de 2026 Walter Olmedo y Olga Paredes asumen la conducción de la Defensoría del Pueblo El Abg. Walter Agustín Olmedo y la Abg.",
-          "url": "",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 17 de diciembre de 2026 Defensoría del Pueblo verifica situación de familias damnificadas en el Refugio 2 Chacarita Funcionarias de la Direcc",
-          "url": "",
-          "fecha": "2026-12-17T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 27 de noviembre de 2026 Charla informativa sobre las funciones de la Defensoría del Pueblo en materia de violencia contra la mujer En el marc",
-          "url": "",
-          "fecha": "2026-11-27T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 26 de noviembre de 2026 Canalizamos la donación para familias afectadas por las lluvias en Benjamín Aceval La Delegación de Villa Hayes de la",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 24 de noviembre de 2026 En la Defensoría del Pueblo nadie se va sin ser escuchado La atención a la ciudadanía comienza con una escucha respet",
-          "url": "",
-          "fecha": "2026-11-24T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 23 de noviembre de 2026 Comunicado Institucional dirigido a los funcionarios de la Defensoría del Pueblo La Defensoría del Pueblo, en el marc",
-          "url": "",
-          "fecha": "2026-11-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        }
-      ],
+      "todos_items": [],
+      "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233219"
+      "timestamp": "2026-12-20T13:04:15.539707"
     },
     {
       "pais": "Paraguay",
@@ -2432,7 +2297,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233236"
+      "timestamp": "2026-12-20T13:04:15.539712"
     },
     {
       "pais": "Perú",
@@ -2958,7 +2823,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233248"
+      "timestamp": "2026-12-20T13:04:15.539716"
     },
     {
       "pais": "Uruguay",
@@ -3264,13 +3129,6 @@
           "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "El presente y el futuro: las infancias y adolescencias como protagonistas",
-          "url": "https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/comunicados/presente-futuro-infancias-adolescencias-protagonistas",
-          "fecha": "2026-11-20T00:00:00",
-          "tipo_seccion": "comunicados",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -3304,7 +3162,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233259"
+      "timestamp": "2026-12-20T13:04:15.539722"
     },
     {
       "pais": "Venezuela",
@@ -3404,7 +3262,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233271"
+      "timestamp": "2026-12-20T13:04:15.539728"
     },
     {
       "pais": "Guyana",
@@ -3483,7 +3341,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233285"
+      "timestamp": "2026-12-20T13:04:15.539733"
     },
     {
       "pais": "Costa Rica",
@@ -3517,7 +3375,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233296"
+      "timestamp": "2026-12-20T13:04:15.539739"
     },
     {
       "pais": "El Salvador",
@@ -3551,7 +3409,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233307"
+      "timestamp": "2026-12-20T13:04:15.539748"
     },
     {
       "pais": "Guatemala",
@@ -3585,7 +3443,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233327"
+      "timestamp": "2026-12-20T13:04:15.539755"
     },
     {
       "pais": "Honduras",
@@ -3613,7 +3471,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233339"
+      "timestamp": "2026-12-20T13:04:15.539761"
     },
     {
       "pais": "México",
@@ -3677,7 +3535,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233350"
+      "timestamp": "2026-12-20T13:04:15.539766"
     },
     {
       "pais": "Nicaragua",
@@ -3841,7 +3699,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233361"
+      "timestamp": "2026-12-20T13:04:15.539771"
     },
     {
       "pais": "Panamá",
@@ -3990,7 +3848,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233375"
+      "timestamp": "2026-12-20T13:04:15.539778"
     },
     {
       "pais": "Belice",
@@ -4011,7 +3869,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233385"
+      "timestamp": "2026-12-20T13:04:15.539784"
     },
     {
       "pais": "República Dominicana",
@@ -4168,7 +4026,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233396"
+      "timestamp": "2026-12-20T13:04:15.539806"
     },
     {
       "pais": "República Dominicana",
@@ -4189,7 +4047,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233409"
+      "timestamp": "2026-12-20T13:04:15.539816"
     },
     {
       "pais": "Jamaica",
@@ -4217,7 +4075,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233419"
+      "timestamp": "2026-12-20T13:04:15.539825"
     },
     {
       "pais": "Trinidad y Tobago",
@@ -4245,7 +4103,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233433"
+      "timestamp": "2026-12-20T13:04:15.539831"
     },
     {
       "pais": "Curaçao",
@@ -4345,7 +4203,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233445"
+      "timestamp": "2026-12-20T13:04:15.539838"
     },
     {
       "pais": "Haití",
@@ -4373,7 +4231,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233457"
+      "timestamp": "2026-12-20T13:04:15.539844"
     },
     {
       "pais": "Canadá",
@@ -4526,13 +4384,6 @@
           "fecha": "2026-11-25T00:00:00",
           "tipo_seccion": "newsroom",
           "es_pdf": false
-        },
-        {
-          "titulo": "On the path to a Canada where everyone has a home",
-          "url": "https://www.chrc-ccdp.gc.ca/resources/newsroom/path-canada-where-everyone-has-home",
-          "fecha": "2026-11-20T00:00:00",
-          "tipo_seccion": "newsroom",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -4587,7 +4438,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233468"
+      "timestamp": "2026-12-20T13:04:15.539851"
     },
     {
       "pais": "Canadá",
@@ -4716,7 +4567,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233479"
+      "timestamp": "2026-12-20T13:04:15.539858"
     },
     {
       "pais": "Canadá",
@@ -4737,7 +4588,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233489"
+      "timestamp": "2026-12-20T13:04:15.539867"
     },
     {
       "pais": "Canadá",
@@ -4837,7 +4688,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233500"
+      "timestamp": "2026-12-20T13:04:15.539874"
     },
     {
       "pais": "Canadá",
@@ -4851,155 +4702,14 @@
           "url": "https://www.ombudsman.ab.ca/news/",
           "tipo": "news",
           "ok": true,
-          "items": 20
+          "items": 0
         }
       ],
-      "todos_items": [
-        {
-          "titulo": "Fall Outreach and Engagement",
-          "url": "https://www.ombudsman.ab.ca/recent-events-for-the-alberta-ombudsmans-office/",
-          "fecha": "2026-11-09T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Ombuds Day 2026 – Know Your Options!",
-          "url": "https://www.ombudsman.ab.ca/ombuds-day-2026-know-your-options/",
-          "fecha": "2026-10-08T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alberta Ombudsman Releases the 2025-2026 Annual Report, Detailing Another Record-Breaking Year of Complaints",
-          "url": "https://www.ombudsman.ab.ca/alberta-ombudsman-releases-the-2025-2026-annual-report-detailing-another-record-breaking-year-of-complaints/",
-          "fecha": "2026-09-01T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Community Conversations This Month",
-          "url": "https://www.ombudsman.ab.ca/community-conversations-this-month/",
-          "fecha": "2026-02-23T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Outreach and Engagement with Alberta Municipalities",
-          "url": "https://www.ombudsman.ab.ca/outreach-and-engagements-with-municipalities/",
-          "fecha": "2025-12-02T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Ombuds Day 2025 Empowers Voices",
-          "url": "https://www.ombudsman.ab.ca/ombuds-day-2025-empowers-voices/",
-          "fecha": "2025-10-09T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alberta Ombudsman 2024−2025 Annual Report Reveals Record Number of Complaints",
-          "url": "https://www.ombudsman.ab.ca/2024-2025-report-reveals-record-number-of-complaints/",
-          "fecha": "2025-09-09T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Canadian Council of Parliamentary Ombudsman Endorses Key Principles to Strengthen Oversight and Public Trust",
-          "url": "https://www.ombudsman.ab.ca/ccpo-endorses-key-principles/",
-          "fecha": "2025-06-18T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alberta Ombudsman Meets with Business Ombudsman of Ukraine",
-          "url": "https://www.ombudsman.ab.ca/the-ombudsman-visits-business-ombudsman-of-ukraine/",
-          "fecha": "2025-05-22T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Try Our New Complaint Checker!",
-          "url": "https://www.ombudsman.ab.ca/complaint-checker-launch/",
-          "fecha": "2025-05-08T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "The Ombudsman’s Office Visits Westlock for Community Engagement",
-          "url": "https://www.ombudsman.ab.ca/ombudsmans-office-visits_westlock/",
-          "fecha": "2025-05-07T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Raising Awareness and Engagement in Calgary",
-          "url": "https://www.ombudsman.ab.ca/raising-awareness-and-engagement-in-calgary/",
-          "fecha": "2025-02-24T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Celebrating Ombuds Day: Here to Hear You",
-          "url": "https://www.ombudsman.ab.ca/celebrating-ombuds-day-here-to-hear-you/",
-          "fecha": "2024-10-10T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Forging Connections in Red Deer",
-          "url": "https://www.ombudsman.ab.ca/forging-connections-in-red-deer/",
-          "fecha": "2024-10-04T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Recognizing the Importance of National Day for Truth and Reconciliation",
-          "url": "https://www.ombudsman.ab.ca/recognizing-the-importance-of-national-day-for-truth-and-reconciliation/",
-          "fecha": "2024-09-30T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Ombudsman’s Annual Report Promotes Fair Access for Albertans",
-          "url": "https://www.ombudsman.ab.ca/alberta-ombudsman-reports-promotes-fair-access-for-albertans/",
-          "fecha": "2024-09-12T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Complaints to the Ombudsman Reveal Systemic Issues",
-          "url": "https://www.ombudsman.ab.ca/alberta-ombudsman-releases-an-investigation-report-into-aahb-and-achb-programs/",
-          "fecha": "2024-07-17T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alberta Ombudsman Releases an Investigation Report into PDD Program",
-          "url": "https://www.ombudsman.ab.ca/alberta-ombudsman-investigation-into-pdd/",
-          "fecha": "2024-05-07T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Bridging the Gap and Forging Connections",
-          "url": "https://www.ombudsman.ab.ca/bridging-the-gap-and-forging-connections/",
-          "fecha": "2024-01-30T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alberta Ombudsman Reports on Year’s Top Cases",
-          "url": "https://www.ombudsman.ab.ca/alberta-ombudsman-reports-on-years-top-cases/",
-          "fecha": "2023-10-31T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        }
-      ],
+      "todos_items": [],
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233512"
+      "timestamp": "2026-12-20T13:04:15.539881"
     },
     {
       "pais": "Canadá",
@@ -5020,7 +4730,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233523"
+      "timestamp": "2026-12-20T13:04:15.539890"
     },
     {
       "pais": "Canadá",
@@ -5041,7 +4751,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233534"
+      "timestamp": "2026-12-20T13:04:15.539896"
     },
     {
       "pais": "Canadá",
@@ -5105,7 +4815,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233551"
+      "timestamp": "2026-12-20T13:04:15.539903"
     },
     {
       "pais": "Canadá",
@@ -5155,7 +4865,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233562"
+      "timestamp": "2026-12-20T13:04:15.539909"
     },
     {
       "pais": "Regional",
@@ -5176,7 +4886,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233572"
+      "timestamp": "2026-12-20T13:04:15.539916"
     },
     {
       "pais": "Regional",
@@ -5300,13 +5010,6 @@
           "fecha": "2026-12-02T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "La Secretaría Técnica Permanente de la RINDHCA participó como observadora en el 48° Período de Sesiones del Subcomité de Acreditación de la GANHRI",
-          "url": "https://www.rindhca.org/la-secretaria-tecnica-permanente-de-la-rindhca-participo-como-observadora-en-el-48-periodo-de-sesiones-del-subcomite-de-acreditacion-de-la-ganhri/",
-          "fecha": "2026-11-20T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -5340,7 +5043,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233585"
+      "timestamp": "2026-12-20T13:04:15.539923"
     },
     {
       "pais": "Regional",
@@ -5410,7 +5113,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233595"
+      "timestamp": "2026-12-20T13:04:15.539931"
     },
     {
       "pais": "Regional",
@@ -5431,7 +5134,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233605"
+      "timestamp": "2026-12-20T13:04:15.539939"
     },
     {
       "pais": "Regional",
@@ -5458,7 +5161,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-19T12:58:08.233621"
+      "timestamp": "2026-12-20T13:04:15.539946"
     }
   ]
 }
