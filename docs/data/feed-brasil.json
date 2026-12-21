@@ -4,6 +4,42 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-brasil.json",
   "items": [
     {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/com-mais-de-900-indicadores-publicados-mdhc-amplia-acesso-a-dados-e-fortalece-politicas-publicas-de-direitos-humanos",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/com-mais-de-900-indicadores-publicados-mdhc-amplia-acesso-a-dados-e-fortalece-politicas-publicas-de-direitos-humanos",
+      "title": "Com mais de 900 indicadores publicados, MDHC amplia acesso a dados e fortalece políticas públicas de direitos humanos",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/12/21/defensoria-garante-autorizacao-judicial-para-viagem-de-mae-e-dois-filhos-migrantes-no-brasil/",
+      "url": "https://defensoria.am.def.br/2026/12/21/defensoria-garante-autorizacao-judicial-para-viagem-de-mae-e-dois-filhos-migrantes-no-brasil/",
+      "title": "Defensoria garante autorização judicial para viagem de mãe e dois filhos migrantes no Brasil",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/12/21/mutirao-previdenciario-da-defensoria-do-amazonas-supera-16-mil-atendimentos-no-interior/",
+      "url": "https://defensoria.am.def.br/2026/12/21/mutirao-previdenciario-da-defensoria-do-amazonas-supera-16-mil-atendimentos-no-interior/",
+      "title": "Mutirão Previdenciário da Defensoria do Amazonas supera 1,6 mil atendimentos no interior",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://defensoria.al.def.br/index.php/noticias/recesso-forense-natalino-defensoria-publica-atendera-em-regime-de-plantao-a-partir-da-proxima-segunda-feira-21",
       "url": "https://defensoria.al.def.br/index.php/noticias/recesso-forense-natalino-defensoria-publica-atendera-em-regime-de-plantao-a-partir-da-proxima-segunda-feira-21",
       "title": "Recesso Forense Natalino: Defensoria Pública atenderá em regime de plantão a partir da próxima segunda-feira (21)",
@@ -52,7 +88,55 @@
       ]
     },
     {
-      "id": "urn:defensorias:431558743250623154",
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-apresenta-balanco-da-gestao-202320132026-e-destaca-avancos-nas-politicas-de-promocao-e-defesa-dos-direitos-humanos",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-apresenta-balanco-da-gestao-202320132026-e-destaca-avancos-nas-politicas-de-promocao-e-defesa-dos-direitos-humanos",
+      "title": "MDHC apresenta balanço da gestão 2023–2026 e destaca avanços nas políticas de promoção e defesa dos direitos humanos",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-18T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/aqui-e-brasil-115-brasileiros-repatriados-foram-recepcionados-em-confins-mg",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/aqui-e-brasil-115-brasileiros-repatriados-foram-recepcionados-em-confins-mg",
+      "title": "Aqui é Brasil: 115 brasileiros repatriados foram recepcionados em Confins (MG)",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-18T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-lanca-guia-para-fortalecer-atendimento-e-protecao-as-vitimas-de-trabalho-escravo",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-lanca-guia-para-fortalecer-atendimento-e-protecao-as-vitimas-de-trabalho-escravo",
+      "title": "MDHC lança guia para fortalecer atendimento e proteção às vítimas de trabalho escravo",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-18T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-reforca-compromisso-com-os-direitos-dos-povos-indigenas-em-celebracao-dos-59-anos-da-funai",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-reforca-compromisso-com-os-direitos-dos-povos-indigenas-em-celebracao-dos-59-anos-da-funai",
+      "title": "MDHC reforça compromisso com os direitos dos povos indígenas em celebração dos 59 anos da Funai",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-18T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:7811487607381856100",
       "url": "",
       "title": "Após atuação da Defensoria de SP, STF suspende reintegração de posse que poderia atingir 800 famílias na capital",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -64,7 +148,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:9130794380354798606",
+      "id": "urn:defensorias:3587405831356525925",
       "url": "",
       "title": "Defensoria de SP atuará em regime de plantão de 19 de dezembro a 6 de janeiro durante o recesso forense",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -220,6 +304,42 @@
       ]
     },
     {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/ministra-janine-mello-defende-politicas-para-as-mulheres-como-responsabilidade-de-todo-o-governo-no-lancamento-do-4o-pnpm",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/ministra-janine-mello-defende-politicas-para-as-mulheres-como-responsabilidade-de-todo-o-governo-no-lancamento-do-4o-pnpm",
+      "title": "Ministra Janine Mello defende políticas para as mulheres como responsabilidade de todo o governo no lançamento do 4º PNPM",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-17T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-sao-luis-ma-lugares-de-memoria-relacionados-ao-trafico-transatlantico-de-pessoas-escravizadas-recebem-placas-de-sinalizacao",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-sao-luis-ma-lugares-de-memoria-relacionados-ao-trafico-transatlantico-de-pessoas-escravizadas-recebem-placas-de-sinalizacao",
+      "title": "Em São Luís (MA), lugares de memória relacionados ao tráfico transatlântico de pessoas escravizadas recebem placas de sinalização",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-17T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-direitos-que-transformam-o-cotidiano",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-direitos-que-transformam-o-cotidiano",
+      "title": "Brasil com +Direitos: Direitos que transformam o cotidiano",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-17T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://defensoria.rj.def.br/noticia/detalhes/33244-Defensoria-Publica-recebe-visita-de-Relatora-Especial-da-ONU",
       "url": "https://defensoria.rj.def.br/noticia/detalhes/33244-Defensoria-Publica-recebe-visita-de-Relatora-Especial-da-ONU",
       "title": "Defensoria Pública recebe visita de Relatora Especial da ONU",
@@ -261,6 +381,42 @@
       "title": "Defensoria do Amazonas participa do lançamento do Plano Nacional de Políticas para as Mulheres",
       "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
       "date_published": "2026-12-17T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-abre-edital-para-contratar-pessoa-juridica-responsavel-por-acervo-historico-visual-de-antigas-colonias-de-hanseniase",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-abre-edital-para-contratar-pessoa-juridica-responsavel-por-acervo-historico-visual-de-antigas-colonias-de-hanseniase",
+      "title": "MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-16T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-sergipe-mdhc-participa-do-lancamento-de-programa-de-acompanhamento-de-adolescentes-apos-o-cumprimento-de-medidas-socioeducativas",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-sergipe-mdhc-participa-do-lancamento-de-programa-de-acompanhamento-de-adolescentes-apos-o-cumprimento-de-medidas-socioeducativas",
+      "title": "Em Sergipe, MDHC participa do lançamento de programa de acompanhamento de adolescentes após o cumprimento de medidas socioeducativas",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-16T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-pede-desculpas-a-familiares-de-vitimas-da-chacina-do-tapana-e-reconhece-responsabilidade-internacional",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-pede-desculpas-a-familiares-de-vitimas-da-chacina-do-tapana-e-reconhece-responsabilidade-internacional",
+      "title": "Estado brasileiro pede desculpas a familiares de vítimas da Chacina do Tapanã e reconhece responsabilidade internacional",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-16T00:00:00",
       "tags": [
         "Brasil",
         "Sudamérica",
@@ -388,6 +544,54 @@
       ]
     },
     {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-seminario-promovido-pelo-stm-ministra-janine-mello-defende-tipificacao-do-desaparecimento-forcado-como-crime",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-seminario-promovido-pelo-stm-ministra-janine-mello-defende-tipificacao-do-desaparecimento-forcado-como-crime",
+      "title": "Em seminário promovido pelo STM, ministra Janine Mello defende tipificação do desaparecimento forçado como crime",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-15T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/ministerio-dos-direitos-humanos-e-da-cidadania-divulga-guia-para-criacao-e-fortalecimento-das-comissoes-estaduais-de-erradicacao-do-trabalho-escravo",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/ministerio-dos-direitos-humanos-e-da-cidadania-divulga-guia-para-criacao-e-fortalecimento-das-comissoes-estaduais-de-erradicacao-do-trabalho-escravo",
+      "title": "Ministério dos Direitos Humanos e da Cidadania divulga guia para criação e fortalecimento das Comissões Estaduais de Erradicação do Trabalho Escravo",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-15T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/candelaria-nunca-mais-mdhc-realiza-ato-em-memoria-das-vitimas-e-sobreviventes-da-chacina",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/candelaria-nunca-mais-mdhc-realiza-ato-em-memoria-das-vitimas-e-sobreviventes-da-chacina",
+      "title": "Candelária Nunca Mais: MDHC realiza ato em memória das vítimas e sobreviventes da chacina",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-15T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-reconhece-responsabilidade-internacional-no-caso-da-chacina-do-tapana-nesta-terca-feira-15",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-reconhece-responsabilidade-internacional-no-caso-da-chacina-do-tapana-nesta-terca-feira-15",
+      "title": "Estado brasileiro reconhece responsabilidade internacional no caso da Chacina do Tapanã nesta terça-feira (15)",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-15T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://defensoria.rj.def.br/noticia/detalhes/33231-Estado-brasileiro-pede-desculpas-pela-Chacina-da-Candelaria-apos-33-anos",
       "url": "https://defensoria.rj.def.br/noticia/detalhes/33231-Estado-brasileiro-pede-desculpas-pela-Chacina-da-Candelaria-apos-33-anos",
       "title": "Estado brasileiro pede desculpas pela Chacina da Candelária após 33 anos",
@@ -472,6 +676,66 @@
       ]
     },
     {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-curitiba-antigo-presidio-do-ahu-recebe-placa-do-projeto-lugares-pela-memoria",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-curitiba-antigo-presidio-do-ahu-recebe-placa-do-projeto-lugares-pela-memoria",
+      "title": "Em Curitiba, antigo Presídio do Ahú recebe placa do projeto Lugares pela Memória",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-14T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/nota-de-pesar-2013-cacique-raoni-metuktire",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/nota-de-pesar-2013-cacique-raoni-metuktire",
+      "title": "Nota de Pesar – Cacique Raoni Metuktire",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-14T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-reconhece-responsabilidade-pela-chacina-da-candelaria-pede-desculpas-e-firma-acordo-de-reparacao-as-vitimas",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-reconhece-responsabilidade-pela-chacina-da-candelaria-pede-desculpas-e-firma-acordo-de-reparacao-as-vitimas",
+      "title": "Estado brasileiro reconhece responsabilidade pela Chacina da Candelária, pede desculpas e firma acordo de reparação às vítimas",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-14T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/oficina-debate-caminhos-para-tornar-cidades-e-comunidades-brasileiras-mais-inclusivas-para-as-pessoas-idosas",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/oficina-debate-caminhos-para-tornar-cidades-e-comunidades-brasileiras-mais-inclusivas-para-as-pessoas-idosas",
+      "title": "Oficina debate caminhos para tornar cidades e comunidades brasileiras mais inclusivas para as pessoas idosas",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-14T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/caderno-inedito-orienta-escolas-sobre-o-direito-a-educacao-de-criancas-e-adolescentes-em-situacao-de-rua",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/caderno-inedito-orienta-escolas-sobre-o-direito-a-educacao-de-criancas-e-adolescentes-em-situacao-de-rua",
+      "title": "Caderno inédito orienta escolas sobre o direito à educação de crianças e adolescentes em situação de rua",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-14T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://defensoria.rj.def.br/noticia/detalhes/33230-DPRJ-recomenda-que-Estado-permita-prova-de-vida-presencial-para-aposentados-e-pensionistas-idosos",
       "url": "https://defensoria.rj.def.br/noticia/detalhes/33230-DPRJ-recomenda-que-Estado-permita-prova-de-vida-presencial-para-aposentados-e-pensionistas-idosos",
       "title": "DPRJ recomenda que Estado permita prova de vida presencial para aposentados e pensionistas idosos",
@@ -496,7 +760,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:5683679960127758569",
+      "id": "urn:defensorias:5439077379380617613",
       "url": "",
       "title": "Defensoria de SP produz guia e realiza mutirão para famílias atingidas pelas enchentes em Piracicaba",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -568,7 +832,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-8154324526789727868",
+      "id": "urn:defensorias:4529471322323130827",
       "url": "",
       "title": "Defensoria Pública de SP encerra circuito #DáPraResolver de 2026 com mais de mil atendimentos",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -580,7 +844,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-2804685372181385007",
+      "id": "urn:defensorias:-6549437309452735817",
       "url": "",
       "title": "Após atuação da Defensoria Pública de SP, mãe solo acusada de maus-tratos é absolvida em Itanhaém",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -604,31 +868,7 @@
       ]
     },
     {
-      "id": "https://defensoria.am.def.br/2026/12/10/em-manaus-defensoria-publica-consolida-excelencia-em-transparencia-publica/",
-      "url": "https://defensoria.am.def.br/2026/12/10/em-manaus-defensoria-publica-consolida-excelencia-em-transparencia-publica/",
-      "title": "Em Manaus, Defensoria do Amazonas consolida excelência em transparência pública",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-12-10T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.am.def.br/2026/12/10/defensoria-itinerante-reforca-atendimentos-em-humaita-a-partir-de-segunda-feira/",
-      "url": "https://defensoria.am.def.br/2026/12/10/defensoria-itinerante-reforca-atendimentos-em-humaita-a-partir-de-segunda-feira/",
-      "title": "Defensoria Itinerante reforça atendimentos em Humaitá a partir desta segunda-feira",
-      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
-      "date_published": "2026-12-10T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "urn:defensorias:3098608353373364232",
+      "id": "urn:defensorias:-3795167579295548963",
       "url": "",
       "title": "Defensoria de SP obtém decisão que afasta uso de R$ 600 como barreira para renegociação de dívidas de aposentada",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -640,7 +880,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:468433682679730379",
+      "id": "urn:defensorias:3449988075933765840",
       "url": "",
       "title": "Defensoria fará obras na Boa Vista para melhorar o atendimento à população",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -652,7 +892,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-2357262344196785188",
+      "id": "urn:defensorias:1984173139860796912",
       "url": "",
       "title": "Unidade de São Sebastião da Defensoria de SP pede que CDHU entregue moradias sem cobrança a famílias atingidas pelas chuvas de 2023",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
