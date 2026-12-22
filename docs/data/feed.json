@@ -4,10 +4,70 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed.json",
   "items": [
     {
+      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-para-alem-da-indiferenca",
+      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-para-alem-da-indiferenca",
+      "title": "Brasil com +Direitos: Para além da indiferença",
+      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-22T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.am.def.br/2026/12/22/defensoria-propoe-atuacao-conjunta-para-garantir-realocacao-de-policiais-militares-presos-no-amazonas/",
+      "url": "https://defensoria.am.def.br/2026/12/22/defensoria-propoe-atuacao-conjunta-para-garantir-realocacao-de-policiais-militares-presos-no-amazonas/",
+      "title": "Defensoria propõe atuação conjunta para realocação de policiais militares presos no Amazonas",
+      "summary": "Defensoria Pública do Estado do Amazonas (Brasil)",
+      "date_published": "2026-12-22T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-y-onu-mujeres-fortalecen-atencion-a-mujeres-en-movilidad-humana-en-fronteras",
+      "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-y-onu-mujeres-fortalecen-atencion-a-mujeres-en-movilidad-humana-en-fronteras",
+      "title": "Defensoría del Pueblo y ONU Mujeres fortalecen atención a mujeres en movilidad humana en fronteras",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/defensor-del-puebloestado-de-excepcion-no-soluciono-las-causas-estructurales-del-conflicto",
+      "url": "https://www.defensoria.gob.bo/noticias/defensor-del-puebloestado-de-excepcion-no-soluciono-las-causas-estructurales-del-conflicto",
+      "title": "DEFENSOR DEL PUEBLO: ESTADO DE EXCEPCIÓN NO SOLUCIONÓ LAS CAUSAS ESTRUCTURALES DEL CONFLICTO",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/com-mais-de-900-indicadores-publicados-mdhc-amplia-acesso-a-dados-e-fortalece-politicas-publicas-de-direitos-humanos",
       "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/com-mais-de-900-indicadores-publicados-mdhc-amplia-acesso-a-dados-e-fortalece-politicas-publicas-de-direitos-humanos",
       "title": "Com mais de 900 indicadores publicados, MDHC amplia acesso a dados e fortalece políticas públicas de direitos humanos",
       "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://defensoria.rj.def.br/noticia/detalhes/33250-Defensoria-participa-do-lancamento-do-Plano-Municipal-de-Seguranca-Publica-do-Rio",
+      "url": "https://defensoria.rj.def.br/noticia/detalhes/33250-Defensoria-participa-do-lancamento-do-Plano-Municipal-de-Seguranca-Publica-do-Rio",
+      "title": "Defensoria participa do lançamento do Plano Municipal de Segurança Pública do Rio",
+      "summary": "Defensoria Pública do Estado do Rio de Janeiro (Brasil)",
       "date_published": "2026-12-21T00:00:00",
       "tags": [
         "Brasil",
@@ -40,7 +100,31 @@
       ]
     },
     {
-      "id": "urn:defensorias:2489604263785794469",
+      "id": "https://www.defensoria.rs.def.br/defensoria-publica-firma-acordo-para-garantir-seguranca-juridica-as-familias-atingidas-pelas-enchentes-no-vale-do-taquari",
+      "url": "https://www.defensoria.rs.def.br/defensoria-publica-firma-acordo-para-garantir-seguranca-juridica-as-familias-atingidas-pelas-enchentes-no-vale-do-taquari",
+      "title": "Defensoria Pública firma acordo para garantir segurança jurídica às famílias atingidas pelas enchentes no Vale do Taquari",
+      "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.indh.cl/indh-valparaiso-informe-anual-2026/",
+      "url": "https://www.indh.cl/indh-valparaiso-informe-anual-2026/",
+      "title": "INDH de Valparaíso presentó Informe Anual 2026 con énfasis en las barreras que enfrentan las personas con discapacidad",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "urn:defensorias:-839848445832142650",
       "url": "",
       "title": "Noticias 21 de diciembre de 2026 Acompañamiento institucional al proceso de selección de aspirantes a cadetes de la ACEDAMIL En el marco del acompañam",
       "summary": "Defensoría del Pueblo del Paraguay (Paraguay)",
@@ -64,6 +148,30 @@
       ]
     },
     {
+      "id": "https://defensordelpueblo.gob.do/2026/12/21/defensor-del-pueblo-y-anmepro-trabajaran-para-fortalecer-los-derechos-y-empoderamiento-femenino-en-rd/",
+      "url": "https://defensordelpueblo.gob.do/2026/12/21/defensor-del-pueblo-y-anmepro-trabajaran-para-fortalecer-los-derechos-y-empoderamiento-femenino-en-rd/",
+      "title": "Defensor del Pueblo y ANMEPRO trabajarán para fortalecer los derechos y empoderamiento femenino en RD",
+      "summary": "Defensor del Pueblo de la República Dominicana (República Dominicana)",
+      "date_published": "2026-12-21T00:00:00",
+      "tags": [
+        "República Dominicana",
+        "Caribe",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-y-sus-pares-de-la-region-alertan-sobre-ataques-a-la-independencia-de-las-instituciones-de-derechos-humanos",
+      "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-y-sus-pares-de-la-region-alertan-sobre-ataques-a-la-independencia-de-las-instituciones-de-derechos-humanos",
+      "title": "DEFENSOR DEL PUEBLO Y SUS PARES DE LA REGIÓN ALERTAN SOBRE ATAQUES A LA INDEPENDENCIA DE LAS INSTITUCIONES DE DERECHOS HUMANOS",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-20T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://defensoria.al.def.br/index.php/noticias/recesso-forense-natalino-defensoria-publica-atendera-em-regime-de-plantao-a-partir-da-proxima-segunda-feira-21",
       "url": "https://defensoria.al.def.br/index.php/noticias/recesso-forense-natalino-defensoria-publica-atendera-em-regime-de-plantao-a-partir-da-proxima-segunda-feira-21",
       "title": "Recesso Forense Natalino: Defensoria Pública atenderá em regime de plantão a partir da próxima segunda-feira (21)",
@@ -71,6 +179,18 @@
       "date_published": "2026-12-20T00:00:00",
       "tags": [
         "Brasil",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/%E2%80%8Bdefensoria-del-pueblo-pide-gestiones-consulares-en-tarapaca-por-largas-filas-de-pasajeros-en-pisiga",
+      "url": "https://www.defensoria.gob.bo/noticias/%E2%80%8Bdefensoria-del-pueblo-pide-gestiones-consulares-en-tarapaca-por-largas-filas-de-pasajeros-en-pisiga",
+      "title": "​Defensoría del Pueblo pide gestiones consulares en Tarapacá por largas filas de pasajeros en Pisiga",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-19T00:00:00",
+      "tags": [
+        "Bolivia",
         "Sudamérica",
         "noticias"
       ]
@@ -124,6 +244,30 @@
       ]
     },
     {
+      "id": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-viabiliza-la-entrega-de-insulina-al-sedes-la-paz-para-garantizar-el-acceso-al-medicamento",
+      "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-viabiliza-la-entrega-de-insulina-al-sedes-la-paz-para-garantizar-el-acceso-al-medicamento",
+      "title": "DEFENSORÍA DEL PUEBLO VIABILIZA LA ENTREGA DE INSULINA AL SEDES LA PAZ PARA GARANTIZAR EL ACCESO AL MEDICAMENTO",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-18T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/dia-internacional-del-migrantepronunciamiento-",
+      "url": "https://www.defensoria.gob.bo/noticias/dia-internacional-del-migrantepronunciamiento-",
+      "title": "DÍA INTERNACIONAL DEL MIGRANTE (PRONUNCIAMIENTO)",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-18T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-apresenta-balanco-da-gestao-202320132026-e-destaca-avancos-nas-politicas-de-promocao-e-defesa-dos-direitos-humanos",
       "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-apresenta-balanco-da-gestao-202320132026-e-destaca-avancos-nas-politicas-de-promocao-e-defesa-dos-direitos-humanos",
       "title": "MDHC apresenta balanço da gestão 2023–2026 e destaca avanços nas políticas de promoção e defesa dos direitos humanos",
@@ -172,7 +316,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:7811487607381856100",
+      "id": "urn:defensorias:-6802454743649397558",
       "url": "",
       "title": "Após atuação da Defensoria de SP, STF suspende reintegração de posse que poderia atingir 800 famílias na capital",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -184,7 +328,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:3587405831356525925",
+      "id": "urn:defensorias:-4648581545866069988",
       "url": "",
       "title": "Defensoria de SP atuará em regime de plantão de 19 de dezembro a 6 de janeiro durante o recesso forense",
       "summary": "Defensoria Pública do Estado de São Paulo (Brasil)",
@@ -328,18 +472,6 @@
       ]
     },
     {
-      "id": "https://www.defensoria.rs.def.br/projeto-tatame-azul-encerra-atividades-de-2026-celebrando-a-inclusao-por-meio-do-esporte",
-      "url": "https://www.defensoria.rs.def.br/projeto-tatame-azul-encerra-atividades-de-2026-celebrando-a-inclusao-por-meio-do-esporte",
-      "title": "Projeto “Tatame Azul” encerra atividades de 2026 celebrando a inclusão por meio do esporte",
-      "summary": "Defensoria Pública do Estado do Rio Grande do Sul (Brasil)",
-      "date_published": "2026-12-18T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
       "id": "https://www.indh.cl/indh-350-personas-sociedad-civil/",
       "url": "https://www.indh.cl/indh-350-personas-sociedad-civil/",
       "title": "Más de 350 personas de 228 organizaciones de la sociedad civil participaron en encuentros del INDH en todo Chile",
@@ -400,7 +532,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-5259509446160333338",
+      "id": "urn:defensorias:1691289715703685221",
       "url": "",
       "title": "Noticias 18 de diciembre de 2026 Walter Olmedo asumió oficialmente como Defensor del Pueblo de la República del Paraguay El Abg. Mag. Walter Agustín O",
       "summary": "Defensoría del Pueblo del Paraguay (Paraguay)",
@@ -412,7 +544,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:5436434564686485882",
+      "id": "urn:defensorias:5332800525770554451",
       "url": "",
       "title": "Noticias 18 de diciembre de 2026 Walter Olmedo y Olga Paredes asumen la conducción de la Defensoría del Pueblo El Abg. Walter Agustín Olmedo y la Abg.",
       "summary": "Defensoría del Pueblo del Paraguay (Paraguay)",
@@ -475,18 +607,6 @@
       "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-sao-luis-ma-lugares-de-memoria-relacionados-ao-trafico-transatlantico-de-pessoas-escravizadas-recebem-placas-de-sinalizacao",
       "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-sao-luis-ma-lugares-de-memoria-relacionados-ao-trafico-transatlantico-de-pessoas-escravizadas-recebem-placas-de-sinalizacao",
       "title": "Em São Luís (MA), lugares de memória relacionados ao tráfico transatlântico de pessoas escravizadas recebem placas de sinalização",
-      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
-      "date_published": "2026-12-17T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-direitos-que-transformam-o-cotidiano",
-      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-direitos-que-transformam-o-cotidiano",
-      "title": "Brasil com +Direitos: Direitos que transformam o cotidiano",
       "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
       "date_published": "2026-12-17T00:00:00",
       "tags": [
@@ -568,7 +688,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:1141294140334036846",
+      "id": "urn:defensorias:-4915213250160923635",
       "url": "",
       "title": "Noticias 17 de diciembre de 2026 Defensoría del Pueblo verifica situación de familias damnificadas en el Refugio 2 Chacarita Funcionarias de la Direcc",
       "summary": "Defensoría del Pueblo del Paraguay (Paraguay)",
@@ -616,6 +736,18 @@
       ]
     },
     {
+      "id": "https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/inddhh-ucu-realizaron-cierre-practicas-educativas",
+      "url": "https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/inddhh-ucu-realizaron-cierre-practicas-educativas",
+      "title": "La INDDHH y la UCU realizaron el cierre de las prácticas educativas",
+      "summary": "Institución Nacional de Derechos Humanos y Defensoría del Pueblo (Uruguay)",
+      "date_published": "2026-12-17T00:00:00",
+      "tags": [
+        "Uruguay",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://www.rindhca.org/reunion-de-coordinaciones-de-los-grupos-de-trabajo-tematicos-balance-de-2026-y-hoja-de-ruta-hacia-2027/",
       "url": "https://www.rindhca.org/reunion-de-coordinaciones-de-los-grupos-de-trabajo-tematicos-balance-de-2026-y-hoja-de-ruta-hacia-2027/",
       "title": "Reunión de coordinaciones de los Grupos de Trabajo temáticos: balance de 2026 y hoja de ruta hacia 2027",
@@ -624,6 +756,42 @@
       "tags": [
         "Regional",
         "Américas",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-reafirma-su-compromiso-con-la-defensa-de-los-derechos-humanos-y-de-la-madre-tierra-en-el-caso-del-rio-san-lorenzo",
+      "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-reafirma-su-compromiso-con-la-defensa-de-los-derechos-humanos-y-de-la-madre-tierra-en-el-caso-del-rio-san-lorenzo",
+      "title": "DEFENSORÍA DEL PUEBLO REAFIRMA SU COMPROMISO CON LA DEFENSA DE LOS DERECHOS HUMANOS Y DE LA MADRE TIERRA EN EL CASO DEL RÍO SAN LORENZO",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-16T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/pronunciamientodefensoria-del-pueblo-observa-el-tratamiento-acelerado-y-sin-debate-amplio-de-la-ley-de-financiamiento-climatico-y-biodiversidad-en-la-camara-de-senadores",
+      "url": "https://www.defensoria.gob.bo/noticias/pronunciamientodefensoria-del-pueblo-observa-el-tratamiento-acelerado-y-sin-debate-amplio-de-la-ley-de-financiamiento-climatico-y-biodiversidad-en-la-camara-de-senadores",
+      "title": "PRONUNCIAMIENTO: DEFENSORÍA DEL PUEBLO OBSERVA EL TRATAMIENTO ACELERADO Y SIN DEBATE AMPLIO DE LA LEY DE FINANCIAMIENTO CLIMÁTICO Y BIODIVERSIDAD EN LA CÁMARA DE SENADORES",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-16T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-exhorta-a-garantizar-el-derecho-a-la-vida,-al-agua-y-el-acceso-a-la-justicia-de-las-comunidades-de-la-chiquitania",
+      "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-exhorta-a-garantizar-el-derecho-a-la-vida,-al-agua-y-el-acceso-a-la-justicia-de-las-comunidades-de-la-chiquitania",
+      "title": "DEFENSORÍA DEL PUEBLO EXHORTA A GARANTIZAR EL DERECHO A LA VIDA, AL AGUA Y EL ACCESO A LA JUSTICIA DE LAS COMUNIDADES DE LA CHIQUITANIA",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-16T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
         "noticias"
       ]
     },
@@ -784,7 +952,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-7102725402754702365",
+      "id": "urn:defensorias:1006685043968461020",
       "url": "",
       "title": "Declaración pública: Defensoría de la Niñez ante la aprobación del ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -796,7 +964,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-9129249203324216499",
+      "id": "urn:defensorias:-756302876329431488",
       "url": "",
       "title": "Expedientes de expulsión y cancelación de matrícula escolar aumentaron un ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -877,6 +1045,18 @@
         "Canadá",
         "Norteamérica",
         "nouvelles"
+      ]
+    },
+    {
+      "id": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-dialoga-con-periodistas-y-anuncia-acciones-para-fortalecer-la-proteccion-de-sus-derechos",
+      "url": "https://www.defensoria.gob.bo/noticias/defensor-del-pueblo-dialoga-con-periodistas-y-anuncia-acciones-para-fortalecer-la-proteccion-de-sus-derechos",
+      "title": "Defensor del Pueblo dialoga con periodistas y anuncia acciones para fortalecer la protección de sus derechos",
+      "summary": "Defensoría del Pueblo de Bolivia (Bolivia)",
+      "date_published": "2026-12-15T00:00:00",
+      "tags": [
+        "Bolivia",
+        "Sudamérica",
+        "noticias"
       ]
     },
     {
@@ -1012,18 +1192,6 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-oficio-superintendencia-derrames-los-bronces/",
-      "url": "https://www.indh.cl/indh-oficio-superintendencia-derrames-los-bronces/",
-      "title": "INDH ofició a la Superintendencia del Medio Ambiente por derrames de la mina Los Bronces, en 2023 realizó un informe sobre posibles afectaciones a derechos humanos por la presencia de sus relaves",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-15T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
       "id": "https://www.indh.cl/indh-lagos-liceo-puaucho/",
       "url": "https://www.indh.cl/indh-lagos-liceo-puaucho/",
       "title": "INDH de Los Lagos conmemoró Día de los Derechos Humanos con jornada en liceo de Puaucho, procurando apoyar a las comunidades educativas de zonas apartadas",
@@ -1033,174 +1201,6 @@
         "Chile",
         "Sudamérica",
         "noticias_regionales"
-      ]
-    },
-    {
-      "id": "https://www.indh.cl/indh-tarapaca-encuentro-convivencia-escolar/",
-      "url": "https://www.indh.cl/indh-tarapaca-encuentro-convivencia-escolar/",
-      "title": "En el Día Internacional de los Derechos Humanos, INDH Tarapacá realizó encuentro sobre convivencia escolar en una de sus calles principales",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-15T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "https://mnp.gov.py/el-mnp-promueve-la-proteccion-de-la-ninez-y-la-adolescencia-en-residencias-educativas-del-chaco/",
-      "url": "https://mnp.gov.py/el-mnp-promueve-la-proteccion-de-la-ninez-y-la-adolescencia-en-residencias-educativas-del-chaco/",
-      "title": "El MNP promueve la protección de la niñez y la adolescencia en residencias educativas del Chaco",
-      "summary": "Mecanismo Nacional de Prevención de la Tortura (MNP) (Paraguay)",
-      "date_published": "2026-12-15T00:00:00",
-      "tags": [
-        "Paraguay",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensordelpueblo.gob.do/2026/12/15/defensor-del-pueblo-lanza-iniciativa-en-beneficio-de-colaboradores-con-hijos-dentro-del-espectro-autista/",
-      "url": "https://defensordelpueblo.gob.do/2026/12/15/defensor-del-pueblo-lanza-iniciativa-en-beneficio-de-colaboradores-con-hijos-dentro-del-espectro-autista/",
-      "title": "Defensor del Pueblo lanza iniciativa en beneficio de colaboradores con hijos dentro del espectro autista",
-      "summary": "Defensor del Pueblo de la República Dominicana (República Dominicana)",
-      "date_published": "2026-12-15T00:00:00",
-      "tags": [
-        "República Dominicana",
-        "Caribe",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://bcombudsperson.ca/news_release/bc-ombudspersons-annual-report-shows-how-complaints-can-improve-public-services/",
-      "url": "https://bcombudsperson.ca/news_release/bc-ombudspersons-annual-report-shows-how-complaints-can-improve-public-services/",
-      "title": "BC Ombudsperson’s annual report shows how complaints can improve public services",
-      "summary": "BC Ombudsperson (British Columbia) (Canadá)",
-      "date_published": "2026-12-15T00:00:00",
-      "tags": [
-        "Canadá",
-        "Norteamérica",
-        "press_release"
-      ]
-    },
-    {
-      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-curitiba-antigo-presidio-do-ahu-recebe-placa-do-projeto-lugares-pela-memoria",
-      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-curitiba-antigo-presidio-do-ahu-recebe-placa-do-projeto-lugares-pela-memoria",
-      "title": "Em Curitiba, antigo Presídio do Ahú recebe placa do projeto Lugares pela Memória",
-      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/nota-de-pesar-2013-cacique-raoni-metuktire",
-      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/nota-de-pesar-2013-cacique-raoni-metuktire",
-      "title": "Nota de Pesar – Cacique Raoni Metuktire",
-      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-reconhece-responsabilidade-pela-chacina-da-candelaria-pede-desculpas-e-firma-acordo-de-reparacao-as-vitimas",
-      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-reconhece-responsabilidade-pela-chacina-da-candelaria-pede-desculpas-e-firma-acordo-de-reparacao-as-vitimas",
-      "title": "Estado brasileiro reconhece responsabilidade pela Chacina da Candelária, pede desculpas e firma acordo de reparação às vítimas",
-      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/oficina-debate-caminhos-para-tornar-cidades-e-comunidades-brasileiras-mais-inclusivas-para-as-pessoas-idosas",
-      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/oficina-debate-caminhos-para-tornar-cidades-e-comunidades-brasileiras-mais-inclusivas-para-as-pessoas-idosas",
-      "title": "Oficina debate caminhos para tornar cidades e comunidades brasileiras mais inclusivas para as pessoas idosas",
-      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/caderno-inedito-orienta-escolas-sobre-o-direito-a-educacao-de-criancas-e-adolescentes-em-situacao-de-rua",
-      "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/caderno-inedito-orienta-escolas-sobre-o-direito-a-educacao-de-criancas-e-adolescentes-em-situacao-de-rua",
-      "title": "Caderno inédito orienta escolas sobre o direito à educação de crianças e adolescentes em situação de rua",
-      "summary": "Ministério dos Direitos Humanos e da Cidadania (Brasil)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://defensoria.rj.def.br/noticia/detalhes/33230-DPRJ-recomenda-que-Estado-permita-prova-de-vida-presencial-para-aposentados-e-pensionistas-idosos",
-      "url": "https://defensoria.rj.def.br/noticia/detalhes/33230-DPRJ-recomenda-que-Estado-permita-prova-de-vida-presencial-para-aposentados-e-pensionistas-idosos",
-      "title": "DPRJ recomenda que Estado permita prova de vida presencial para aposentados e pensionistas idosos",
-      "summary": "Defensoria Pública do Estado do Rio de Janeiro (Brasil)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Brasil",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.indh.cl/indh-valparaiso-encuentro-derecho-agua/",
-      "url": "https://www.indh.cl/indh-valparaiso-encuentro-derecho-agua/",
-      "title": "INDH de Valparaíso, Gobernación Regional y Municipalidad de Putaendo realizaron encuentro que abordó el derecho humano al agua",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "https://www.indh.cl/indh-magallanes-conmemoradia-derechos-humanos/",
-      "url": "https://www.indh.cl/indh-magallanes-conmemoradia-derechos-humanos/",
-      "title": "INDH de Magallanes conmemorará el Día Internacional de los Derechos Humanos con reconocimiento a defensores y defensoras de la región",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "https://www.defensoria.gob.pe/alerta-por-movimientos-en-masa-en-diversos-departamentos-del-pais-4/",
-      "url": "https://www.defensoria.gob.pe/alerta-por-movimientos-en-masa-en-diversos-departamentos-del-pais-4/",
-      "title": "Alerta por movimientos en masa en diversos departamentos del país",
-      "summary": "Defensoría del Pueblo del Perú (Perú)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Perú",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-a-las-autoridades-adoptar-medidas-urgentes-para-garantizar-la-seguridad-de-las-represas-y-reducir-los-riesgos-ante-el-fenomeno-el-nino-2026-2027/",
-      "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-a-las-autoridades-adoptar-medidas-urgentes-para-garantizar-la-seguridad-de-las-represas-y-reducir-los-riesgos-ante-el-fenomeno-el-nino-2026-2027/",
-      "title": "Defensoria Del Pueblo solicita a las autoridades adoptar medidas urgentes para garantizar la seguridad de las represas y reducir los riesgos ante el Fenómeno El niño 2026-2027",
-      "summary": "Defensoría del Pueblo del Perú (Perú)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Perú",
-        "Sudamérica",
-        "noticias"
       ]
     }
   ]
