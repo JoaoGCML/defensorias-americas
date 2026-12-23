@@ -4,6 +4,54 @@
   "feed_url": "https://JoaoGCML.github.io/defensorias-americas/data/feed-chile.json",
   "items": [
     {
+      "id": "https://www.indh.cl/indh-reunio-organizaciones-emergencia-los-bronces/",
+      "url": "https://www.indh.cl/indh-reunio-organizaciones-emergencia-los-bronces/",
+      "title": "INDH se reunió con organizaciones medioambientales para abordar la emergencia ambiental por derrames de Los Bronces y fortalecer trabajo colaborativo",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-22T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.indh.cl/indh-rios-informe-anual-2026/",
+      "url": "https://www.indh.cl/indh-rios-informe-anual-2026/",
+      "title": "INDH de Los Ríos presentó Informe Anual 2026 con un conversatorio sobre brechas en el acceso a medicamentos en la región",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-22T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.indh.cl/declaracion-consejo-indh-mapocho/",
+      "url": "https://www.indh.cl/declaracion-consejo-indh-mapocho/",
+      "title": "Declaración del Consejo del INDH ante la contaminación de la cuenca del Río Mapocho",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-22T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
+      "id": "https://www.indh.cl/indh-ohiggins-informe-anual-2026/",
+      "url": "https://www.indh.cl/indh-ohiggins-informe-anual-2026/",
+      "title": "INDH de O’Higgins entregó Informe Anual 2026 a autoridades regionales con énfasis en acceso a medicamentos y violencia digital",
+      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
+      "date_published": "2026-12-22T00:00:00",
+      "tags": [
+        "Chile",
+        "Sudamérica",
+        "noticias"
+      ]
+    },
+    {
       "id": "https://www.indh.cl/indh-valparaiso-informe-anual-2026/",
       "url": "https://www.indh.cl/indh-valparaiso-informe-anual-2026/",
       "title": "INDH de Valparaíso presentó Informe Anual 2026 con énfasis en las barreras que enfrentan las personas con discapacidad",
@@ -52,18 +100,6 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-rm-dia-derechos-humanos/",
-      "url": "https://www.indh.cl/indh-rm-dia-derechos-humanos/",
-      "title": "INDH de la Región Metropolitana conmemoró Día de los Derechos Humanos con obra de teatro sobre exclusión social y dignidad humana",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-18T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
       "id": "https://www.indh.cl/indh-magallanes-dia-derechos-humanos/",
       "url": "https://www.indh.cl/indh-magallanes-dia-derechos-humanos/",
       "title": "INDH de Magallanes realizó ceremonia en conmemoración del Día Internacional de los Derechos Humanos donde reconoció a once defensoras y defensores de la región",
@@ -72,7 +108,7 @@
       "tags": [
         "Chile",
         "Sudamérica",
-        "noticias"
+        "noticias_regionales"
       ]
     },
     {
@@ -84,23 +120,11 @@
       "tags": [
         "Chile",
         "Sudamérica",
-        "noticias"
+        "noticias_regionales"
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-araucania-presentacion-informe-anual/",
-      "url": "https://www.indh.cl/indh-araucania-presentacion-informe-anual/",
-      "title": "INDH de La Araucanía realiza la presentación de su Informe Anual con foco en acceso a medicamentos",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-17T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias"
-      ]
-    },
-    {
-      "id": "urn:defensorias:1006685043968461020",
+      "id": "urn:defensorias:1525333063788891683",
       "url": "",
       "title": "Declaración pública: Defensoría de la Niñez ante la aprobación del ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -112,7 +136,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-756302876329431488",
+      "id": "urn:defensorias:-6486009993086486580",
       "url": "",
       "title": "Expedientes de expulsión y cancelación de matrícula escolar aumentaron un ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -148,31 +172,7 @@
       ]
     },
     {
-      "id": "https://www.indh.cl/indh-valparaiso-encuentro-derecho-agua/",
-      "url": "https://www.indh.cl/indh-valparaiso-encuentro-derecho-agua/",
-      "title": "INDH de Valparaíso, Gobernación Regional y Municipalidad de Putaendo realizaron encuentro que abordó el derecho humano al agua",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "https://www.indh.cl/indh-magallanes-conmemoradia-derechos-humanos/",
-      "url": "https://www.indh.cl/indh-magallanes-conmemoradia-derechos-humanos/",
-      "title": "INDH de Magallanes conmemorará el Día Internacional de los Derechos Humanos con reconocimiento a defensores y defensoras de la región",
-      "summary": "Instituto Nacional de Derechos Humanos (INDH) (Chile)",
-      "date_published": "2026-12-14T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "noticias_regionales"
-      ]
-    },
-    {
-      "id": "urn:defensorias:-883984461410018016",
+      "id": "urn:defensorias:7804314500824379904",
       "url": "",
       "title": "Defensoría de la Niñez estrena «Sacar la voz», un podcast...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -184,7 +184,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-8914852287829561052",
+      "id": "urn:defensorias:-7017205119691561442",
       "url": "",
       "title": "Universidad de Chile y Defensoría de la Niñez suscriben convenio ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -196,7 +196,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:8683361744793979098",
+      "id": "urn:defensorias:3583368131411647828",
       "url": "",
       "title": "Defensoría de la Niñez impulsa el diálogo interinstitucional para el ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -208,7 +208,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-2722837391470809565",
+      "id": "urn:defensorias:-3649085969748123099",
       "url": "",
       "title": "Líderes estudiantiles de O’Higgins transforman preocupaciones de sus comunidades en ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -220,7 +220,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-4490829032944894504",
+      "id": "urn:defensorias:-142396266648691513",
       "url": "",
       "title": "Defensoría de la Niñez firma convenio de colaboración con UNIACC ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -232,7 +232,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:-1678270915947105869",
+      "id": "urn:defensorias:8183312617945341147",
       "url": "",
       "title": "Sede Magallanes: Defensoría de la Niñez, INDH y Servicio de ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -244,7 +244,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:5450189724572909146",
+      "id": "urn:defensorias:8738678880744058349",
       "url": "",
       "title": "Arica y Parinacota: Defensoría de la Niñez promueve el derecho ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -256,7 +256,7 @@
       ]
     },
     {
-      "id": "urn:defensorias:4772423628788293400",
+      "id": "urn:defensorias:-758538023582212392",
       "url": "",
       "title": "Niños y niñas de Choapa eligen el derecho a vivir ...",
       "summary": "Defensoría de la Niñez (Chile)",
@@ -265,18 +265,6 @@
         "Chile",
         "Sudamérica",
         "noticias"
-      ]
-    },
-    {
-      "id": "urn:defensorias:1110281141128168088",
-      "url": "",
-      "title": "ADN | Defensoría de la Niñez alerta en el Congreso...",
-      "summary": "Defensoría de la Niñez (Chile)",
-      "date_published": "2026-11-23T00:00:00",
-      "tags": [
-        "Chile",
-        "Sudamérica",
-        "prensa"
       ]
     }
   ]
