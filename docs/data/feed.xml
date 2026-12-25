@@ -2,9 +2,51 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Notas de Prensa — Defensorías de las Américas</title>
   <id>urn:defensorias-americas:prensa:all</id>
-  <updated>2026-12-24T14:41:54Z</updated>
+  <updated>2026-12-25T14:33:57Z</updated>
   <link rel="self" href="https://JoaoGCML.github.io/defensorias-americas/data/feed.xml" />
   <rights>Contenido de fuentes institucionales públicas</rights>
+  <entry>
+    <title>Comunicado de la INDDHH ante los hechos ocurridos en el Hospital Vilardebó (diciembre 2026) (.pdf 125 KB)</title>
+    <id>https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/sites/institucion-nacional-derechos-humanos-uruguay/files/2026-12/20261222_ComunicadoVilardebo%CC%81.pdf</id>
+    <link href="https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/sites/institucion-nacional-derechos-humanos-uruguay/files/2026-12/20261222_ComunicadoVilardebo%CC%81.pdf" type="application/pdf" />
+    <updated>2026-12-26T00:00:00</updated>
+    <summary>Institución Nacional de Derechos Humanos y Defensoría del Pueblo (Uruguay) — comunicados_pdf</summary>
+  </entry>
+  <entry>
+    <title>PRONUNCIAMIENTO: DEFENSORÍA DEL PUEBLO RECHAZA FALLO JUDICIAL QUE PONE EN RIESGO LA LIBERTAD DE EXPRESIÓN Y DE PRENSA</title>
+    <id>https://www.defensoria.gob.bo/noticias/pronunciamientodefensoria-del-pueblo-rechaza-fallo-judicial-que-pone-en-riesgo-la-libertad-de-expresion-y-de-prensa</id>
+    <link href="https://www.defensoria.gob.bo/noticias/pronunciamientodefensoria-del-pueblo-rechaza-fallo-judicial-que-pone-en-riesgo-la-libertad-de-expresion-y-de-prensa" />
+    <updated>2026-12-24T00:00:00</updated>
+    <summary>Defensoría del Pueblo de Bolivia (Bolivia) — noticias</summary>
+  </entry>
+  <entry>
+    <title>INDH solicita antecedentes sobre riesgos para la salud, abastecimiento de agua potable y seguridad alimentaria tras derrames de Los Bronces</title>
+    <id>https://www.indh.cl/indh-antecedentes-salud-agua-los-bronces/</id>
+    <link href="https://www.indh.cl/indh-antecedentes-salud-agua-los-bronces/" />
+    <updated>2026-12-24T00:00:00</updated>
+    <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Defensoría del Pueblo supervisa actuación de autoridades ante denuncia por presunta violencia sexual en Ayacucho</title>
+    <id>https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-actuacion-de-autoridades-ante-denuncia-por-presunta-violencia-sexual-en-ayacucho/</id>
+    <link href="https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-actuacion-de-autoridades-ante-denuncia-por-presunta-violencia-sexual-en-ayacucho/" />
+    <updated>2026-12-24T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Perú (Perú) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Defensoría del Pueblo insta a la población a intensificar las medidas de prevención y reconocer oportunamente los signos de alarma del dengue</title>
+    <id>https://www.defensoria.gob.pe/defensoria-del-pueblo-insta-a-la-poblacion-a-intensificar-las-medidas-de-prevencion-y-reconocer-oportunamente-los-signos-de-alarma-del-dengue/</id>
+    <link href="https://www.defensoria.gob.pe/defensoria-del-pueblo-insta-a-la-poblacion-a-intensificar-las-medidas-de-prevencion-y-reconocer-oportunamente-los-signos-de-alarma-del-dengue/" />
+    <updated>2026-12-24T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Perú (Perú) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Arequipa: Defensoría del Pueblo exhorta a garantizar la seguridad y restablecer el tránsito de personas varadas por deslizamientos en la Panamericana Sur</title>
+    <id>https://www.defensoria.gob.pe/arequipa-defensoria-del-pueblo-exhorta-a-garantizar-la-seguridad-y-restablecer-el-transito-de-personas-varadas-por-deslizamientos-en-la-panamericana-sur/</id>
+    <link href="https://www.defensoria.gob.pe/arequipa-defensoria-del-pueblo-exhorta-a-garantizar-la-seguridad-y-restablecer-el-transito-de-personas-varadas-por-deslizamientos-en-la-panamericana-sur/" />
+    <updated>2026-12-24T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Perú (Perú) — noticias</summary>
+  </entry>
   <entry>
     <title>DEFENSORÍA DEL PUEBLO IMPULSA CONFORMACIÓN DE MESA TÉCNICA PARA NUEVA LEY CONTRA LA TRATA Y EL TRÁFICO ILÍCITO DE MIGRANTES</title>
     <id>https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-impulsa-conformacion-de-mesa-tecnica-para-nueva-ley-contra-la-trata-y-el-trafico-ilicito-de-migrantes</id>
@@ -76,16 +118,36 @@
     <summary>Defensoria Pública do Estado do Rio Grande do Sul (Brasil) — noticias</summary>
   </entry>
   <entry>
-    <title>Defensoría del Pueblo solicita al Minsa y autoridades sanitarias a nivel nacional a fortalecer la capacidad de respuesta de los servicios de salud ante el riesgo de colapso hospitalario por dengue</title>
-    <id>https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-minsa-y-autoridades-sanitarias-a-nivel-nacional-a-fortalecer-la-capacidad-de-respuesta-de-los-servicios-de-salud-ante-el-riesgo-de-colapso-hospitalario-por-dengue/</id>
-    <link href="https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-minsa-y-autoridades-sanitarias-a-nivel-nacional-a-fortalecer-la-capacidad-de-respuesta-de-los-servicios-de-salud-ante-el-riesgo-de-colapso-hospitalario-por-dengue/" />
+    <title>Noticias 23 de diciembre de 2026 Consejo Nacional de Objeción de Conciencia realizó su última sesión del año bajo la presidencia del nuevo Defensor de</title>
+    <id>urn:defensorias-americas:2100827803070262677</id>
     <updated>2026-12-23T00:00:00</updated>
-    <summary>Defensoría del Pueblo del Perú (Perú) — noticias</summary>
+    <summary>Defensoría del Pueblo del Paraguay (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
+    <title>El MNP valora la receptividad del Sanatorio Psiquiátrico Eirene para avanzar en el cumplimiento de las recomendaciones</title>
+    <id>https://mnp.gov.py/el-mnp-valora-la-receptividad-del-sanatorio-psiquiatrico-eirene-para-avanzar-en-el-cumplimiento-de-las-recomendaciones/</id>
+    <link href="https://mnp.gov.py/el-mnp-valora-la-receptividad-del-sanatorio-psiquiatrico-eirene-para-avanzar-en-el-cumplimiento-de-las-recomendaciones/" />
+    <updated>2026-12-23T00:00:00</updated>
+    <summary>Mecanismo Nacional de Prevención de la Tortura (MNP) (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
+    <title>MNP constata efectos de la emergencia climática y la persistente falta de agua potable en el COMPLE</title>
+    <id>https://mnp.gov.py/mnp-constata-efectos-de-la-emergencia-climatica-y-la-persistente-falta-de-agua-potable-en-el-comple/</id>
+    <link href="https://mnp.gov.py/mnp-constata-efectos-de-la-emergencia-climatica-y-la-persistente-falta-de-agua-potable-en-el-comple/" />
+    <updated>2026-12-23T00:00:00</updated>
+    <summary>Mecanismo Nacional de Prevención de la Tortura (MNP) (Paraguay) — noticias</summary>
   </entry>
   <entry>
     <title>Defensoría del Pueblo solicita al Poder Judicial mediante acción de amparo a favor de los usuarios del metropolitano la reducción del pasaje, renovación inmediata de los buses y la mejora de las estaciones para garantizar el ejercicio pleno de sus derechos constitucionales</title>
     <id>https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-poder-judicial-mediante-accion-de-amparo-a-favor-de-los-usuarios-del-metropolitano-la-reduccion-del-pasaje-renovacion-inmediata-de-los-buses-y-la-mejora-de-las-estac/</id>
     <link href="https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-poder-judicial-mediante-accion-de-amparo-a-favor-de-los-usuarios-del-metropolitano-la-reduccion-del-pasaje-renovacion-inmediata-de-los-buses-y-la-mejora-de-las-estac/" />
+    <updated>2026-12-23T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Perú (Perú) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Defensoría del Pueblo solicita al Minsa y autoridades sanitarias a nivel nacional a fortalecer la capacidad de respuesta de los servicios de salud ante el riesgo de colapso hospitalario por dengue</title>
+    <id>https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-minsa-y-autoridades-sanitarias-a-nivel-nacional-a-fortalecer-la-capacidad-de-respuesta-de-los-servicios-de-salud-ante-el-riesgo-de-colapso-hospitalario-por-dengue/</id>
+    <link href="https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-minsa-y-autoridades-sanitarias-a-nivel-nacional-a-fortalecer-la-capacidad-de-respuesta-de-los-servicios-de-salud-ante-el-riesgo-de-colapso-hospitalario-por-dengue/" />
     <updated>2026-12-23T00:00:00</updated>
     <summary>Defensoría del Pueblo del Perú (Perú) — noticias</summary>
   </entry>
@@ -223,6 +285,25 @@
     <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias</summary>
   </entry>
   <entry>
+    <title>Noticias 22 de diciembre de 2026 Defensoría del Pueblo monitorea la situación de familias damnificadas en refugios de Asunción En el marco de las acci</title>
+    <id>urn:defensorias-americas:-7247137628411877442</id>
+    <updated>2026-12-22T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Paraguay (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Noticias 22 de diciembre de 2026 Sumate a nuestra campaña solidaria, contamos con tu solidaridad. Juntos podemos hacer la diferencia La Defensoría del</title>
+    <id>urn:defensorias-americas:-8799325211770031709</id>
+    <updated>2026-12-22T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Paraguay (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
+    <title>El MNP destaca el compromiso del Servicio de Psiquiatría del Hospital de Clínicas con la mejora de la atención en salud mental</title>
+    <id>https://mnp.gov.py/el-mnp-destaca-el-compromiso-del-servicio-de-psiquiatria-del-hospital-de-clinicas-con-la-mejora-de-la-atencion-en-salud-mental/</id>
+    <link href="https://mnp.gov.py/el-mnp-destaca-el-compromiso-del-servicio-de-psiquiatria-del-hospital-de-clinicas-con-la-mejora-de-la-atencion-en-salud-mental/" />
+    <updated>2026-12-22T00:00:00</updated>
+    <summary>Mecanismo Nacional de Prevención de la Tortura (MNP) (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
     <title>Defensoría del Pueblo logra restituir el derecho a la identidad de cinco niños</title>
     <id>https://www.defensoria.gob.pe/defensoria-del-pueblo-logra-restituir-el-derecho-a-la-identidad-de-cinco-ninos/</id>
     <link href="https://www.defensoria.gob.pe/defensoria-del-pueblo-logra-restituir-el-derecho-a-la-identidad-de-cinco-ninos/" />
@@ -307,6 +388,19 @@
     <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias</summary>
   </entry>
   <entry>
+    <title>Noticias 21 de diciembre de 2026 Acompañamiento institucional al proceso de selección de aspirantes a cadetes de la ACEDAMIL En el marco del acompañam</title>
+    <id>urn:defensorias-americas:-7379791472707386120</id>
+    <updated>2026-12-21T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Paraguay (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
+    <title>MNP destaca el rol de las instituciones públicas en la prevención de la tortura</title>
+    <id>https://mnp.gov.py/mnp-destaca-el-rol-de-las-instituciones-publicas-en-la-prevencion-de-la-tortura/</id>
+    <link href="https://mnp.gov.py/mnp-destaca-el-rol-de-las-instituciones-publicas-en-la-prevencion-de-la-tortura/" />
+    <updated>2026-12-21T00:00:00</updated>
+    <summary>Mecanismo Nacional de Prevención de la Tortura (MNP) (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
     <title>Defensor del Pueblo y ANMEPRO trabajarán para fortalecer los derechos y empoderamiento femenino en RD</title>
     <id>https://defensordelpueblo.gob.do/2026/12/21/defensor-del-pueblo-y-anmepro-trabajaran-para-fortalecer-los-derechos-y-empoderamiento-femenino-en-rd/</id>
     <link href="https://defensordelpueblo.gob.do/2026/12/21/defensor-del-pueblo-y-anmepro-trabajaran-para-fortalecer-los-derechos-y-empoderamiento-femenino-en-rd/" />
@@ -385,13 +479,13 @@
   </entry>
   <entry>
     <title>Após atuação da Defensoria de SP, STF suspende reintegração de posse que poderia atingir 800 famílias na capital</title>
-    <id>urn:defensorias-americas:8165661285171891271</id>
+    <id>urn:defensorias-americas:3476362750608410197</id>
     <updated>2026-12-18T00:00:00</updated>
     <summary>Defensoria Pública do Estado de São Paulo (Brasil) — noticias</summary>
   </entry>
   <entry>
     <title>Defensoria de SP atuará em regime de plantão de 19 de dezembro a 6 de janeiro durante o recesso forense</title>
-    <id>urn:defensorias-americas:5872135427965304750</id>
+    <id>urn:defensorias-americas:-3652640557889251773</id>
     <updated>2026-12-18T00:00:00</updated>
     <summary>Defensoria Pública do Estado de São Paulo (Brasil) — noticias</summary>
   </entry>
@@ -491,7 +585,7 @@
     <id>https://www.indh.cl/indh-coquimbo-oficio-monte-patria/</id>
     <link href="https://www.indh.cl/indh-coquimbo-oficio-monte-patria/" />
     <updated>2026-12-18T00:00:00</updated>
-    <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias</summary>
+    <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias_regionales</summary>
   </entry>
   <entry>
     <title>INDH de Magallanes realizó ceremonia en conmemoración del Día Internacional de los Derechos Humanos donde reconoció a once defensoras y defensores de la región</title>
@@ -499,6 +593,18 @@
     <link href="https://www.indh.cl/indh-magallanes-dia-derechos-humanos/" />
     <updated>2026-12-18T00:00:00</updated>
     <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias_regionales</summary>
+  </entry>
+  <entry>
+    <title>Noticias 18 de diciembre de 2026 Walter Olmedo asumió oficialmente como Defensor del Pueblo de la República del Paraguay El Abg. Mag. Walter Agustín O</title>
+    <id>urn:defensorias-americas:9193148457212974663</id>
+    <updated>2026-12-18T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Paraguay (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
+    <title>Noticias 18 de diciembre de 2026 Walter Olmedo y Olga Paredes asumen la conducción de la Defensoría del Pueblo El Abg. Walter Agustín Olmedo y la Abg.</title>
+    <id>urn:defensorias-americas:-7547680077001664751</id>
+    <updated>2026-12-18T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Paraguay (Paraguay) — noticias</summary>
   </entry>
   <entry>
     <title>Defensoría del Pueblo supervisa atención de paciente procedente de Máncora</title>
@@ -571,135 +677,23 @@
     <summary>Instituto Nacional de Derechos Humanos (INDH) (Chile) — noticias_regionales</summary>
   </entry>
   <entry>
+    <title>Noticias 17 de diciembre de 2026 Defensoría del Pueblo verifica situación de familias damnificadas en el Refugio 2 Chacarita Funcionarias de la Direcc</title>
+    <id>urn:defensorias-americas:-5774209812324331766</id>
+    <updated>2026-12-17T00:00:00</updated>
+    <summary>Defensoría del Pueblo del Paraguay (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
+    <title>MNP observó el desarrollo de la jornada de asistencia integral a personas privadas de libertad en el Centro Nacional de Prevenidos</title>
+    <id>https://mnp.gov.py/mnp-observo-el-desarrollo-de-la-jornada-de-asistencia-integral-a-personas-privadas-de-libertad-en-el-centro-nacional-de-prevenidos/</id>
+    <link href="https://mnp.gov.py/mnp-observo-el-desarrollo-de-la-jornada-de-asistencia-integral-a-personas-privadas-de-libertad-en-el-centro-nacional-de-prevenidos/" />
+    <updated>2026-12-17T00:00:00</updated>
+    <summary>Mecanismo Nacional de Prevención de la Tortura (MNP) (Paraguay) — noticias</summary>
+  </entry>
+  <entry>
     <title>Defensoría del Pueblo expresa sus condolencias a las personas de Huancavelica que han sido víctimas de la tragedia como consecuencia del deslizamiento en el cerro Aparinacu y exige a las autoridades acelerar las labores de búsqueda y rescate de los desaparecidos</title>
     <id>https://www.defensoria.gob.pe/defensoria-del-pueblo-expresa-sus-condolencias-a-las-personas-de-huancavelica-que-han-sido-victimas-de-la-tragedia-como-consecuencia-del-deslizamiento-en-el-cerro-aparinacu-y-exige-a-las-autoridades-a/</id>
     <link href="https://www.defensoria.gob.pe/defensoria-del-pueblo-expresa-sus-condolencias-a-las-personas-de-huancavelica-que-han-sido-victimas-de-la-tragedia-como-consecuencia-del-deslizamiento-en-el-cerro-aparinacu-y-exige-a-las-autoridades-a/" />
     <updated>2026-12-17T00:00:00</updated>
     <summary>Defensoría del Pueblo del Perú (Perú) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Comunicado n.° 073/DP/2026</title>
-    <id>https://www.defensoria.gob.pe/wp-content/uploads/2026/12/Comunicado-n-073-DP.pdf</id>
-    <link href="https://www.defensoria.gob.pe/wp-content/uploads/2026/12/Comunicado-n-073-DP.pdf" type="application/pdf" />
-    <updated>2026-12-17T00:00:00</updated>
-    <summary>Defensoría del Pueblo del Perú (Perú) — pronunciamientos</summary>
-  </entry>
-  <entry>
-    <title>La INDDHH y la UCU realizaron el cierre de las prácticas educativas</title>
-    <id>https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/inddhh-ucu-realizaron-cierre-practicas-educativas</id>
-    <link href="https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/inddhh-ucu-realizaron-cierre-practicas-educativas" />
-    <updated>2026-12-17T00:00:00</updated>
-    <summary>Institución Nacional de Derechos Humanos y Defensoría del Pueblo (Uruguay) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Reunión de coordinaciones de los Grupos de Trabajo temáticos: balance de 2026 y hoja de ruta hacia 2027</title>
-    <id>https://www.rindhca.org/reunion-de-coordinaciones-de-los-grupos-de-trabajo-tematicos-balance-de-2026-y-hoja-de-ruta-hacia-2027/</id>
-    <link href="https://www.rindhca.org/reunion-de-coordinaciones-de-los-grupos-de-trabajo-tematicos-balance-de-2026-y-hoja-de-ruta-hacia-2027/" />
-    <updated>2026-12-17T00:00:00</updated>
-    <summary>RINDHCA — Red de INDH del Continente Americano (Regional) — noticias</summary>
-  </entry>
-  <entry>
-    <title>DEFENSORÍA DEL PUEBLO REAFIRMA SU COMPROMISO CON LA DEFENSA DE LOS DERECHOS HUMANOS Y DE LA MADRE TIERRA EN EL CASO DEL RÍO SAN LORENZO</title>
-    <id>https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-reafirma-su-compromiso-con-la-defensa-de-los-derechos-humanos-y-de-la-madre-tierra-en-el-caso-del-rio-san-lorenzo</id>
-    <link href="https://www.defensoria.gob.bo/noticias/defensoria-del-pueblo-reafirma-su-compromiso-con-la-defensa-de-los-derechos-humanos-y-de-la-madre-tierra-en-el-caso-del-rio-san-lorenzo" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoría del Pueblo de Bolivia (Bolivia) — noticias</summary>
-  </entry>
-  <entry>
-    <title>MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase</title>
-    <id>https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-abre-edital-para-contratar-pessoa-juridica-responsavel-por-acervo-historico-visual-de-antigas-colonias-de-hanseniase</id>
-    <link href="https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-abre-edital-para-contratar-pessoa-juridica-responsavel-por-acervo-historico-visual-de-antigas-colonias-de-hanseniase" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Ministério dos Direitos Humanos e da Cidadania (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Em Sergipe, MDHC participa do lançamento de programa de acompanhamento de adolescentes após o cumprimento de medidas socioeducativas</title>
-    <id>https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-sergipe-mdhc-participa-do-lancamento-de-programa-de-acompanhamento-de-adolescentes-apos-o-cumprimento-de-medidas-socioeducativas</id>
-    <link href="https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/em-sergipe-mdhc-participa-do-lancamento-de-programa-de-acompanhamento-de-adolescentes-apos-o-cumprimento-de-medidas-socioeducativas" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Ministério dos Direitos Humanos e da Cidadania (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Estado brasileiro pede desculpas a familiares de vítimas da Chacina do Tapanã e reconhece responsabilidade internacional</title>
-    <id>https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-pede-desculpas-a-familiares-de-vitimas-da-chacina-do-tapana-e-reconhece-responsabilidade-internacional</id>
-    <link href="https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/estado-brasileiro-pede-desculpas-a-familiares-de-vitimas-da-chacina-do-tapana-e-reconhece-responsabilidade-internacional" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Ministério dos Direitos Humanos e da Cidadania (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Formatura celebra trajetória de 25 estudantes do Projeto Acelerando a Escolaridade da DPRJ</title>
-    <id>https://defensoria.rj.def.br/noticia/detalhes/33240-Formatura-celebra-trajetoria-de-25-estudantes-do-Projeto-Acelerando-a-Escolaridade-da-DPRJ</id>
-    <link href="https://defensoria.rj.def.br/noticia/detalhes/33240-Formatura-celebra-trajetoria-de-25-estudantes-do-Projeto-Acelerando-a-Escolaridade-da-DPRJ" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado do Rio de Janeiro (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Defensoria apresenta ao CONSPERJ o fluxo de requisição de imagens das câmeras corporais</title>
-    <id>https://defensoria.rj.def.br/noticia/detalhes/33238-Defensoria-apresenta-ao-CONSPERJ-o-fluxo-de-requisicao-de-imagens-das-cameras-corporais</id>
-    <link href="https://defensoria.rj.def.br/noticia/detalhes/33238-Defensoria-apresenta-ao-CONSPERJ-o-fluxo-de-requisicao-de-imagens-das-cameras-corporais" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado do Rio de Janeiro (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Nudedh participa de mesa sobre população em situação de rua no seminário “Candelária Nunca Mais”</title>
-    <id>https://defensoria.rj.def.br/noticia/detalhes/33237-Nudedh-participa-de-mesa-sobre-populacao-em-situacao-de-rua-no-seminario-Candelaria-Nunca-Mais-</id>
-    <link href="https://defensoria.rj.def.br/noticia/detalhes/33237-Nudedh-participa-de-mesa-sobre-populacao-em-situacao-de-rua-no-seminario-Candelaria-Nunca-Mais-" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado do Rio de Janeiro (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Ouvidora-Geral da DPPE participa de encontro com Relatora Especial da ONU</title>
-    <id>https://www.defensoria.pe.def.br/noticias/detalhe/4450/</id>
-    <link href="https://www.defensoria.pe.def.br/noticias/detalhe/4450/" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado de Pernambuco (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Defensoria Pública de Pernambuco prestigia Cantata Natalina do TJPE</title>
-    <id>https://www.defensoria.pe.def.br/noticias/detalhe/4447/</id>
-    <link href="https://www.defensoria.pe.def.br/noticias/detalhe/4447/" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado de Pernambuco (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Núcleo de Mediação e Conciliação da DPPE realiza média de 400 acordos por mês</title>
-    <id>https://www.defensoria.pe.def.br/noticias/detalhe/4439/</id>
-    <link href="https://www.defensoria.pe.def.br/noticias/detalhe/4439/" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado de Pernambuco (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Eduardo Ituassú toma posse no Conselho Superior da Defensoria Pública do Amazonas</title>
-    <id>https://defensoria.am.def.br/2026/12/16/eduardo-ituassu-toma-posse-no-conselho-superior-da-defensoria-publica-do-amazonas/</id>
-    <link href="https://defensoria.am.def.br/2026/12/16/eduardo-ituassu-toma-posse-no-conselho-superior-da-defensoria-publica-do-amazonas/" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado do Amazonas (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Ameaça de despejo perto do Natal mobiliza debate na Defensoria do Amazonas</title>
-    <id>https://defensoria.am.def.br/2026/12/16/ameaca-de-despejo-perto-do-natal-mobiliza-debate-na-defensoria-do-amazonas/</id>
-    <link href="https://defensoria.am.def.br/2026/12/16/ameaca-de-despejo-perto-do-natal-mobiliza-debate-na-defensoria-do-amazonas/" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado do Amazonas (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Defensoria reforça debate sobre enfrentamento ao capacitismo no ambiente de trabalho</title>
-    <id>https://defensoria.am.def.br/2026/12/16/defensoria-reforca-debate-sobre-enfrentamento-ao-capacitismo-no-ambiente-de-trabalho/</id>
-    <link href="https://defensoria.am.def.br/2026/12/16/defensoria-reforca-debate-sobre-enfrentamento-ao-capacitismo-no-ambiente-de-trabalho/" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado do Amazonas (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Segunda subdefensora geral do Amazonas é premiada pelo combate à violência doméstica</title>
-    <id>https://defensoria.am.def.br/2026/12/16/segunda-subdefensora-publica-geral-recebe-premio-por-atuacao-no-enfrentamento-a-violencia-domestica/</id>
-    <link href="https://defensoria.am.def.br/2026/12/16/segunda-subdefensora-publica-geral-recebe-premio-por-atuacao-no-enfrentamento-a-violencia-domestica/" />
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoria Pública do Estado do Amazonas (Brasil) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Declaración pública: Defensoría de la Niñez ante la aprobación del ...</title>
-    <id>urn:defensorias-americas:6020121174586490172</id>
-    <updated>2026-12-16T00:00:00</updated>
-    <summary>Defensoría de la Niñez (Chile) — noticias</summary>
   </entry>
 </feed>
