@@ -1,6 +1,6 @@
 {
   "dias": 30,
-  "timestamp": "20261225_1433",
+  "timestamp": "20261226_1359",
   "instituciones": [
     {
       "pais": "Argentina",
@@ -33,7 +33,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.481255"
+      "timestamp": "2026-12-26T13:58:31.128310"
     },
     {
       "pais": "Argentina",
@@ -61,7 +61,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.488975"
+      "timestamp": "2026-12-26T13:58:31.131731"
     },
     {
       "pais": "Argentina",
@@ -82,7 +82,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.489684"
+      "timestamp": "2026-12-26T13:58:31.132130"
     },
     {
       "pais": "Bolivia",
@@ -258,7 +258,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.490308"
+      "timestamp": "2026-12-26T13:58:31.132475"
     },
     {
       "pais": "Brasil",
@@ -483,7 +483,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.490619"
+      "timestamp": "2026-12-26T13:58:31.132631"
     },
     {
       "pais": "Brasil",
@@ -786,7 +786,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.491815"
+      "timestamp": "2026-12-26T13:58:31.133236"
     },
     {
       "pais": "Brasil",
@@ -807,7 +807,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.492608"
+      "timestamp": "2026-12-26T13:58:31.134044"
     },
     {
       "pais": "Brasil",
@@ -948,7 +948,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493153"
+      "timestamp": "2026-12-26T13:58:31.134367"
     },
     {
       "pais": "Brasil",
@@ -967,6 +967,13 @@
       ],
       "todos_items": [
         {
+          "titulo": "Após ação da DPRJ, Justiça determina que Light restabeleça energia em até 24 horas",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33251-Apos-acao-da-DPRJ-Justica-determina-que-Light-restabeleca-energia-em-ate-24-horas",
+          "fecha": "2026-12-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoria participa do lançamento do Plano Municipal de Segurança Pública do Rio",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33250-Defensoria-participa-do-lancamento-do-Plano-Municipal-de-Seguranca-Publica-do-Rio",
           "fecha": "2026-12-21T00:00:00",
@@ -1026,19 +1033,19 @@
           "titulo": "Nudedh participa de mesa sobre população em situação de rua no seminário “Candelária Nunca Mais”",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33237-Nudedh-participa-de-mesa-sobre-populacao-em-situacao-de-rua-no-seminario-Candelaria-Nunca-Mais-",
           "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Estado brasileiro pede desculpas pela Chacina da Candelária após 33 anos",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33231-Estado-brasileiro-pede-desculpas-pela-Chacina-da-Candelaria-apos-33-anos",
-          "fecha": "2026-12-15T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         }
       ],
       "items_en_periodo": [
         {
+          "titulo": "Após ação da DPRJ, Justiça determina que Light restabeleça energia em até 24 horas",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33251-Apos-acao-da-DPRJ-Justica-determina-que-Light-restabeleca-energia-em-ate-24-horas",
+          "fecha": "2026-12-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoria participa do lançamento do Plano Municipal de Segurança Pública do Rio",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33250-Defensoria-participa-do-lancamento-do-Plano-Municipal-de-Seguranca-Publica-do-Rio",
           "fecha": "2026-12-21T00:00:00",
@@ -1100,18 +1107,11 @@
           "fecha": "2026-12-16T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Estado brasileiro pede desculpas pela Chacina da Candelária após 33 anos",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33231-Estado-brasileiro-pede-desculpas-pela-Chacina-da-Candelaria-apos-33-anos",
-          "fecha": "2026-12-15T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493598"
+      "timestamp": "2026-12-26T13:58:31.134612"
     },
     {
       "pais": "Brasil",
@@ -1302,7 +1302,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493620"
+      "timestamp": "2026-12-26T13:58:31.134629"
     },
     {
       "pais": "Brasil",
@@ -1605,7 +1605,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493631"
+      "timestamp": "2026-12-26T13:58:31.134636"
     },
     {
       "pais": "Brasil",
@@ -1699,7 +1699,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493640"
+      "timestamp": "2026-12-26T13:58:31.134642"
     },
     {
       "pais": "Brasil",
@@ -1720,7 +1720,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493653"
+      "timestamp": "2026-12-26T13:58:31.134649"
     },
     {
       "pais": "Brasil",
@@ -1785,7 +1785,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493666"
+      "timestamp": "2026-12-26T13:58:31.134656"
     },
     {
       "pais": "Chile",
@@ -1812,7 +1812,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493681"
+      "timestamp": "2026-12-26T13:58:31.134666"
     },
     {
       "pais": "Chile",
@@ -2122,7 +2122,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493691"
+      "timestamp": "2026-12-26T13:58:31.134673"
     },
     {
       "pais": "Chile",
@@ -2340,7 +2340,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493704"
+      "timestamp": "2026-12-26T13:58:31.134681"
     },
     {
       "pais": "Colombia",
@@ -2374,7 +2374,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493715"
+      "timestamp": "2026-12-26T13:58:31.134689"
     },
     {
       "pais": "Colombia",
@@ -2401,7 +2401,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493725"
+      "timestamp": "2026-12-26T13:58:31.134696"
     },
     {
       "pais": "Ecuador",
@@ -2429,7 +2429,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493736"
+      "timestamp": "2026-12-26T13:58:31.134703"
     },
     {
       "pais": "Paraguay",
@@ -2589,18 +2589,11 @@
           "fecha": "2026-11-27T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 26 de noviembre de 2026 Canalizamos la donación para familias afectadas por las lluvias en Benjamín Aceval La Delegación de Villa Hayes de la",
-          "url": "",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493746"
+      "timestamp": "2026-12-26T13:58:31.134709"
     },
     {
       "pais": "Paraguay",
@@ -2735,7 +2728,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493756"
+      "timestamp": "2026-12-26T13:58:31.134715"
     },
     {
       "pais": "Perú",
@@ -2770,6 +2763,20 @@
           "titulo": "Defensoría del Pueblo solicita al Poder Judicial mediante acción de amparo a favor de los usuarios del metropolitano la reducción del pasaje, renovación inmediata de los buses y la mejora de las estaciones para garantizar el ejercicio pleno de sus derechos constitucionales",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-poder-judicial-mediante-accion-de-amparo-a-favor-de-los-usuarios-del-metropolitano-la-reduccion-del-pasaje-renovacion-inmediata-de-los-buses-y-la-mejora-de-las-estac/",
           "fecha": "2026-12-23T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo exhorta a autoridades a reforzar atención urgente a población afectada por huaicos en Camaná y Caravelí",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-autoridades-a-reforzar-atencion-urgente-a-poblacion-afectada-por-huaicos-en-camana-y-caraveli/",
+          "fecha": "2026-12-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Loreto: Defensoría del Pueblo exige una investigación exhaustiva y célere, así como medidas de protección para niño de 9 años víctima de ataque en San Juan Bautista",
+          "url": "https://www.defensoria.gob.pe/loreto-defensoria-del-pueblo-exige-una-investigacion-exhaustiva-y-celere-asi-como-medidas-de-proteccion-para-nino-de-9-anos-victima-de-ataque-en-san-juan-bautista/",
+          "fecha": "2026-12-25T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -2889,20 +2896,6 @@
           "titulo": "Áncash: Defensoría del Pueblo destaca avances en prevención y alerta temprana frente a posibles aluviones en la Cordillera Blanca",
           "url": "https://www.defensoria.gob.pe/ancash-defensoria-del-pueblo-destaca-avances-en-prevencion-y-alerta-temprana-frente-a-posibles-aluviones-en-la-cordillera-blanca/",
           "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Desaguadero: instituciones peruanas y bolivianas acercaron servicios gratuitos en feria informativa binacional organizada por la Defensoría del Pueblo",
-          "url": "https://www.defensoria.gob.pe/desaguadero-instituciones-peruanas-y-bolivianas-acercaron-servicios-gratuitos-en-feria-informativa-binacional-organizada-por-la-defensoria-del-pueblo/",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alerta por movimientos en masa en diversos departamentos del país",
-          "url": "https://www.defensoria.gob.pe/alerta-por-movimientos-en-masa-en-diversos-departamentos-del-pais-4/",
-          "fecha": "2026-12-14T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         },
@@ -3049,6 +3042,20 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "Defensoría del Pueblo exhorta a autoridades a reforzar atención urgente a población afectada por huaicos en Camaná y Caravelí",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-exhorta-a-autoridades-a-reforzar-atencion-urgente-a-poblacion-afectada-por-huaicos-en-camana-y-caraveli/",
+          "fecha": "2026-12-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Loreto: Defensoría del Pueblo exige una investigación exhaustiva y célere, así como medidas de protección para niño de 9 años víctima de ataque en San Juan Bautista",
+          "url": "https://www.defensoria.gob.pe/loreto-defensoria-del-pueblo-exige-una-investigacion-exhaustiva-y-celere-asi-como-medidas-de-proteccion-para-nino-de-9-anos-victima-de-ataque-en-san-juan-bautista/",
+          "fecha": "2026-12-25T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoría del Pueblo supervisa actuación de autoridades ante denuncia por presunta violencia sexual en Ayacucho",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-actuacion-de-autoridades-ante-denuncia-por-presunta-violencia-sexual-en-ayacucho/",
           "fecha": "2026-12-24T00:00:00",
@@ -3182,20 +3189,6 @@
           "es_pdf": false
         },
         {
-          "titulo": "Desaguadero: instituciones peruanas y bolivianas acercaron servicios gratuitos en feria informativa binacional organizada por la Defensoría del Pueblo",
-          "url": "https://www.defensoria.gob.pe/desaguadero-instituciones-peruanas-y-bolivianas-acercaron-servicios-gratuitos-en-feria-informativa-binacional-organizada-por-la-defensoria-del-pueblo/",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Alerta por movimientos en masa en diversos departamentos del país",
-          "url": "https://www.defensoria.gob.pe/alerta-por-movimientos-en-masa-en-diversos-departamentos-del-pais-4/",
-          "fecha": "2026-12-14T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
           "titulo": "Comunicado n.° 072/DP/2026",
           "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/12/Comunicado-072-2026.pdf",
           "fecha": "2026-12-14T00:00:00",
@@ -3254,7 +3247,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493766"
+      "timestamp": "2026-12-26T13:58:31.134721"
     },
     {
       "pais": "Uruguay",
@@ -3600,7 +3593,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493780"
+      "timestamp": "2026-12-26T13:58:31.134733"
     },
     {
       "pais": "Venezuela",
@@ -3693,7 +3686,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493790"
+      "timestamp": "2026-12-26T13:58:31.134739"
     },
     {
       "pais": "Guyana",
@@ -3772,7 +3765,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493801"
+      "timestamp": "2026-12-26T13:58:31.134758"
     },
     {
       "pais": "Costa Rica",
@@ -3806,7 +3799,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493814"
+      "timestamp": "2026-12-26T13:58:31.134769"
     },
     {
       "pais": "El Salvador",
@@ -3840,7 +3833,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493825"
+      "timestamp": "2026-12-26T13:58:31.134780"
     },
     {
       "pais": "Guatemala",
@@ -3874,7 +3867,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493835"
+      "timestamp": "2026-12-26T13:58:31.134787"
     },
     {
       "pais": "Honduras",
@@ -3902,7 +3895,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493847"
+      "timestamp": "2026-12-26T13:58:31.134795"
     },
     {
       "pais": "México",
@@ -3966,7 +3959,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493857"
+      "timestamp": "2026-12-26T13:58:31.134801"
     },
     {
       "pais": "Nicaragua",
@@ -4130,7 +4123,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493867"
+      "timestamp": "2026-12-26T13:58:31.134809"
     },
     {
       "pais": "Panamá",
@@ -4279,7 +4272,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493892"
+      "timestamp": "2026-12-26T13:58:31.134818"
     },
     {
       "pais": "Belice",
@@ -4300,7 +4293,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493898"
+      "timestamp": "2026-12-26T13:58:31.134825"
     },
     {
       "pais": "República Dominicana",
@@ -4439,18 +4432,11 @@
           "fecha": "2026-11-29T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Disertan sobre el impacto invisible de la violencia contra las mujeres",
-          "url": "https://defensordelpueblo.gob.do/2026/11/26/disertan-sobre-el-impacto-invisible-de-la-violencia-contra-las-mujeres/",
-          "fecha": "2026-11-26T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493904"
+      "timestamp": "2026-12-26T13:58:31.134831"
     },
     {
       "pais": "República Dominicana",
@@ -4471,7 +4457,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493911"
+      "timestamp": "2026-12-26T13:58:31.134839"
     },
     {
       "pais": "Jamaica",
@@ -4578,7 +4564,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493919"
+      "timestamp": "2026-12-26T13:58:31.134846"
     },
     {
       "pais": "Trinidad y Tobago",
@@ -4606,7 +4592,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493925"
+      "timestamp": "2026-12-26T13:58:31.134854"
     },
     {
       "pais": "Curaçao",
@@ -4706,7 +4692,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493931"
+      "timestamp": "2026-12-26T13:58:31.134860"
     },
     {
       "pais": "Haití",
@@ -4734,7 +4720,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493937"
+      "timestamp": "2026-12-26T13:58:31.134866"
     },
     {
       "pais": "Canadá",
@@ -4934,7 +4920,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493943"
+      "timestamp": "2026-12-26T13:58:31.134872"
     },
     {
       "pais": "Canadá",
@@ -5063,7 +5049,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493952"
+      "timestamp": "2026-12-26T13:58:31.134877"
     },
     {
       "pais": "Canadá",
@@ -5084,7 +5070,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493960"
+      "timestamp": "2026-12-26T13:58:31.134883"
     },
     {
       "pais": "Canadá",
@@ -5184,7 +5170,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493966"
+      "timestamp": "2026-12-26T13:58:31.134887"
     },
     {
       "pais": "Canadá",
@@ -5346,7 +5332,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493971"
+      "timestamp": "2026-12-26T13:58:31.134892"
     },
     {
       "pais": "Canadá",
@@ -5367,7 +5353,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493980"
+      "timestamp": "2026-12-26T13:58:31.134899"
     },
     {
       "pais": "Canadá",
@@ -5388,7 +5374,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493986"
+      "timestamp": "2026-12-26T13:58:31.134903"
     },
     {
       "pais": "Canadá",
@@ -5452,7 +5438,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493992"
+      "timestamp": "2026-12-26T13:58:31.134907"
     },
     {
       "pais": "Canadá",
@@ -5502,7 +5488,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.493998"
+      "timestamp": "2026-12-26T13:58:31.134911"
     },
     {
       "pais": "Regional",
@@ -5523,7 +5509,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.494004"
+      "timestamp": "2026-12-26T13:58:31.134914"
     },
     {
       "pais": "Regional",
@@ -5687,7 +5673,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.494013"
+      "timestamp": "2026-12-26T13:58:31.134920"
     },
     {
       "pais": "Regional",
@@ -5757,7 +5743,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.494020"
+      "timestamp": "2026-12-26T13:58:31.134924"
     },
     {
       "pais": "Regional",
@@ -5778,7 +5764,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.494028"
+      "timestamp": "2026-12-26T13:58:31.134929"
     },
     {
       "pais": "Regional",
@@ -5805,7 +5791,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-25T14:32:53.494033"
+      "timestamp": "2026-12-26T13:58:31.134932"
     }
   ]
 }
