@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Notas de Prensa — Defensorías de las Américas · Uruguay</title>
   <id>urn:defensorias-americas:prensa:uruguay</id>
-  <updated>2026-12-27T14:16:46Z</updated>
+  <updated>2026-12-28T17:32:15Z</updated>
   <link rel="self" href="https://JoaoGCML.github.io/defensorias-americas/data/feed-uruguay.xml" />
   <rights>Contenido de fuentes institucionales públicas</rights>
   <entry>
@@ -11,6 +11,13 @@
     <link href="https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/sites/institucion-nacional-derechos-humanos-uruguay/files/2026-12/20261222_ComunicadoVilardebo%CC%81.pdf" type="application/pdf" />
     <updated>2026-12-26T00:00:00</updated>
     <summary>Institución Nacional de Derechos Humanos y Defensoría del Pueblo (Uruguay) — comunicados_pdf</summary>
+  </entry>
+  <entry>
+    <title>Secretaría de Derechos Humanos de Presidencia entregó nueva documentación a la INDDHH</title>
+    <id>https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/secretaria-derechos-humanos-presidencia-entrego-nueva-documentacion-inddhh</id>
+    <link href="https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/secretaria-derechos-humanos-presidencia-entrego-nueva-documentacion-inddhh" />
+    <updated>2026-12-22T00:00:00</updated>
+    <summary>Institución Nacional de Derechos Humanos y Defensoría del Pueblo (Uruguay) — noticias</summary>
   </entry>
   <entry>
     <title>La INDDHH señala la urgencia de transformar el sistema de atención en salud mental</title>
@@ -87,13 +94,6 @@
     <id>https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/organizaciones-personas-mayores-cierran-sus-actividades-anuales</id>
     <link href="https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/organizaciones-personas-mayores-cierran-sus-actividades-anuales" />
     <updated>2026-12-04T00:00:00</updated>
-    <summary>Institución Nacional de Derechos Humanos y Defensoría del Pueblo (Uruguay) — noticias</summary>
-  </entry>
-  <entry>
-    <title>Embarazo adolescente: hacia una respuesta integral del Estado</title>
-    <id>https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/embarazo-adolescente-hacia-respuesta-integral-del-estado</id>
-    <link href="https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/comunicacion/noticias/embarazo-adolescente-hacia-respuesta-integral-del-estado" />
-    <updated>2026-12-03T00:00:00</updated>
     <summary>Institución Nacional de Derechos Humanos y Defensoría del Pueblo (Uruguay) — noticias</summary>
   </entry>
 </feed>
