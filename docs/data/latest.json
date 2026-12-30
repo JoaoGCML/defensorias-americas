@@ -1,6 +1,6 @@
 {
   "dias": 30,
-  "timestamp": "20261229_1539",
+  "timestamp": "20261230_1455",
   "instituciones": [
     {
       "pais": "Argentina",
@@ -33,7 +33,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.100397"
+      "timestamp": "2026-12-30T14:54:00.522148"
     },
     {
       "pais": "Argentina",
@@ -61,7 +61,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.107203"
+      "timestamp": "2026-12-30T14:54:00.525404"
     },
     {
       "pais": "Argentina",
@@ -82,7 +82,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.107564"
+      "timestamp": "2026-12-30T14:54:00.525702"
     },
     {
       "pais": "Bolivia",
@@ -258,7 +258,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.107918"
+      "timestamp": "2026-12-30T14:54:00.526041"
     },
     {
       "pais": "Brasil",
@@ -483,7 +483,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.108513"
+      "timestamp": "2026-12-30T14:54:00.526203"
     },
     {
       "pais": "Brasil",
@@ -600,6 +600,13 @@
           "es_pdf": false
         },
         {
+          "titulo": "Brasil com +Direitos: Vida nos territórios e direitos humanos na ponta",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-vida-nos-territorios-e-direitos-humanos-na-ponta",
+          "fecha": "2026-12-30T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Brasil com +Direitos: O fio invisível da história",
           "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-o-fio-invisivel-da-historia",
           "fecha": "2026-12-29T00:00:00",
@@ -633,16 +640,16 @@
           "fecha": "2026-12-17T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-abre-edital-para-contratar-pessoa-juridica-responsavel-por-acervo-historico-visual-de-antigas-colonias-de-hanseniase",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_en_periodo": [
+        {
+          "titulo": "Brasil com +Direitos: Vida nos territórios e direitos humanos na ponta",
+          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/brasil-com-direitos-vida-nos-territorios-e-direitos-humanos-na-ponta",
+          "fecha": "2026-12-30T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
         {
           "titulo": "ObservaDH fica entre os dez primeiros em concurso nacional de dados abertos da CGU",
           "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/observadh-fica-entre-os-dez-primeiros-em-concurso-nacional-de-dados-abertos-da-cgu",
@@ -775,18 +782,11 @@
           "fecha": "2026-12-17T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase",
-          "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-abre-edital-para-contratar-pessoa-juridica-responsavel-por-acervo-historico-visual-de-antigas-colonias-de-hanseniase",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.108835"
+      "timestamp": "2026-12-30T14:54:00.526754"
     },
     {
       "pais": "Brasil",
@@ -807,7 +807,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.109623"
+      "timestamp": "2026-12-30T14:54:00.527245"
     },
     {
       "pais": "Brasil",
@@ -948,7 +948,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.109891"
+      "timestamp": "2026-12-30T14:54:00.527694"
     },
     {
       "pais": "Brasil",
@@ -967,6 +967,13 @@
       ],
       "todos_items": [
         {
+          "titulo": "Cosau orienta atuação em demandas de saúde durante o recesso forense",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33253-Cosau-orienta-atuacao-em-demandas-de-saude-durante-o-recesso-forense",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Calor extremo: Defensoria cobra plano emergencial para os eventos de Réveillon da Prefeitura do Rio",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33252-Calor-extremo-Defensoria-cobra-plano-emergencial-para-os-eventos-de-Reveillon-da-Prefeitura-do-Rio",
           "fecha": "2026-12-28T00:00:00",
@@ -1026,19 +1033,19 @@
           "titulo": "DPRJ sedia última Reunião Ordinária do Conselho Estadual de Defesa dos Direitos Humanos de 2026",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33242-DPRJ-sedia-ultima-Reuniao-Ordinaria-do-Conselho-Estadual-de-Defesa-dos-Direitos-Humanos-de-2026",
           "fecha": "2026-12-17T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Formatura celebra trajetória de 25 estudantes do Projeto Acelerando a Escolaridade da DPRJ",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33240-Formatura-celebra-trajetoria-de-25-estudantes-do-Projeto-Acelerando-a-Escolaridade-da-DPRJ",
-          "fecha": "2026-12-16T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         }
       ],
       "items_en_periodo": [
         {
+          "titulo": "Cosau orienta atuação em demandas de saúde durante o recesso forense",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33253-Cosau-orienta-atuacao-em-demandas-de-saude-durante-o-recesso-forense",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Calor extremo: Defensoria cobra plano emergencial para os eventos de Réveillon da Prefeitura do Rio",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33252-Calor-extremo-Defensoria-cobra-plano-emergencial-para-os-eventos-de-Reveillon-da-Prefeitura-do-Rio",
           "fecha": "2026-12-28T00:00:00",
@@ -1100,18 +1107,11 @@
           "fecha": "2026-12-17T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Formatura celebra trajetória de 25 estudantes do Projeto Acelerando a Escolaridade da DPRJ",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33240-Formatura-celebra-trajetoria-de-25-estudantes-do-Projeto-Acelerando-a-Escolaridade-da-DPRJ",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110112"
+      "timestamp": "2026-12-30T14:54:00.528131"
     },
     {
       "pais": "Brasil",
@@ -1302,7 +1302,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110129"
+      "timestamp": "2026-12-30T14:54:00.528153"
     },
     {
       "pais": "Brasil",
@@ -1321,6 +1321,27 @@
       ],
       "todos_items": [
         {
+          "titulo": "Defensoria do Amazonas ampliou esforços contra a revitimização de mulheres em 2026",
+          "url": "https://defensoria.am.def.br/2026/12/30/defensoria-do-amazonas-intensificou-estrategias-para-evitar-a-revitimizacao-de-mulheres-em-2026/",
+          "fecha": "2026-12-30T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria ampliou atendimento nas comunidades com cinco edições do ‘Tá na Área’ em 2026",
+          "url": "https://defensoria.am.def.br/2026/12/29/defensoria-ampliou-atendimento-nas-comunidades-de-manaus-com-cinco-edicoes-do-ta-na-area-em-2026/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Inscrições para concurso da Defensoria Pública do Amazonas seguem até 4 de janeiro",
+          "url": "https://defensoria.am.def.br/2026/12/29/inscricoes-para-concurso-da-defensoria-publica-do-amazonas-seguem-ate-4-de-janeiro/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoria do Amazonas identifica irregularidades durante inspeção na unidade prisional de Tabatinga",
           "url": "https://defensoria.am.def.br/2026/12/29/defensoria-identifica-irregularidades-durante-inspecao-na-unidade-prisional-de-tabatinga/",
           "fecha": "2026-12-29T00:00:00",
@@ -1436,33 +1457,33 @@
           "titulo": "Defensoria reforça debate sobre enfrentamento ao capacitismo no ambiente de trabalho",
           "url": "https://defensoria.am.def.br/2026/12/16/defensoria-reforca-debate-sobre-enfrentamento-ao-capacitismo-no-ambiente-de-trabalho/",
           "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Segunda subdefensora geral do Amazonas é premiada pelo combate à violência doméstica",
-          "url": "https://defensoria.am.def.br/2026/12/16/segunda-subdefensora-publica-geral-recebe-premio-por-atuacao-no-enfrentamento-a-violencia-domestica/",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria inaugura Polo Mário Diogo de Melo e leva atendimento permanente a Boca do Acre",
-          "url": "https://defensoria.am.def.br/2026/12/15/defensoria-publica-inaugura-polo-mario-diogo-de-melo-e-leva-atendimento-permanente-a-boca-do-acre/",
-          "fecha": "2026-12-15T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Itinerante inicia ação em Humaitá com atendimentos jurídicos gratuitos até sexta-feira",
-          "url": "https://defensoria.am.def.br/2026/12/15/defensoria-itinerante-inicia-acao-em-humaita-com-atendimentos-juridicos-gratuitos-ate-sexta-feira/",
-          "fecha": "2026-12-15T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
         }
       ],
       "items_en_periodo": [
         {
+          "titulo": "Defensoria do Amazonas ampliou esforços contra a revitimização de mulheres em 2026",
+          "url": "https://defensoria.am.def.br/2026/12/30/defensoria-do-amazonas-intensificou-estrategias-para-evitar-a-revitimizacao-de-mulheres-em-2026/",
+          "fecha": "2026-12-30T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria ampliou atendimento nas comunidades com cinco edições do ‘Tá na Área’ em 2026",
+          "url": "https://defensoria.am.def.br/2026/12/29/defensoria-ampliou-atendimento-nas-comunidades-de-manaus-com-cinco-edicoes-do-ta-na-area-em-2026/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Inscrições para concurso da Defensoria Pública do Amazonas seguem até 4 de janeiro",
+          "url": "https://defensoria.am.def.br/2026/12/29/inscricoes-para-concurso-da-defensoria-publica-do-amazonas-seguem-ate-4-de-janeiro/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoria do Amazonas identifica irregularidades durante inspeção na unidade prisional de Tabatinga",
           "url": "https://defensoria.am.def.br/2026/12/29/defensoria-identifica-irregularidades-durante-inspecao-na-unidade-prisional-de-tabatinga/",
           "fecha": "2026-12-29T00:00:00",
@@ -1580,32 +1601,11 @@
           "fecha": "2026-12-16T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Segunda subdefensora geral do Amazonas é premiada pelo combate à violência doméstica",
-          "url": "https://defensoria.am.def.br/2026/12/16/segunda-subdefensora-publica-geral-recebe-premio-por-atuacao-no-enfrentamento-a-violencia-domestica/",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria inaugura Polo Mário Diogo de Melo e leva atendimento permanente a Boca do Acre",
-          "url": "https://defensoria.am.def.br/2026/12/15/defensoria-publica-inaugura-polo-mario-diogo-de-melo-e-leva-atendimento-permanente-a-boca-do-acre/",
-          "fecha": "2026-12-15T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoria Itinerante inicia ação em Humaitá com atendimentos jurídicos gratuitos até sexta-feira",
-          "url": "https://defensoria.am.def.br/2026/12/15/defensoria-itinerante-inicia-acao-em-humaita-com-atendimentos-juridicos-gratuitos-ate-sexta-feira/",
-          "fecha": "2026-12-15T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110149"
+      "timestamp": "2026-12-30T14:54:00.528163"
     },
     {
       "pais": "Brasil",
@@ -1699,7 +1699,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110157"
+      "timestamp": "2026-12-30T14:54:00.528170"
     },
     {
       "pais": "Brasil",
@@ -1720,7 +1720,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110165"
+      "timestamp": "2026-12-30T14:54:00.528176"
     },
     {
       "pais": "Brasil",
@@ -1734,14 +1734,58 @@
           "url": "https://www.defensoria.rs.def.br/noticias/",
           "tipo": "noticias",
           "ok": true,
-          "items": 0
+          "items": 3
         }
       ],
-      "todos_items": [],
-      "items_en_periodo": [],
+      "todos_items": [
+        {
+          "titulo": "DPE/RS pede explicações e plano de ação de CEEE Equatorial e RGE pelas interrupções prolongadas de energia no Estado",
+          "url": "https://www.defensoria.rs.def.br/dpe-rs-pede-explicacoes-e-plano-de-acao-de-ceee-equatorial-e-rge-pelas-interrupcoes-prolongadas-de-energia-no-estado",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Após ação da DPE, Justiça determina abertura de vagas para trabalhadores ambulantes sem CNPJ em Torres",
+          "url": "https://www.defensoria.rs.def.br/apos-acao-da-dpe-justica-determina-abertura-de-vagas-para-trabalhadores-ambulantes-sem-cnpj-em-torres",
+          "fecha": "2026-12-23T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "DPE/RS participa de ato que prevê R$ 42,4 milhões em indenizações para famílias atingidas pelas enchentes em Encantado",
+          "url": "https://www.defensoria.rs.def.br/dpe-rs-participa-de-ato-que-preve-r-42-4-milhoes-em-indenizacoes-para-familias-atingidas-pelas-enchentes-em-encantado",
+          "fecha": "2026-12-23T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        }
+      ],
+      "items_en_periodo": [
+        {
+          "titulo": "DPE/RS pede explicações e plano de ação de CEEE Equatorial e RGE pelas interrupções prolongadas de energia no Estado",
+          "url": "https://www.defensoria.rs.def.br/dpe-rs-pede-explicacoes-e-plano-de-acao-de-ceee-equatorial-e-rge-pelas-interrupcoes-prolongadas-de-energia-no-estado",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Após ação da DPE, Justiça determina abertura de vagas para trabalhadores ambulantes sem CNPJ em Torres",
+          "url": "https://www.defensoria.rs.def.br/apos-acao-da-dpe-justica-determina-abertura-de-vagas-para-trabalhadores-ambulantes-sem-cnpj-em-torres",
+          "fecha": "2026-12-23T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "DPE/RS participa de ato que prevê R$ 42,4 milhões em indenizações para famílias atingidas pelas enchentes em Encantado",
+          "url": "https://www.defensoria.rs.def.br/dpe-rs-participa-de-ato-que-preve-r-42-4-milhoes-em-indenizacoes-para-familias-atingidas-pelas-enchentes-em-encantado",
+          "fecha": "2026-12-23T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        }
+      ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110172"
+      "timestamp": "2026-12-30T14:54:00.528182"
     },
     {
       "pais": "Chile",
@@ -1768,7 +1812,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110184"
+      "timestamp": "2026-12-30T14:54:00.528190"
     },
     {
       "pais": "Chile",
@@ -2038,13 +2082,6 @@
           "fecha": "2026-12-01T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Arica y Parinacota: Defensoría de la Niñez promueve el derecho ...",
-          "url": "",
-          "fecha": "2026-11-30T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -2078,7 +2115,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110191"
+      "timestamp": "2026-12-30T14:54:00.528196"
     },
     {
       "pais": "Chile",
@@ -2110,6 +2147,13 @@
       ],
       "todos_items": [
         {
+          "titulo": "INDH de Coquimbo ofició a autoridades luego de constatar los problemas de acceso a servicios que genera el puente colapsado en Salamanca",
+          "url": "https://www.indh.cl/indh-coquimbo-oficio-puente-salamanca/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "INDH de La Araucanía ofició a autoridades por condiciones laborales del personal de Gendarmería en la cárcel de Temuco",
           "url": "https://www.indh.cl/indh-araucania-oficio-condiciones-gendarmeria/",
           "fecha": "2026-12-29T00:00:00",
@@ -2162,7 +2206,7 @@
           "titulo": "INDH de Valparaíso presentó Informe Anual 2026 con énfasis en las barreras que enfrentan las personas con discapacidad",
           "url": "https://www.indh.cl/indh-valparaiso-informe-anual-2026/",
           "fecha": "2026-12-21T00:00:00",
-          "tipo_seccion": "noticias",
+          "tipo_seccion": "noticias_regionales",
           "es_pdf": false
         },
         {
@@ -2189,13 +2233,6 @@
         {
           "titulo": "INDH de Los Lagos conmemoró Día de los Derechos Humanos con jornada en liceo de Puaucho, procurando apoyar a las comunidades educativas de zonas apartadas",
           "url": "https://www.indh.cl/indh-lagos-liceo-puaucho/",
-          "fecha": "2026-12-15T00:00:00",
-          "tipo_seccion": "noticias_regionales",
-          "es_pdf": false
-        },
-        {
-          "titulo": "En el Día Internacional de los Derechos Humanos, INDH Tarapacá realizó encuentro sobre convivencia escolar en una de sus calles principales",
-          "url": "https://www.indh.cl/indh-tarapaca-encuentro-convivencia-escolar/",
           "fecha": "2026-12-15T00:00:00",
           "tipo_seccion": "noticias_regionales",
           "es_pdf": false
@@ -2203,6 +2240,13 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "INDH de Coquimbo ofició a autoridades luego de constatar los problemas de acceso a servicios que genera el puente colapsado en Salamanca",
+          "url": "https://www.indh.cl/indh-coquimbo-oficio-puente-salamanca/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "INDH de La Araucanía ofició a autoridades por condiciones laborales del personal de Gendarmería en la cárcel de Temuco",
           "url": "https://www.indh.cl/indh-araucania-oficio-condiciones-gendarmeria/",
           "fecha": "2026-12-29T00:00:00",
@@ -2255,7 +2299,7 @@
           "titulo": "INDH de Valparaíso presentó Informe Anual 2026 con énfasis en las barreras que enfrentan las personas con discapacidad",
           "url": "https://www.indh.cl/indh-valparaiso-informe-anual-2026/",
           "fecha": "2026-12-21T00:00:00",
-          "tipo_seccion": "noticias",
+          "tipo_seccion": "noticias_regionales",
           "es_pdf": false
         },
         {
@@ -2285,18 +2329,11 @@
           "fecha": "2026-12-15T00:00:00",
           "tipo_seccion": "noticias_regionales",
           "es_pdf": false
-        },
-        {
-          "titulo": "En el Día Internacional de los Derechos Humanos, INDH Tarapacá realizó encuentro sobre convivencia escolar en una de sus calles principales",
-          "url": "https://www.indh.cl/indh-tarapaca-encuentro-convivencia-escolar/",
-          "fecha": "2026-12-15T00:00:00",
-          "tipo_seccion": "noticias_regionales",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110199"
+      "timestamp": "2026-12-30T14:54:00.528205"
     },
     {
       "pais": "Colombia",
@@ -2330,7 +2367,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110204"
+      "timestamp": "2026-12-30T14:54:00.528211"
     },
     {
       "pais": "Colombia",
@@ -2357,7 +2394,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110208"
+      "timestamp": "2026-12-30T14:54:00.528217"
     },
     {
       "pais": "Ecuador",
@@ -2385,7 +2422,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110213"
+      "timestamp": "2026-12-30T14:54:00.528223"
     },
     {
       "pais": "Paraguay",
@@ -2404,6 +2441,20 @@
         }
       ],
       "todos_items": [
+        {
+          "titulo": "Noticias 29 de diciembre de 2026 Defensoría del Pueblo gestiona asistencia integral para ciudadano en situación de vulnerabilidad en Santa Rosa del Ag",
+          "url": "",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Noticias 29 de diciembre de 2026 Defensoría del Pueblo brinda asistencia y acompaña a familia indígena afectada por un trágico hecho en Caazapá Ante e",
+          "url": "",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
         {
           "titulo": "Noticias 28 de diciembre de 2026 Defensoría del Pueblo verifica situación de familias damnificadas en la Plaza Patricio Escobar Funcionarias de la Dir",
           "url": "",
@@ -2473,23 +2524,23 @@
           "fecha": "2026-11-26T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 24 de noviembre de 2026 En la Defensoría del Pueblo nadie se va sin ser escuchado La atención a la ciudadanía comienza con una escucha respet",
-          "url": "",
-          "fecha": "2026-11-24T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Noticias 23 de noviembre de 2026 Comunicado Institucional dirigido a los funcionarios de la Defensoría del Pueblo La Defensoría del Pueblo, en el marc",
-          "url": "",
-          "fecha": "2026-11-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_en_periodo": [
+        {
+          "titulo": "Noticias 29 de diciembre de 2026 Defensoría del Pueblo gestiona asistencia integral para ciudadano en situación de vulnerabilidad en Santa Rosa del Ag",
+          "url": "",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Noticias 29 de diciembre de 2026 Defensoría del Pueblo brinda asistencia y acompaña a familia indígena afectada por un trágico hecho en Caazapá Ante e",
+          "url": "",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
         {
           "titulo": "Noticias 28 de diciembre de 2026 Defensoría del Pueblo verifica situación de familias damnificadas en la Plaza Patricio Escobar Funcionarias de la Dir",
           "url": "",
@@ -2549,7 +2600,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110217"
+      "timestamp": "2026-12-30T14:54:00.528229"
     },
     {
       "pais": "Paraguay",
@@ -2562,129 +2613,15 @@
         {
           "url": "https://www.mnp.gov.py/index.php/noticias",
           "tipo": "noticias",
-          "ok": true,
-          "items": 8
+          "ok": false,
+          "items": 0
         }
       ],
-      "todos_items": [
-        {
-          "titulo": "MNP y Ministerio de Justicia avanzan en una agenda conjunta por los derechos de las personas con discapacidad privadas de libertad",
-          "url": "https://mnp.gov.py/6861-2/",
-          "fecha": "2026-12-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MNP expresa preocupación ante la muerte bajo custodia en la penitenciaria Martin Mendoza de Emboscada",
-          "url": "https://mnp.gov.py/mnp-expresa-preocupacion-ante-la-muerte-bajo-custodia-en-la-penitenciaria-martin-mendoza-de-emboscada/",
-          "fecha": "2026-12-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "El MNP valora la receptividad del Sanatorio Psiquiátrico Eirene para avanzar en el cumplimiento de las recomendaciones",
-          "url": "https://mnp.gov.py/el-mnp-valora-la-receptividad-del-sanatorio-psiquiatrico-eirene-para-avanzar-en-el-cumplimiento-de-las-recomendaciones/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MNP constata efectos de la emergencia climática y la persistente falta de agua potable en el COMPLE",
-          "url": "https://mnp.gov.py/mnp-constata-efectos-de-la-emergencia-climatica-y-la-persistente-falta-de-agua-potable-en-el-comple/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "El MNP destaca el compromiso del Servicio de Psiquiatría del Hospital de Clínicas con la mejora de la atención en salud mental",
-          "url": "https://mnp.gov.py/el-mnp-destaca-el-compromiso-del-servicio-de-psiquiatria-del-hospital-de-clinicas-con-la-mejora-de-la-atencion-en-salud-mental/",
-          "fecha": "2026-12-22T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MNP destaca el rol de las instituciones públicas en la prevención de la tortura",
-          "url": "https://mnp.gov.py/mnp-destaca-el-rol-de-las-instituciones-publicas-en-la-prevencion-de-la-tortura/",
-          "fecha": "2026-12-21T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MNP observó el desarrollo de la jornada de asistencia integral a personas privadas de libertad en el Centro Nacional de Prevenidos",
-          "url": "https://mnp.gov.py/mnp-observo-el-desarrollo-de-la-jornada-de-asistencia-integral-a-personas-privadas-de-libertad-en-el-centro-nacional-de-prevenidos/",
-          "fecha": "2026-12-17T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "El MNP realizó una visita de seguimiento de emergencia en el Hospital Psiquiátrico",
-          "url": "https://mnp.gov.py/el-mnp-realizo-una-visita-de-seguimiento-de-emergencia-en-el-hospital-psiquiatrico/",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        }
-      ],
-      "items_en_periodo": [
-        {
-          "titulo": "MNP y Ministerio de Justicia avanzan en una agenda conjunta por los derechos de las personas con discapacidad privadas de libertad",
-          "url": "https://mnp.gov.py/6861-2/",
-          "fecha": "2026-12-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MNP expresa preocupación ante la muerte bajo custodia en la penitenciaria Martin Mendoza de Emboscada",
-          "url": "https://mnp.gov.py/mnp-expresa-preocupacion-ante-la-muerte-bajo-custodia-en-la-penitenciaria-martin-mendoza-de-emboscada/",
-          "fecha": "2026-12-28T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "El MNP valora la receptividad del Sanatorio Psiquiátrico Eirene para avanzar en el cumplimiento de las recomendaciones",
-          "url": "https://mnp.gov.py/el-mnp-valora-la-receptividad-del-sanatorio-psiquiatrico-eirene-para-avanzar-en-el-cumplimiento-de-las-recomendaciones/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MNP constata efectos de la emergencia climática y la persistente falta de agua potable en el COMPLE",
-          "url": "https://mnp.gov.py/mnp-constata-efectos-de-la-emergencia-climatica-y-la-persistente-falta-de-agua-potable-en-el-comple/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "El MNP destaca el compromiso del Servicio de Psiquiatría del Hospital de Clínicas con la mejora de la atención en salud mental",
-          "url": "https://mnp.gov.py/el-mnp-destaca-el-compromiso-del-servicio-de-psiquiatria-del-hospital-de-clinicas-con-la-mejora-de-la-atencion-en-salud-mental/",
-          "fecha": "2026-12-22T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MNP destaca el rol de las instituciones públicas en la prevención de la tortura",
-          "url": "https://mnp.gov.py/mnp-destaca-el-rol-de-las-instituciones-publicas-en-la-prevencion-de-la-tortura/",
-          "fecha": "2026-12-21T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "MNP observó el desarrollo de la jornada de asistencia integral a personas privadas de libertad en el Centro Nacional de Prevenidos",
-          "url": "https://mnp.gov.py/mnp-observo-el-desarrollo-de-la-jornada-de-asistencia-integral-a-personas-privadas-de-libertad-en-el-centro-nacional-de-prevenidos/",
-          "fecha": "2026-12-17T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "El MNP realizó una visita de seguimiento de emergencia en el Hospital Psiquiátrico",
-          "url": "https://mnp.gov.py/el-mnp-realizo-una-visita-de-seguimiento-de-emergencia-en-el-hospital-psiquiatrico/",
-          "fecha": "2026-12-16T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        }
-      ],
+      "todos_items": [],
+      "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110221"
+      "timestamp": "2026-12-30T14:54:00.528239"
     },
     {
       "pais": "Perú",
@@ -2723,6 +2660,27 @@
           "es_pdf": false
         },
         {
+          "titulo": "Defensoría del Pueblo pide atención inmediata para las familias afectadas por el desborde del río Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-pide-atencion-inmediata-para-las-familias-afectadas-por-el-desborde-del-rio-piura/",
+          "fecha": "2026-12-30T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Fenómeno El Niño: Defensoría del Pueblo constata situación de personas varadas por el colapso del puente Pariñas, en Talara",
+          "url": "https://www.defensoria.gob.pe/fenomeno-el-nino-defensoria-del-pueblo-constata-situacion-de-personas-varadas-por-el-colapso-del-puente-parinas-en-talara/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo solicita a las autoridades del Poder Ejecutivo la habilitación urgente del puente aéreo entre Tumbes y Talara, asimismo exige el restablecimiento del Puente “Pariñas” en la carretera Panamericana Norte con puentes modulares, por la trascendencia de flujo logístico y comunicación de pasajeros",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-a-las-autoridades-del-poder-ejecutivo-la-habilitacion-urgente-del-puente-aereo-entre-tumbes-y-talara-asimismo-exige-el-restablecimiento-del-puente-parinas/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Defensoría del Pueblo supervisa atención a damnificados por lluvias y huaicos en cinco distritos de Camaná",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-atencion-a-damnificados-por-lluvias-y-huaicos-en-cinco-distritos-de-camana/",
           "fecha": "2026-12-29T00:00:00",
@@ -2744,7 +2702,7 @@
           "es_pdf": false
         },
         {
-          "titulo": "PIURA: DEFENSORÍA DEL PUEBLO EXHORTA A ALCALDES DE PIURA A MANTENER ALERTA PERMANENTE E INSTALAR ALBERGUES ANTE POSIBLE DESBORDE DEL RÍO",
+          "titulo": "Defensoría del Pueblo exhorta a alcaldes de Piura a mantener alerta permanente e instalar albergues ante posible desborde del río",
           "url": "https://www.defensoria.gob.pe/piura-defensoria-del-pueblo-exhorta-a-alcaldes-de-piura-a-mantener-alerta-permanente-e-instalar-albergues-ante-posible-desborde-del-rio/",
           "fecha": "2026-12-28T00:00:00",
           "tipo_seccion": "noticias",
@@ -2835,25 +2793,11 @@
           "es_pdf": false
         },
         {
-          "titulo": "Defensoría del Pueblo solicita al Minsa y autoridades sanitarias a nivel nacional a fortalecer la capacidad de respuesta de los servicios de salud ante el riesgo de colapso hospitalario por dengue",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-minsa-y-autoridades-sanitarias-a-nivel-nacional-a-fortalecer-la-capacidad-de-respuesta-de-los-servicios-de-salud-ante-el-riesgo-de-colapso-hospitalario-por-dengue/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Cotabambas: acercamos nuestros servicios y promovimos la nueva línea de atención gratuita 1877 durante feria en Haquira",
-          "url": "https://www.defensoria.gob.pe/cotabambas-acercamos-nuestros-servicios-y-promovimos-la-nueva-linea-de-atencion-gratuita-1877-durante-feria-en-haquira/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo interviene ante protesta de docentes por falta de pago en Mariscal Ramón Castilla y Alto Amazonas",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-interviene-ante-protesta-de-docentes-por-falta-de-pago-en-mariscal-ramon-castilla-y-alto-amazonas/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
+          "titulo": "Comunicado n.° 075/DP/2026",
+          "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/12/Comunicado-075-2026.pdf",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "pronunciamientos",
+          "es_pdf": true
         },
         {
           "titulo": "Comunicado n.° 074/DP/2026",
@@ -2987,16 +2931,30 @@
           "fecha": "2026-09-19T00:00:00",
           "tipo_seccion": "pronunciamientos",
           "es_pdf": true
-        },
-        {
-          "titulo": "Comunicado n.° 055/DP/2026",
-          "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/09/Comunicado-055-2026.pdf",
-          "fecha": "2026-09-19T00:00:00",
-          "tipo_seccion": "pronunciamientos",
-          "es_pdf": true
         }
       ],
       "items_en_periodo": [
+        {
+          "titulo": "Defensoría del Pueblo pide atención inmediata para las familias afectadas por el desborde del río Piura",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-pide-atencion-inmediata-para-las-familias-afectadas-por-el-desborde-del-rio-piura/",
+          "fecha": "2026-12-30T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Fenómeno El Niño: Defensoría del Pueblo constata situación de personas varadas por el colapso del puente Pariñas, en Talara",
+          "url": "https://www.defensoria.gob.pe/fenomeno-el-nino-defensoria-del-pueblo-constata-situacion-de-personas-varadas-por-el-colapso-del-puente-parinas-en-talara/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoría del Pueblo solicita a las autoridades del Poder Ejecutivo la habilitación urgente del puente aéreo entre Tumbes y Talara, asimismo exige el restablecimiento del Puente “Pariñas” en la carretera Panamericana Norte con puentes modulares, por la trascendencia de flujo logístico y comunicación de pasajeros",
+          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-a-las-autoridades-del-poder-ejecutivo-la-habilitacion-urgente-del-puente-aereo-entre-tumbes-y-talara-asimismo-exige-el-restablecimiento-del-puente-parinas/",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
         {
           "titulo": "Defensoría del Pueblo supervisa atención a damnificados por lluvias y huaicos en cinco distritos de Camaná",
           "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-atencion-a-damnificados-por-lluvias-y-huaicos-en-cinco-distritos-de-camana/",
@@ -3012,6 +2970,13 @@
           "es_pdf": false
         },
         {
+          "titulo": "Comunicado n.° 075/DP/2026",
+          "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/12/Comunicado-075-2026.pdf",
+          "fecha": "2026-12-29T00:00:00",
+          "tipo_seccion": "pronunciamientos",
+          "es_pdf": true
+        },
+        {
           "titulo": "Tacna: Defensoría del Pueblo exhorta a autoridades a atender de inmediato emergencias por lluvias y garantizar derechos de la población afectada",
           "url": "https://www.defensoria.gob.pe/tacna-defensoria-del-pueblo-exhorta-a-autoridades-a-atender-de-inmediato-emergencias-por-lluvias-y-garantizar-derechos-de-la-poblacion-afectada/",
           "fecha": "2026-12-28T00:00:00",
@@ -3019,7 +2984,7 @@
           "es_pdf": false
         },
         {
-          "titulo": "PIURA: DEFENSORÍA DEL PUEBLO EXHORTA A ALCALDES DE PIURA A MANTENER ALERTA PERMANENTE E INSTALAR ALBERGUES ANTE POSIBLE DESBORDE DEL RÍO",
+          "titulo": "Defensoría del Pueblo exhorta a alcaldes de Piura a mantener alerta permanente e instalar albergues ante posible desborde del río",
           "url": "https://www.defensoria.gob.pe/piura-defensoria-del-pueblo-exhorta-a-alcaldes-de-piura-a-mantener-alerta-permanente-e-instalar-albergues-ante-posible-desborde-del-rio/",
           "fecha": "2026-12-28T00:00:00",
           "tipo_seccion": "noticias",
@@ -3117,27 +3082,6 @@
           "es_pdf": false
         },
         {
-          "titulo": "Defensoría del Pueblo solicita al Minsa y autoridades sanitarias a nivel nacional a fortalecer la capacidad de respuesta de los servicios de salud ante el riesgo de colapso hospitalario por dengue",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-minsa-y-autoridades-sanitarias-a-nivel-nacional-a-fortalecer-la-capacidad-de-respuesta-de-los-servicios-de-salud-ante-el-riesgo-de-colapso-hospitalario-por-dengue/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Cotabambas: acercamos nuestros servicios y promovimos la nueva línea de atención gratuita 1877 durante feria en Haquira",
-          "url": "https://www.defensoria.gob.pe/cotabambas-acercamos-nuestros-servicios-y-promovimos-la-nueva-linea-de-atencion-gratuita-1877-durante-feria-en-haquira/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo interviene ante protesta de docentes por falta de pago en Mariscal Ramón Castilla y Alto Amazonas",
-          "url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-interviene-ante-protesta-de-docentes-por-falta-de-pago-en-mariscal-ramon-castilla-y-alto-amazonas/",
-          "fecha": "2026-12-23T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
           "titulo": "Comunicado n.° 074/DP/2026",
           "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/12/Comunicado-n-074-DP.pdf",
           "fecha": "2026-12-23T00:00:00",
@@ -3203,7 +3147,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110225"
+      "timestamp": "2026-12-30T14:54:00.528245"
     },
     {
       "pais": "Uruguay",
@@ -3549,7 +3493,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110233"
+      "timestamp": "2026-12-30T14:54:00.528252"
     },
     {
       "pais": "Venezuela",
@@ -3642,7 +3586,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110237"
+      "timestamp": "2026-12-30T14:54:00.528258"
     },
     {
       "pais": "Guyana",
@@ -3721,7 +3665,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110242"
+      "timestamp": "2026-12-30T14:54:00.528265"
     },
     {
       "pais": "Costa Rica",
@@ -3755,7 +3699,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110248"
+      "timestamp": "2026-12-30T14:54:00.528273"
     },
     {
       "pais": "El Salvador",
@@ -3789,7 +3733,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110252"
+      "timestamp": "2026-12-30T14:54:00.528279"
     },
     {
       "pais": "Guatemala",
@@ -3823,7 +3767,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110257"
+      "timestamp": "2026-12-30T14:54:00.528284"
     },
     {
       "pais": "Honduras",
@@ -3851,7 +3795,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110266"
+      "timestamp": "2026-12-30T14:54:00.528292"
     },
     {
       "pais": "México",
@@ -3915,7 +3859,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110273"
+      "timestamp": "2026-12-30T14:54:00.528298"
     },
     {
       "pais": "Nicaragua",
@@ -4079,7 +4023,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110279"
+      "timestamp": "2026-12-30T14:54:00.528305"
     },
     {
       "pais": "Panamá",
@@ -4228,7 +4172,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110287"
+      "timestamp": "2026-12-30T14:54:00.528320"
     },
     {
       "pais": "Belice",
@@ -4249,7 +4193,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110292"
+      "timestamp": "2026-12-30T14:54:00.528326"
     },
     {
       "pais": "República Dominicana",
@@ -4392,7 +4336,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110296"
+      "timestamp": "2026-12-30T14:54:00.528333"
     },
     {
       "pais": "República Dominicana",
@@ -4413,7 +4357,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110300"
+      "timestamp": "2026-12-30T14:54:00.528338"
     },
     {
       "pais": "Jamaica",
@@ -4427,100 +4371,21 @@
         {
           "url": "https://opd.gov.jm/news",
           "tipo": "news",
-          "ok": true,
-          "items": 8
+          "ok": false,
+          "items": 0
         },
         {
           "url": "https://opd.gov.jm/articles/news-release",
           "tipo": "press_release",
-          "ok": true,
-          "items": 8
+          "ok": false,
+          "items": 0
         }
       ],
-      "todos_items": [
-        {
-          "titulo": "Main navigation",
-          "url": "https://opd.gov.jm/",
-          "fecha": "2026-01-31T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Information",
-          "url": "https://opd.gov.jm/publications-and-reports",
-          "fecha": null,
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Citizen Support",
-          "url": "https://opd.gov.jm/news",
-          "fecha": "2026-01-31T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Public Defender Launches Investigation into…",
-          "url": "https://opd.gov.jm/news/public-defender-launches-investigation-jamaicas-sexual-offenders-registry",
-          "fecha": "2026-01-31T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Office of the Public Defender 25th Anniversary -…",
-          "url": "https://opd.gov.jm/news/office-public-defender-25th-anniversary-2025",
-          "fecha": "2026-01-31T00:00:00",
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Quick Links",
-          "url": "https://opd.gov.jm/mandate",
-          "fecha": null,
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "CTA - Footer",
-          "url": "https://opd.gov.jm/form/complaint",
-          "fecha": null,
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Get Involved",
-          "url": "https://opd.gov.jm/articles/news-release",
-          "fecha": "2026-01-31T00:00:00",
-          "tipo_seccion": "press_release",
-          "es_pdf": false
-        }
-      ],
+      "todos_items": [],
       "items_en_periodo": [],
-      "items_sin_fecha": [
-        {
-          "titulo": "Information",
-          "url": "https://opd.gov.jm/publications-and-reports",
-          "fecha": null,
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "Quick Links",
-          "url": "https://opd.gov.jm/mandate",
-          "fecha": null,
-          "tipo_seccion": "news",
-          "es_pdf": false
-        },
-        {
-          "titulo": "CTA - Footer",
-          "url": "https://opd.gov.jm/form/complaint",
-          "fecha": null,
-          "tipo_seccion": "news",
-          "es_pdf": false
-        }
-      ],
+      "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110305"
+      "timestamp": "2026-12-30T14:54:00.528346"
     },
     {
       "pais": "Trinidad y Tobago",
@@ -4548,7 +4413,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110309"
+      "timestamp": "2026-12-30T14:54:00.528351"
     },
     {
       "pais": "Curaçao",
@@ -4648,7 +4513,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110313"
+      "timestamp": "2026-12-30T14:54:00.528357"
     },
     {
       "pais": "Haití",
@@ -4676,7 +4541,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110317"
+      "timestamp": "2026-12-30T14:54:00.528363"
     },
     {
       "pais": "Canadá",
@@ -4869,7 +4734,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110321"
+      "timestamp": "2026-12-30T14:54:00.528368"
     },
     {
       "pais": "Canadá",
@@ -4998,7 +4863,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110334"
+      "timestamp": "2026-12-30T14:54:00.528374"
     },
     {
       "pais": "Canadá",
@@ -5019,7 +4884,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110342"
+      "timestamp": "2026-12-30T14:54:00.528382"
     },
     {
       "pais": "Canadá",
@@ -5119,7 +4984,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110347"
+      "timestamp": "2026-12-30T14:54:00.528392"
     },
     {
       "pais": "Canadá",
@@ -5281,7 +5146,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110350"
+      "timestamp": "2026-12-30T14:54:00.528398"
     },
     {
       "pais": "Canadá",
@@ -5302,7 +5167,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110357"
+      "timestamp": "2026-12-30T14:54:00.528405"
     },
     {
       "pais": "Canadá",
@@ -5323,7 +5188,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110361"
+      "timestamp": "2026-12-30T14:54:00.528408"
     },
     {
       "pais": "Canadá",
@@ -5387,7 +5252,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110365"
+      "timestamp": "2026-12-30T14:54:00.528412"
     },
     {
       "pais": "Canadá",
@@ -5437,7 +5302,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110368"
+      "timestamp": "2026-12-30T14:54:00.528416"
     },
     {
       "pais": "Regional",
@@ -5458,7 +5323,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110372"
+      "timestamp": "2026-12-30T14:54:00.528419"
     },
     {
       "pais": "Regional",
@@ -5622,7 +5487,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110378"
+      "timestamp": "2026-12-30T14:54:00.528424"
     },
     {
       "pais": "Regional",
@@ -5692,7 +5557,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110383"
+      "timestamp": "2026-12-30T14:54:00.528428"
     },
     {
       "pais": "Regional",
@@ -5713,7 +5578,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110389"
+      "timestamp": "2026-12-30T14:54:00.528433"
     },
     {
       "pais": "Regional",
@@ -5740,7 +5605,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2026-12-29T15:38:25.110393"
+      "timestamp": "2026-12-30T14:54:00.528438"
     }
   ]
 }
