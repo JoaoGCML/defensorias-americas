@@ -1,6 +1,6 @@
 {
   "dias": 30,
-  "timestamp": "20270101_1539",
+  "timestamp": "20270102_1417",
   "instituciones": [
     {
       "pais": "Argentina",
@@ -33,7 +33,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.938484"
+      "timestamp": "2027-01-02T14:16:24.127454"
     },
     {
       "pais": "Argentina",
@@ -61,7 +61,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.949887"
+      "timestamp": "2027-01-02T14:16:24.138266"
     },
     {
       "pais": "Argentina",
@@ -82,7 +82,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.951197"
+      "timestamp": "2027-01-02T14:16:24.139627"
     },
     {
       "pais": "Bolivia",
@@ -258,7 +258,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.951720"
+      "timestamp": "2027-01-02T14:16:24.140020"
     },
     {
       "pais": "Brasil",
@@ -483,7 +483,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.952416"
+      "timestamp": "2027-01-02T14:16:24.140200"
     },
     {
       "pais": "Brasil",
@@ -786,7 +786,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.953069"
+      "timestamp": "2027-01-02T14:16:24.140807"
     },
     {
       "pais": "Brasil",
@@ -807,7 +807,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.953523"
+      "timestamp": "2027-01-02T14:16:24.141122"
     },
     {
       "pais": "Brasil",
@@ -948,7 +948,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954005"
+      "timestamp": "2027-01-02T14:16:24.141455"
     },
     {
       "pais": "Brasil",
@@ -967,6 +967,20 @@
       ],
       "todos_items": [
         {
+          "titulo": "DPRJ obtém decisão judicial que determina restabelecimento de energia elétrica em Arraial do Cabo",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33260-DPRJ-obtem-decisao-judicial-que-determina-restabelecimento-de-energia-eletrica-em-Arraial-do-Cabo",
+          "fecha": "2027-01-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria cobra providências urgentes do Estado e do Município diante do aumento de óbitos no Rio",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33259-Defensoria-cobra-providencias-urgentes-do-Estado-e-do-Municipio-diante-do-aumento-de-obitos-no-Rio",
+          "fecha": "2027-01-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Justiça acolhe pedido da Defensoria e determina nova intimação pessoal dos presidentes da Light",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33258-Justica-acolhe-pedido-da-Defensoria-e-determina-nova-intimacao-pessoal-dos-presidentes-da-Light",
           "fecha": "2026-12-31T00:00:00",
@@ -1018,20 +1032,6 @@
         {
           "titulo": "Fesudeperj encerra ano acadêmico com homenagem à gestão",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33245-Fesudeperj-encerra-ano-academico-com-homenagem-a-gestao",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ participa da diplomação do governador e dos parlamentares eleitos em 2026",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33248-DPRJ-participa-da-diplomacao-do-governador-e-dos-parlamentares-eleitos-em-2026",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ garante permanência de acesso ao ensino médio para estudantes quilombolas em Tamoios",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33246-DPRJ-garante-permanencia-de-acesso-ao-ensino-medio-para-estudantes-quilombolas-em-Tamoios",
           "fecha": "2026-12-18T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
@@ -1039,6 +1039,20 @@
       ],
       "items_en_periodo": [
         {
+          "titulo": "DPRJ obtém decisão judicial que determina restabelecimento de energia elétrica em Arraial do Cabo",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33260-DPRJ-obtem-decisao-judicial-que-determina-restabelecimento-de-energia-eletrica-em-Arraial-do-Cabo",
+          "fecha": "2027-01-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
+          "titulo": "Defensoria cobra providências urgentes do Estado e do Município diante do aumento de óbitos no Rio",
+          "url": "https://defensoria.rj.def.br/noticia/detalhes/33259-Defensoria-cobra-providencias-urgentes-do-Estado-e-do-Municipio-diante-do-aumento-de-obitos-no-Rio",
+          "fecha": "2027-01-01T00:00:00",
+          "tipo_seccion": "noticias",
+          "es_pdf": false
+        },
+        {
           "titulo": "Justiça acolhe pedido da Defensoria e determina nova intimação pessoal dos presidentes da Light",
           "url": "https://defensoria.rj.def.br/noticia/detalhes/33258-Justica-acolhe-pedido-da-Defensoria-e-determina-nova-intimacao-pessoal-dos-presidentes-da-Light",
           "fecha": "2026-12-31T00:00:00",
@@ -1093,25 +1107,11 @@
           "fecha": "2026-12-18T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ participa da diplomação do governador e dos parlamentares eleitos em 2026",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33248-DPRJ-participa-da-diplomacao-do-governador-e-dos-parlamentares-eleitos-em-2026",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
-        },
-        {
-          "titulo": "DPRJ garante permanência de acesso ao ensino médio para estudantes quilombolas em Tamoios",
-          "url": "https://defensoria.rj.def.br/noticia/detalhes/33246-DPRJ-garante-permanencia-de-acesso-ao-ensino-medio-para-estudantes-quilombolas-em-Tamoios",
-          "fecha": "2026-12-18T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954263"
+      "timestamp": "2027-01-02T14:16:24.141683"
     },
     {
       "pais": "Brasil",
@@ -1302,7 +1302,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954282"
+      "timestamp": "2027-01-02T14:16:24.141711"
     },
     {
       "pais": "Brasil",
@@ -1605,7 +1605,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954295"
+      "timestamp": "2027-01-02T14:16:24.141719"
     },
     {
       "pais": "Brasil",
@@ -1699,7 +1699,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954307"
+      "timestamp": "2027-01-02T14:16:24.141730"
     },
     {
       "pais": "Brasil",
@@ -1720,7 +1720,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954316"
+      "timestamp": "2027-01-02T14:16:24.141737"
     },
     {
       "pais": "Brasil",
@@ -1785,7 +1785,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954325"
+      "timestamp": "2027-01-02T14:16:24.141746"
     },
     {
       "pais": "Chile",
@@ -1812,7 +1812,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954334"
+      "timestamp": "2027-01-02T14:16:24.141754"
     },
     {
       "pais": "Chile",
@@ -2054,13 +2054,6 @@
           "fecha": "2026-12-10T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría de la Niñez impulsa el diálogo interinstitucional para el ...",
-          "url": "",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -2094,7 +2087,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954352"
+      "timestamp": "2027-01-02T14:16:24.141760"
     },
     {
       "pais": "Chile",
@@ -2298,7 +2291,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954371"
+      "timestamp": "2027-01-02T14:16:24.141770"
     },
     {
       "pais": "Colombia",
@@ -2332,7 +2325,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954377"
+      "timestamp": "2027-01-02T14:16:24.141777"
     },
     {
       "pais": "Colombia",
@@ -2359,7 +2352,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954385"
+      "timestamp": "2027-01-02T14:16:24.141787"
     },
     {
       "pais": "Ecuador",
@@ -2387,7 +2380,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954391"
+      "timestamp": "2027-01-02T14:16:24.141794"
     },
     {
       "pais": "Paraguay",
@@ -2572,7 +2565,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954396"
+      "timestamp": "2027-01-02T14:16:24.141798"
     },
     {
       "pais": "Paraguay",
@@ -2707,7 +2700,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954402"
+      "timestamp": "2027-01-02T14:16:24.141804"
     },
     {
       "pais": "Perú",
@@ -3215,18 +3208,11 @@
           "fecha": "2026-12-05T00:00:00",
           "tipo_seccion": "pronunciamientos",
           "es_pdf": true
-        },
-        {
-          "titulo": "Comunicado n.° 067/DP/2026",
-          "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/12/Comunicado-067-2026.pdf.pdf",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "pronunciamientos",
-          "es_pdf": true
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954407"
+      "timestamp": "2027-01-02T14:16:24.141809"
     },
     {
       "pais": "Uruguay",
@@ -3572,7 +3558,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954413"
+      "timestamp": "2027-01-02T14:16:24.141813"
     },
     {
       "pais": "Venezuela",
@@ -3654,18 +3640,11 @@
           "fecha": "2026-12-07T00:00:00",
           "tipo_seccion": "noticias",
           "es_pdf": false
-        },
-        {
-          "titulo": "Defensoría del Pueblo abogó por medidas alternativas a la prisión y el carácter transitorio de centros preventivos",
-          "url": "http://www.defensoria.gob.ve/?p=20994",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "noticias",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954421"
+      "timestamp": "2027-01-02T14:16:24.141820"
     },
     {
       "pais": "Guyana",
@@ -3744,7 +3723,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954427"
+      "timestamp": "2027-01-02T14:16:24.141830"
     },
     {
       "pais": "Costa Rica",
@@ -3778,7 +3757,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954433"
+      "timestamp": "2027-01-02T14:16:24.141838"
     },
     {
       "pais": "El Salvador",
@@ -3812,7 +3791,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954438"
+      "timestamp": "2027-01-02T14:16:24.141844"
     },
     {
       "pais": "Guatemala",
@@ -3846,7 +3825,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954443"
+      "timestamp": "2027-01-02T14:16:24.141849"
     },
     {
       "pais": "Honduras",
@@ -3874,7 +3853,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954449"
+      "timestamp": "2027-01-02T14:16:24.141853"
     },
     {
       "pais": "México",
@@ -3938,7 +3917,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954454"
+      "timestamp": "2027-01-02T14:16:24.141857"
     },
     {
       "pais": "Nicaragua",
@@ -4102,7 +4081,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954460"
+      "timestamp": "2027-01-02T14:16:24.141868"
     },
     {
       "pais": "Panamá",
@@ -4251,7 +4230,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954465"
+      "timestamp": "2027-01-02T14:16:24.141876"
     },
     {
       "pais": "Belice",
@@ -4272,7 +4251,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954471"
+      "timestamp": "2027-01-02T14:16:24.141882"
     },
     {
       "pais": "República Dominicana",
@@ -4415,7 +4394,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954479"
+      "timestamp": "2027-01-02T14:16:24.141887"
     },
     {
       "pais": "República Dominicana",
@@ -4436,7 +4415,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954485"
+      "timestamp": "2027-01-02T14:16:24.141896"
     },
     {
       "pais": "Jamaica",
@@ -4543,7 +4522,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954506"
+      "timestamp": "2027-01-02T14:16:24.141902"
     },
     {
       "pais": "Trinidad y Tobago",
@@ -4571,7 +4550,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954520"
+      "timestamp": "2027-01-02T14:16:24.141906"
     },
     {
       "pais": "Curaçao",
@@ -4663,7 +4642,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954530"
+      "timestamp": "2027-01-02T14:16:24.141910"
     },
     {
       "pais": "Haití",
@@ -4691,7 +4670,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954540"
+      "timestamp": "2027-01-02T14:16:24.141916"
     },
     {
       "pais": "Canadá",
@@ -4823,13 +4802,6 @@
           "fecha": "2026-12-09T00:00:00",
           "tipo_seccion": "newsroom",
           "es_pdf": false
-        },
-        {
-          "titulo": "A stronger Canada is an accessible Canada",
-          "url": "https://www.chrc-ccdp.gc.ca/resources/newsroom/stronger-canada-accessible-canada",
-          "fecha": "2026-12-03T00:00:00",
-          "tipo_seccion": "newsroom",
-          "es_pdf": false
         }
       ],
       "items_sin_fecha": [
@@ -4884,7 +4856,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954549"
+      "timestamp": "2027-01-02T14:16:24.141924"
     },
     {
       "pais": "Canadá",
@@ -5013,7 +4985,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954556"
+      "timestamp": "2027-01-02T14:16:24.141930"
     },
     {
       "pais": "Canadá",
@@ -5034,7 +5006,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954561"
+      "timestamp": "2027-01-02T14:16:24.141936"
     },
     {
       "pais": "Canadá",
@@ -5134,7 +5106,7 @@
       ],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954569"
+      "timestamp": "2027-01-02T14:16:24.141948"
     },
     {
       "pais": "Canadá",
@@ -5296,7 +5268,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954574"
+      "timestamp": "2027-01-02T14:16:24.141954"
     },
     {
       "pais": "Canadá",
@@ -5317,7 +5289,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954579"
+      "timestamp": "2027-01-02T14:16:24.141958"
     },
     {
       "pais": "Canadá",
@@ -5338,7 +5310,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954584"
+      "timestamp": "2027-01-02T14:16:24.141962"
     },
     {
       "pais": "Canadá",
@@ -5402,7 +5374,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954589"
+      "timestamp": "2027-01-02T14:16:24.141966"
     },
     {
       "pais": "Canadá",
@@ -5452,7 +5424,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954594"
+      "timestamp": "2027-01-02T14:16:24.141970"
     },
     {
       "pais": "Regional",
@@ -5473,7 +5445,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954601"
+      "timestamp": "2027-01-02T14:16:24.141976"
     },
     {
       "pais": "Regional",
@@ -5623,7 +5595,7 @@
         }
       ],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954606"
+      "timestamp": "2027-01-02T14:16:24.141980"
     },
     {
       "pais": "Regional",
@@ -5650,7 +5622,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954612"
+      "timestamp": "2027-01-02T14:16:24.141985"
     },
     {
       "pais": "Regional",
@@ -5671,7 +5643,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954619"
+      "timestamp": "2027-01-02T14:16:24.141989"
     },
     {
       "pais": "Regional",
@@ -5698,7 +5670,7 @@
       "items_en_periodo": [],
       "items_sin_fecha": [],
       "error": "",
-      "timestamp": "2027-01-01T15:38:09.954624"
+      "timestamp": "2027-01-02T14:16:24.141996"
     }
   ]
 }
